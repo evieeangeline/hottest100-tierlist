@@ -1,0 +1,8007 @@
+{
+  "source": "https://hottest100.abc.net.au/browse/artist/a",
+  "fetchedAt": "2026-12-02T21:43:53.250Z",
+  "closes": "2027-01-15T17:00:00.000+11:00",
+  "songs": [
+    {
+      "id": 1,
+      "title": "Wish You Luck",
+      "artist": "1tbsp & kid on air",
+      "aus": true,
+      "spotify": "3Hxz9OpJIUFkFytyrOAxWj",
+      "apple": "6801352088"
+    },
+    {
+      "id": 2,
+      "title": "Soulseek",
+      "artist": "1tbsp & Soltera",
+      "aus": true,
+      "spotify": "6CnA2MIKasna7I4rp1RsXV",
+      "apple": "1868895519"
+    },
+    {
+      "id": 5,
+      "title": "girls",
+      "artist": "2charm",
+      "aus": true,
+      "spotify": "0dZjccxMWrvVy4l3lUJUGG",
+      "apple": "1861364184"
+    },
+    {
+      "id": 3,
+      "title": "invisible wings",
+      "artist": "2charm",
+      "aus": true,
+      "spotify": "5bn6OgzXMLUanX44DGH0Eu",
+      "apple": "1861364187"
+    },
+    {
+      "id": 4,
+      "title": "making out",
+      "artist": "2charm",
+      "aus": true,
+      "spotify": "5SQWCnd28UO4FrMwUYpQN5",
+      "apple": "6808047259"
+    },
+    {
+      "id": 6,
+      "title": "no pressure",
+      "artist": "2charm",
+      "aus": true,
+      "spotify": "6nvpyzjBJBCCaZE1TGBWCH",
+      "apple": "1861363522"
+    },
+    {
+      "id": 930,
+      "title": "Daisy",
+      "artist": "2hollis",
+      "aus": false,
+      "spotify": "6Y98b7FYCZkd3JX3diPzd0",
+      "apple": "6812862404"
+    },
+    {
+      "id": 8,
+      "title": "Hurt",
+      "artist": "2hollis",
+      "aus": false,
+      "spotify": "3mDdkv8881MzLmSB7z8Ogy",
+      "apple": "6791647910"
+    },
+    {
+      "id": 929,
+      "title": "Skin",
+      "artist": "2hollis",
+      "aus": false,
+      "spotify": "4seEU4ZQDrjgJoSyRmmGSX",
+      "apple": "6812861980"
+    },
+    {
+      "id": 9,
+      "title": "Warhorse",
+      "artist": "2hollis",
+      "aus": false,
+      "spotify": "6QtdNJhSCP7XgTDJL2BlJ7",
+      "apple": "6812862305"
+    },
+    {
+      "id": 10,
+      "title": "Welcome 2 Country",
+      "artist": "3%",
+      "aus": true,
+      "spotify": "6YmFG6WGFw9WXZzeOc8y9D",
+      "apple": "1882395931"
+    },
+    {
+      "id": 11,
+      "title": "Not Many - Ganay Biralunbar",
+      "artist": "3% & Fred Leone",
+      "aus": true,
+      "spotify": "6ytpqi2XfBbtNguP5QsmN5",
+      "apple": "6798503674"
+    },
+    {
+      "id": 12,
+      "title": "All Gucci",
+      "artist": "3% & The Terrys",
+      "aus": true,
+      "spotify": "2qyaifZewW53m2HzIopxn2",
+      "apple": "6774213433"
+    },
+    {
+      "id": 15,
+      "title": "AIR FORCE (BLACK DEMARCO)",
+      "artist": "A$AP Rocky",
+      "aus": false,
+      "spotify": "4WGk4UwyQD0mxTN6gEL4wl",
+      "apple": "1870774384"
+    },
+    {
+      "id": 14,
+      "title": "HELICOPTER",
+      "artist": "A$AP Rocky",
+      "aus": false,
+      "spotify": "6zJ68ym0Buv2TpuUu8tw9A",
+      "apple": "1862935158"
+    },
+    {
+      "id": 13,
+      "title": "PUNK ROCKY",
+      "artist": "A$AP Rocky",
+      "aus": false,
+      "spotify": "1AXsHbdIYx2OyKmdOcIL5T",
+      "apple": "1862935168"
+    },
+    {
+      "id": 16,
+      "title": "STAY HERE 4 LIFE [Ft. Brent Faiyaz]",
+      "artist": "A$AP Rocky",
+      "aus": false,
+      "spotify": "2xsTsnA5QOFCnFXdEHGkli",
+      "apple": "1862935161"
+    },
+    {
+      "id": 18,
+      "title": "Foxtrap",
+      "artist": "Adam Newling",
+      "aus": true,
+      "spotify": "6PbFvvSMArnhz4NLU5PDVS",
+      "apple": "1872830892"
+    },
+    {
+      "id": 19,
+      "title": "Kiss You Twice",
+      "artist": "Adam Newling",
+      "aus": true,
+      "spotify": "0O7AQAeksAXAiKKel1PVKB",
+      "apple": "1885762354"
+    },
+    {
+      "id": 17,
+      "title": "LIFE",
+      "artist": "Adam Newling",
+      "aus": true,
+      "spotify": "6kP133amodGGUiRrruXrYG",
+      "apple": "6768990840"
+    },
+    {
+      "id": 22,
+      "title": "Ain't in LA",
+      "artist": "ADÉLA",
+      "aus": false,
+      "spotify": "02HyFYmpzt02VJ8k0CqxKj",
+      "apple": "6792884101"
+    },
+    {
+      "id": 20,
+      "title": "KGB",
+      "artist": "ADÉLA",
+      "aus": false,
+      "spotify": "3eXYltBvZSCOs6fM1La6ho",
+      "apple": "1891160372"
+    },
+    {
+      "id": 21,
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "aus": false,
+      "spotify": "70cHKK8bHAfJrOGVnfRG9J",
+      "apple": "6792884088"
+    },
+    {
+      "id": 23,
+      "title": "Red Bottoms",
+      "artist": "ADÉLA",
+      "aus": false,
+      "spotify": "0PE0oNY68UvONzSEWZtRK4",
+      "apple": "6778229226"
+    },
+    {
+      "id": 24,
+      "title": "Take Me to Sunrise",
+      "artist": "After",
+      "aus": false,
+      "spotify": "23IGR95qSHhaukTYCE33k0",
+      "apple": "6788297484"
+    },
+    {
+      "id": 25,
+      "title": "suave [Ft. Jane Remover]",
+      "artist": "AKRIILA",
+      "aus": false,
+      "spotify": "0O1n2bo2mTXTLkoo5rxV1W",
+      "apple": "6776014294"
+    },
+    {
+      "id": 27,
+      "title": "Be The Diva",
+      "artist": "aleksiah",
+      "aus": true,
+      "spotify": "6UEDJiYCKVUMShsBISSmck",
+      "apple": "1891220246"
+    },
+    {
+      "id": 26,
+      "title": "Bullsh*t, Baby!",
+      "artist": "aleksiah",
+      "aus": true,
+      "spotify": "05c3dlAsuYrs5w2oNgxPcS",
+      "apple": "1876893848"
+    },
+    {
+      "id": 29,
+      "title": "Heaven",
+      "artist": "Alison Wonderland & Ninajirachi",
+      "aus": true,
+      "spotify": "7Ei2LsA34MJPITPv72dvZw",
+      "apple": "1827394387"
+    },
+    {
+      "id": 30,
+      "title": "Mistake",
+      "artist": "Alli Kate",
+      "aus": true,
+      "spotify": "5UKipzKMEymfiuCouUhKH8",
+      "apple": "6789034042"
+    },
+    {
+      "id": 931,
+      "title": "Stuck On You",
+      "artist": "Alli Kate",
+      "aus": true,
+      "spotify": "0rVXbOfUdtgbnbp1MccwFH",
+      "apple": "6823378012"
+    },
+    {
+      "id": 932,
+      "title": "Two Sides",
+      "artist": "Alli Kate",
+      "aus": true,
+      "spotify": "6vZxjw80hqvVQEX7FEttrW",
+      "apple": "1876758031"
+    },
+    {
+      "id": 31,
+      "title": "better late than never",
+      "artist": "almost monday",
+      "aus": false,
+      "spotify": "1gVqwsGrIoiElBJN2Vhadv",
+      "apple": "6788176370"
+    },
+    {
+      "id": 32,
+      "title": "leaving is easy",
+      "artist": "almost monday",
+      "aus": false,
+      "spotify": "3h9QJIJWsde2SI2EmtRSjH",
+      "apple": "1877935819"
+    },
+    {
+      "id": 33,
+      "title": "The Biggest Dick",
+      "artist": "Amy Shark",
+      "aus": true,
+      "spotify": "5nYlyj9C5ucDMLn8ZoytLY",
+      "apple": "1880270393"
+    },
+    {
+      "id": 34,
+      "title": "Nobody's Son",
+      "artist": "Amy Taylor, Tom Coll, Antony Genn & Martin Slattery",
+      "aus": true,
+      "spotify": "3WqBMrDMPnbBjBZsa6YrIq",
+      "apple": "1878167051"
+    },
+    {
+      "id": 35,
+      "title": "A Good Day",
+      "artist": "Anderson .Paak & Cordae",
+      "aus": false,
+      "spotify": "0KDgGJf3DYJNzXDIlmRtxJ",
+      "apple": "6801692300"
+    },
+    {
+      "id": 36,
+      "title": "Une seule vie",
+      "artist": "Angèle",
+      "aus": false,
+      "spotify": "5Y3p9cIQH4TxX3sI4ZQIAL",
+      "apple": "6804661660"
+    },
+    {
+      "id": 37,
+      "title": "Fabienk",
+      "artist": "Angine de Poitrine",
+      "aus": false,
+      "spotify": "1KVkzkmFBx4A8bCma6ruKA",
+      "apple": "1869739025"
+    },
+    {
+      "id": 38,
+      "title": "Karaoke Bar",
+      "artist": "Angus & Julia Stone",
+      "aus": true,
+      "spotify": "439DJqG94XOhGStqwJVAPU",
+      "apple": "1893917822"
+    },
+    {
+      "id": 39,
+      "title": "The Start",
+      "artist": "Angus & Julia Stone",
+      "aus": true,
+      "spotify": "5Jh7h57SHsgmvPLnkN2P76",
+      "apple": "6763263233"
+    },
+    {
+      "id": 40,
+      "title": "Whatever You Wanna",
+      "artist": "Annabelle Dinda",
+      "aus": false,
+      "spotify": "2km0sa7d4W5kgO4TU0KdPz",
+      "apple": "6777975028"
+    },
+    {
+      "id": 43,
+      "title": "Pretty Strange World",
+      "artist": "Any Young Mechanic",
+      "aus": true,
+      "spotify": "0ZqrVeKa1g3LxaVoJnW2Rf",
+      "apple": "1883233582"
+    },
+    {
+      "id": 44,
+      "title": "Beautiful [Ft. Joji]",
+      "artist": "Anyma",
+      "aus": false,
+      "spotify": "1vH3BkNnHqOpWA4jsmDEH2",
+      "apple": "1887979307"
+    },
+    {
+      "id": 45,
+      "title": "Opening Night",
+      "artist": "Arctic Monkeys",
+      "aus": false,
+      "spotify": "7HXzuAd8UNJj2yCAS0NWbB",
+      "apple": "1870337570"
+    },
+    {
+      "id": 46,
+      "title": "2SIDED",
+      "artist": "Arlo Parks",
+      "aus": false,
+      "spotify": "1kdHE79HtKUGmJ1vDyp69j",
+      "apple": "1862571197"
+    },
+    {
+      "id": 47,
+      "title": "Get Go",
+      "artist": "Arlo Parks",
+      "aus": false,
+      "spotify": "4GXfHWaCNsNegzWiRcF36r",
+      "apple": "1862570884"
+    },
+    {
+      "id": 933,
+      "title": "Lifer",
+      "artist": "Armlock",
+      "aus": true,
+      "spotify": "0a7Hwz7a7Dskq7SmPAvYqB",
+      "apple": "6831111649"
+    },
+    {
+      "id": 48,
+      "title": "Backwards Baby",
+      "artist": "Asha Jefferies",
+      "aus": true,
+      "spotify": "1uzgIBRpqT7EtEEO77cBV5",
+      "apple": "6779797405"
+    },
+    {
+      "id": 49,
+      "title": "What The Hell",
+      "artist": "Asha Jefferies",
+      "aus": true,
+      "spotify": "32eSobEaiDEXbvEJICjLf8",
+      "apple": "6779797633"
+    },
+    {
+      "id": 50,
+      "title": "What You Waiting For? [triple j Like A Version 2026]",
+      "artist": "Ashnikko",
+      "aus": false,
+      "spotify": "5auVi5d5PyiZJ11vv9xVR1",
+      "apple": "6822177698"
+    },
+    {
+      "id": 51,
+      "title": "Earrings [triple j Like A Version 2026]",
+      "artist": "Audrey Hobert",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 52,
+      "title": "Tornado",
+      "artist": "Ayra Starr",
+      "aus": false,
+      "spotify": "5c2ns82nxF2pg59M5DkuSM",
+      "apple": "6774511486"
+    },
+    {
+      "id": 53,
+      "title": "Look Like My Mama",
+      "artist": "AZ Chike & Tyler, The Creator",
+      "aus": false,
+      "spotify": "2TwW2fNE3TPPLum0vi9rUK",
+      "apple": "6805280556"
+    },
+    {
+      "id": 54,
+      "title": "Ca$ino",
+      "artist": "Baby Keem",
+      "aus": false,
+      "spotify": "3VW6HJYa5l0uzGcCRA222P",
+      "apple": "1878400037"
+    },
+    {
+      "id": 55,
+      "title": "Good Flirts [Ft. Kendrick Lamar & Momo Boyd]",
+      "artist": "Baby Keem",
+      "aus": false,
+      "spotify": "5sHeIGDbdzw8DeO57XZKIy",
+      "apple": "1878400231"
+    },
+    {
+      "id": 58,
+      "title": "Jump [triple j Like A Version 2026]",
+      "artist": "Baker Boy",
+      "aus": true,
+      "spotify": "7DVfrOObWVFpLjmgPd0N7f",
+      "apple": "6783600421"
+    },
+    {
+      "id": 56,
+      "title": "Let's Go",
+      "artist": "Baker Boy",
+      "aus": true,
+      "spotify": "7CwefTMKe1APHG56S1TZ8P",
+      "apple": "1889496480"
+    },
+    {
+      "id": 57,
+      "title": "YOLŊU FEVER",
+      "artist": "Baker Boy",
+      "aus": true,
+      "spotify": "20jqPNNcHCyU7eY08OP4Qr",
+      "apple": "6790673334"
+    },
+    {
+      "id": 934,
+      "title": "The New Me Starts Tomorrow",
+      "artist": "Ball Park Music",
+      "aus": true,
+      "spotify": "63KC9BgSlDFk5RmfoMGNHB",
+      "apple": "6823079447"
+    },
+    {
+      "id": 59,
+      "title": "BedHead",
+      "artist": "Balu Brigada",
+      "aus": false,
+      "spotify": "5d3QY0Kq63rwQqPDe5usTs",
+      "apple": "6789464333"
+    },
+    {
+      "id": 60,
+      "title": "You Make My Dreams [triple j Like A Version 2026]",
+      "artist": "Balu Brigada",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 61,
+      "title": "I Could Be Madonna",
+      "artist": "Barry Can't Swim & Sammy Virji",
+      "aus": false,
+      "spotify": "1sVVbdDuMGG8BMGqcwVRS6",
+      "apple": "6805976568"
+    },
+    {
+      "id": 62,
+      "title": "round and round",
+      "artist": "bbno$",
+      "aus": false,
+      "spotify": "4uW97EdIlhNzUS5QUltXMH",
+      "apple": "1885665987"
+    },
+    {
+      "id": 935,
+      "title": "why am i like this",
+      "artist": "bbno$",
+      "aus": false,
+      "spotify": "3gE5o0qeyamJePqYcPgYcJ",
+      "apple": "1877773990"
+    },
+    {
+      "id": 63,
+      "title": "All I Did Was Dream of You [Ft. The Marias]",
+      "artist": "beabadoobee",
+      "aus": false,
+      "spotify": "0qWoOHqTirzo59FQ9eoECH",
+      "apple": "1882245797"
+    },
+    {
+      "id": 66,
+      "title": "Memories",
+      "artist": "beabadoobee",
+      "aus": false,
+      "spotify": "2QjvcnTm5u1vWaIChGQVAY",
+      "apple": "6781644626"
+    },
+    {
+      "id": 64,
+      "title": "Sun Has Set",
+      "artist": "beabadoobee",
+      "aus": false,
+      "spotify": "3CnEw0mRAXVlLw36iL0mbe",
+      "apple": "6781644616"
+    },
+    {
+      "id": 65,
+      "title": "Switchblade",
+      "artist": "beabadoobee",
+      "aus": false,
+      "spotify": "551ynJcmHdcUt4u28iE2sy",
+      "apple": "6812904790"
+    },
+    {
+      "id": 67,
+      "title": "Write me a Letter",
+      "artist": "beabadoobee",
+      "aus": false,
+      "spotify": "2NQKHBLNYbTKyd3jHzAdoo",
+      "apple": "6812904793"
+    },
+    {
+      "id": 71,
+      "title": "Black Flower",
+      "artist": "Becca Hatch",
+      "aus": true,
+      "spotify": "5j7yfmvOnLEvwGAgK9z3aL",
+      "apple": "6803809601"
+    },
+    {
+      "id": 70,
+      "title": "Daylight Robbery",
+      "artist": "Becca Hatch",
+      "aus": true,
+      "spotify": "58DHNoxvttW7CLsfDQ7M9S",
+      "apple": "6770530922"
+    },
+    {
+      "id": 69,
+      "title": "Extra Time",
+      "artist": "Becca Hatch",
+      "aus": true,
+      "spotify": "0UHNfLj6mQL2kz2qZT5mfC",
+      "apple": "6809783465"
+    },
+    {
+      "id": 68,
+      "title": "Garden (Bang Goes the Drum)",
+      "artist": "Becca Hatch",
+      "aus": true,
+      "spotify": "3XBIRvFmD3Az0karsCXVr3",
+      "apple": "1874514972"
+    },
+    {
+      "id": 72,
+      "title": "Smooth Operator [triple j Like A Version 2026]",
+      "artist": "Becca Hatch",
+      "aus": true,
+      "spotify": "2G8o9Yxg9mkneNuKk2KotF",
+      "apple": "6811760672"
+    },
+    {
+      "id": 73,
+      "title": "Morning Light",
+      "artist": "Beddy Rays",
+      "aus": true,
+      "spotify": "2MsKD5KobRXoIfpR7rH7UE",
+      "apple": "1888340675"
+    },
+    {
+      "id": 75,
+      "title": "SMOOTH",
+      "artist": "Ben Gerrans",
+      "aus": true,
+      "spotify": "4OizxOdBbiKXPFAHTVb8vp",
+      "apple": "1894274378"
+    },
+    {
+      "id": 74,
+      "title": "This Feeling",
+      "artist": "Ben Gerrans",
+      "aus": true,
+      "spotify": "6RYUBJqSRXYDeQgfH10mBM",
+      "apple": "1880131780"
+    },
+    {
+      "id": 76,
+      "title": "Fall Right Back",
+      "artist": "Betty Taylor",
+      "aus": true,
+      "spotify": "1ICSiCVD0f8DsMMKTlGbXl",
+      "apple": "6803490553"
+    },
+    {
+      "id": 77,
+      "title": "and Boys",
+      "artist": "biblemami",
+      "aus": true,
+      "spotify": "0E0eqHlzB1izSlejKoEBvx",
+      "apple": "6780816025"
+    },
+    {
+      "id": 936,
+      "title": "Gas",
+      "artist": "BICEP, Lauren Duffus & SOARR",
+      "aus": false,
+      "spotify": "2XlS3xEvc3YOQi4SSBVU1K",
+      "apple": "6818494725"
+    },
+    {
+      "id": 78,
+      "title": "pearl",
+      "artist": "binsad",
+      "aus": true,
+      "spotify": "0uXyd1d1o29R6EJjqMD1oc",
+      "apple": "1892023466"
+    },
+    {
+      "id": 937,
+      "title": "Maybe Lately",
+      "artist": "Birdland",
+      "aus": true,
+      "spotify": "2TKoGTG5UYwcDnq94p4h8F",
+      "apple": "1882958507"
+    },
+    {
+      "id": 79,
+      "title": "Tourniquet",
+      "artist": "Bleech 9:3",
+      "aus": false,
+      "spotify": "3PDSQK3LBgjjbatSh1YSPt",
+      "apple": "6812447405"
+    },
+    {
+      "id": 80,
+      "title": "EMBARRASSED 4 U",
+      "artist": "Blush",
+      "aus": true,
+      "spotify": "3cv4Q7rgAYyJnyX5xayc7o",
+      "apple": "6820555668"
+    },
+    {
+      "id": 81,
+      "title": "My Mind",
+      "artist": "Blush",
+      "aus": true,
+      "spotify": "6BvkmZ1t0FRBpgu8smTZPi",
+      "apple": "6820555662"
+    },
+    {
+      "id": 938,
+      "title": "mrs brightside",
+      "artist": "Blusher",
+      "aus": true,
+      "spotify": "0AkoqnejiMuGx0MzNNq53B",
+      "apple": "6823178959"
+    },
+    {
+      "id": 82,
+      "title": "rager",
+      "artist": "Blusher",
+      "aus": true,
+      "spotify": "39kaks6MIhAZLcbN7PTgBz",
+      "apple": "1872808801"
+    },
+    {
+      "id": 85,
+      "title": "BAD NEWS",
+      "artist": "BOY SODA",
+      "aus": true,
+      "spotify": "5l0FelDpLcRGzvpYhT9eCH",
+      "apple": "6775758998"
+    },
+    {
+      "id": 84,
+      "title": "Chase Your Tail",
+      "artist": "BOY SODA",
+      "aus": true,
+      "spotify": "21QZn1gYqOE7HG3s6LHaxF",
+      "apple": "1892021606"
+    },
+    {
+      "id": 83,
+      "title": "Elements",
+      "artist": "BOY SODA",
+      "aus": true,
+      "spotify": "0ezvAv1ZRfqRBtJCPfMjyJ",
+      "apple": "6769705794"
+    },
+    {
+      "id": 86,
+      "title": "En Route",
+      "artist": "Brazen Barbie",
+      "aus": true,
+      "spotify": "7sdpz5UIjPbxSyyXjV2DBR",
+      "apple": "1854664327"
+    },
+    {
+      "id": 87,
+      "title": "Say What?",
+      "artist": "Brazen Barbie",
+      "aus": true,
+      "spotify": "3TgAiRa3hCKgItJ8ayZknP",
+      "apple": "1886670629"
+    },
+    {
+      "id": 88,
+      "title": "butterflies.",
+      "artist": "Brent Faiyaz",
+      "aus": false,
+      "spotify": "4jyyma8YdFC4S4llusSFRu",
+      "apple": "1877180101"
+    },
+    {
+      "id": 89,
+      "title": "other side.",
+      "artist": "Brent Faiyaz",
+      "aus": false,
+      "spotify": "2iZ9yiTcL1iywzSUZxlJrZ",
+      "apple": "1867923704"
+    },
+    {
+      "id": 91,
+      "title": "Even At My Worst",
+      "artist": "Budjerah",
+      "aus": true,
+      "spotify": "0RlC3map5qhKjE46TxB7hK",
+      "apple": "1884500317"
+    },
+    {
+      "id": 90,
+      "title": "Gentleman",
+      "artist": "Budjerah",
+      "aus": true,
+      "spotify": "6URTOfc0nxjdDOW78EpWSR",
+      "apple": "1884500126"
+    },
+    {
+      "id": 94,
+      "title": "Blushing",
+      "artist": "Bugs",
+      "aus": true,
+      "spotify": "1f6kL5n8crEcT4dI5iDjA7",
+      "apple": "6793908915"
+    },
+    {
+      "id": 96,
+      "title": "Freaking Me Out",
+      "artist": "Bugs",
+      "aus": true,
+      "spotify": "4tgYaW37IvbKljYERt1q7B",
+      "apple": "6793909110"
+    },
+    {
+      "id": 95,
+      "title": "Heaven",
+      "artist": "Bugs",
+      "aus": true,
+      "spotify": "7frmmpQEP2xPUB4Okxyldh",
+      "apple": "6793908917"
+    },
+    {
+      "id": 93,
+      "title": "Just Fine",
+      "artist": "Bugs",
+      "aus": true,
+      "spotify": "04NY56GbvS7Iwu6q3GJgIa",
+      "apple": "6793908910"
+    },
+    {
+      "id": 92,
+      "title": "Tough Love",
+      "artist": "Bugs",
+      "aus": true,
+      "spotify": "51SPX2WSvOUe1psWSm6T3P",
+      "apple": "6793926689"
+    },
+    {
+      "id": 939,
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crécy",
+      "aus": false,
+      "spotify": "5AIwo9vC79ce0A7u3DgB1N",
+      "apple": "6812477269"
+    },
+    {
+      "id": 97,
+      "title": "Satisfy",
+      "artist": "Calvin Harris & Jazzy",
+      "aus": false,
+      "spotify": "3AsOa3cNh8bqF4q1temSHE",
+      "apple": "1894316978"
+    },
+    {
+      "id": 98,
+      "title": "AH HA",
+      "artist": "Cardi B",
+      "aus": false,
+      "spotify": "6fQeVMxEg2FSKfsQm5ArVR",
+      "apple": "6796433834"
+    },
+    {
+      "id": 99,
+      "title": "Clarity",
+      "artist": "Cat & Calmell",
+      "aus": true,
+      "spotify": "4YUyNPsPjA33IcGOQXjNep",
+      "apple": "6773535426"
+    },
+    {
+      "id": 101,
+      "title": "Cryptid",
+      "artist": "Cavetown",
+      "aus": false,
+      "spotify": "47Ex8nx2Xob3IB29Ms7e9G",
+      "apple": "1834123128"
+    },
+    {
+      "id": 102,
+      "title": "Reaper",
+      "artist": "Cavetown",
+      "aus": false,
+      "spotify": "403Nw9IqsCykjcrLa76PX9",
+      "apple": "1834123143"
+    },
+    {
+      "id": 103,
+      "title": "Running With Scissors",
+      "artist": "Cavetown",
+      "aus": false,
+      "spotify": "4j8IVAqdyyg6NtQWZsHvzo",
+      "apple": "1834123348"
+    },
+    {
+      "id": 100,
+      "title": "Sailboat [Ft. Chloe Moriondo]",
+      "artist": "Cavetown",
+      "aus": false,
+      "spotify": "0hYETPKxdMWShHlQLicps5",
+      "apple": "1834123339"
+    },
+    {
+      "id": 105,
+      "title": "Devour Me",
+      "artist": "Cenobia",
+      "aus": true,
+      "spotify": "5ga2Nk9X6NSQTh3Xd44rYf",
+      "apple": "6798374172"
+    },
+    {
+      "id": 104,
+      "title": "Make Us Whole Again",
+      "artist": "Cenobia",
+      "aus": true,
+      "spotify": "3anWufFth0PnQcw711jggL",
+      "apple": "6798369881"
+    },
+    {
+      "id": 106,
+      "title": "ICEMAN FREESTYLE",
+      "artist": "Central Cee",
+      "aus": false,
+      "spotify": "0YskQDMYYgtxyFp1yTabRu",
+      "apple": "1876931505"
+    },
+    {
+      "id": 107,
+      "title": "WAGWAN",
+      "artist": "Central Cee",
+      "aus": false,
+      "spotify": "33XUHrCbrAW6me9ewdCZip",
+      "apple": "1876931507"
+    },
+    {
+      "id": 108,
+      "title": "Jumpupw!nya",
+      "artist": "Chad Hugo, Leikeli47 & Tierra Whack",
+      "aus": false,
+      "spotify": "4jDjCiWDvsPhBqy9DlzKgR",
+      "apple": "6788879675"
+    },
+    {
+      "id": 940,
+      "title": "GO DUMB",
+      "artist": "Chandler Jewels",
+      "aus": true,
+      "spotify": "43vAoVmQxWX1u5X7kYBzmy",
+      "apple": "6791074380"
+    },
+    {
+      "id": 109,
+      "title": "Growing Pains",
+      "artist": "Chanel Loren",
+      "aus": true,
+      "spotify": "3D87GX5fjm6vhs3Mi6NUV4",
+      "apple": "1861383954"
+    },
+    {
+      "id": 114,
+      "title": "Drinking About It",
+      "artist": "Charli Lucas",
+      "aus": true,
+      "spotify": "4J4odgewA4tln1WAR46GlR",
+      "apple": "6822646167"
+    },
+    {
+      "id": 110,
+      "title": "FKN EMBARRASSING",
+      "artist": "Charli Lucas",
+      "aus": true,
+      "spotify": "6ImHdLLd0kLFlsTyx7u4JU",
+      "apple": "1851987177"
+    },
+    {
+      "id": 113,
+      "title": "Fun 4 You",
+      "artist": "Charli Lucas",
+      "aus": true,
+      "spotify": "1uTsCSgdd2U8x4Q3XGUdL6",
+      "apple": "6763529318"
+    },
+    {
+      "id": 111,
+      "title": "I Shouldn't",
+      "artist": "Charli Lucas",
+      "aus": true,
+      "spotify": "3W0I0UvIbZBAAyRBP7dofV",
+      "apple": "1871614461"
+    },
+    {
+      "id": 112,
+      "title": "Sunburn",
+      "artist": "Charli Lucas",
+      "aus": true,
+      "spotify": "3KnNRJwe3Vzv3cyjNaS4Bd",
+      "apple": "6779529853"
+    },
+    {
+      "id": 117,
+      "title": "Camera",
+      "artist": "Charli xcx",
+      "aus": false,
+      "spotify": "5Fdj0DtH4ZhymltyN5xEv2",
+      "apple": "6774745620"
+    },
+    {
+      "id": 941,
+      "title": "Dying for You",
+      "artist": "Charli xcx",
+      "aus": false,
+      "spotify": "0T3sHoiR3t9HtwbIOgTI7J",
+      "apple": "1852566427"
+    },
+    {
+      "id": 115,
+      "title": "Rock Music",
+      "artist": "Charli xcx",
+      "aus": false,
+      "spotify": "1KFVosfWWb6oic6sTx6Lxo",
+      "apple": "6766314234"
+    },
+    {
+      "id": 116,
+      "title": "SS26",
+      "artist": "Charli xcx",
+      "aus": false,
+      "spotify": "0g8FizeHVo2cG7qxBfmckf",
+      "apple": "6771061782"
+    },
+    {
+      "id": 118,
+      "title": "Wink Wink",
+      "artist": "Charli xcx",
+      "aus": false,
+      "spotify": "6FFHObl8rAxig1QZewCTXN",
+      "apple": "6774745744"
+    },
+    {
+      "id": 120,
+      "title": "in your system",
+      "artist": "Charlie Pittman",
+      "aus": true,
+      "spotify": "7uW6lqtu88nUWi5C8DHosF",
+      "apple": "6805302015"
+    },
+    {
+      "id": 121,
+      "title": "glued",
+      "artist": "Charlie Pittman & Paige",
+      "aus": true,
+      "spotify": "6dQdkiNqv6GfyaFJUWUPDU",
+      "apple": "6790598128"
+    },
+    {
+      "id": 122,
+      "title": "Carnage [Ft. Little Simz]",
+      "artist": "Chase & Status",
+      "aus": false,
+      "spotify": "2DNHy7NQNQO40EkGlrgtkY",
+      "apple": "6802692241"
+    },
+    {
+      "id": 123,
+      "title": "How Much Love Have I Got Left",
+      "artist": "Cheeky Leash",
+      "aus": true,
+      "spotify": "4VjsG1ewabBNjyMRSekp3e",
+      "apple": "6793846480"
+    },
+    {
+      "id": 124,
+      "title": "The Pink Room",
+      "artist": "Cherry Chola & Chico Sonido",
+      "aus": true,
+      "spotify": "5nKdvdGtYFFAJOcC6WU8Xg",
+      "apple": "6804576246"
+    },
+    {
+      "id": 125,
+      "title": "Out In The Sunshine",
+      "artist": "Chillinit",
+      "aus": true,
+      "spotify": "3VW4UHv4yy6hr0hVXIWty4",
+      "apple": "6769617954"
+    },
+    {
+      "id": 127,
+      "title": "Knots",
+      "artist": "Chloe Parché",
+      "aus": true,
+      "spotify": "6F7AAiq2bShJHqXjlcJzVs",
+      "apple": "1885542476"
+    },
+    {
+      "id": 126,
+      "title": "Silver Bullet",
+      "artist": "Chloe Parché",
+      "aus": true,
+      "spotify": "5kePuQb32DnG04KanvphDW",
+      "apple": "1870839774"
+    },
+    {
+      "id": 128,
+      "title": "Hot!",
+      "artist": "Chloe Parche? & Holly Hebe",
+      "aus": true,
+      "spotify": "3FEWfnYH4NG3iBsWySY3gh",
+      "apple": "1855475882"
+    },
+    {
+      "id": 942,
+      "title": "Lil' Obsession [triple j Like A Version 2026]",
+      "artist": "Christine Anu",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 129,
+      "title": "Roses",
+      "artist": "CHVRCHES",
+      "aus": false,
+      "spotify": "3cV0ssCRS5OUR6iRUHf56C",
+      "apple": "6809961435"
+    },
+    {
+      "id": 130,
+      "title": "Oh Why",
+      "artist": "Clancy",
+      "aus": true,
+      "spotify": "4cvIB3MkkbVOrle2G1sL8c",
+      "apple": "6778636368"
+    },
+    {
+      "id": 131,
+      "title": "Sunshine, You're The Life of the Party",
+      "artist": "Clancy",
+      "aus": true,
+      "spotify": "1qmFMe0eKbQYr9AcasetcE",
+      "apple": "6814811898"
+    },
+    {
+      "id": 133,
+      "title": "Killing Me",
+      "artist": "Club Angel",
+      "aus": true,
+      "spotify": "3vcqka6pKr96XFUPjbgeY3",
+      "apple": "6820860267"
+    },
+    {
+      "id": 132,
+      "title": "Til Death",
+      "artist": "Club Angel",
+      "aus": true,
+      "spotify": "209B6ePlgrgUhErO5mnTcl",
+      "apple": "6788230930"
+    },
+    {
+      "id": 134,
+      "title": "Sadie",
+      "artist": "Coco Elise",
+      "aus": true,
+      "spotify": "2h3O5CdVrqkwiDmkWEoTsL",
+      "apple": "6807945645"
+    },
+    {
+      "id": 135,
+      "title": "Ain't In LA [triple j Like A Version 2026]",
+      "artist": "Conan Gray",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 136,
+      "title": "17",
+      "artist": "Confidence Man",
+      "aus": true,
+      "spotify": "69LPsuVXovHGIFFhAQPYN4",
+      "apple": "1851099987"
+    },
+    {
+      "id": 944,
+      "title": "Rhythm is Dope",
+      "artist": "Confidence Man & Ewan McVicar",
+      "aus": true,
+      "spotify": "6JOHiWwki5KUij99CCcqZ4",
+      "apple": "6830529867"
+    },
+    {
+      "id": 137,
+      "title": "45",
+      "artist": "Cosmo's Midnight",
+      "aus": true,
+      "spotify": "1udG86M7sSyELAIlLeRdMM",
+      "apple": "1854728345"
+    },
+    {
+      "id": 138,
+      "title": "Last October",
+      "artist": "Cosmo's Midnight",
+      "aus": true,
+      "spotify": "2mQI9h4mI5MlHJGnF2WJSU",
+      "apple": "6763234273"
+    },
+    {
+      "id": 139,
+      "title": "Retaliate",
+      "artist": "Cry Club",
+      "aus": true,
+      "spotify": "47RyEjIImq4jgIfFwmVxMi",
+      "apple": "1857494931"
+    },
+    {
+      "id": 140,
+      "title": "ceebs",
+      "artist": "Cult Shφtta, DON!, Jords & 4orttune",
+      "aus": true,
+      "spotify": "02Y5Bws98YGbeQxIkLhSTS",
+      "apple": "1868813401"
+    },
+    {
+      "id": 141,
+      "title": "I WANT YOU",
+      "artist": "Daezy",
+      "aus": true,
+      "spotify": "519xfEApcRu2x8WFCD3JEj",
+      "apple": "6807410287"
+    },
+    {
+      "id": 146,
+      "title": "Hello [triple j Like A Version 2026]",
+      "artist": "daine",
+      "aus": true,
+      "spotify": "6B8XcuiJW6IR8YUEfwCfbi",
+      "apple": "6817116275"
+    },
+    {
+      "id": 144,
+      "title": "I Used to Kill",
+      "artist": "daine",
+      "aus": true,
+      "spotify": "3gYVnxigZWCagL1LLn6egS",
+      "apple": "6769934916"
+    },
+    {
+      "id": 143,
+      "title": "Love Love (Love Love)",
+      "artist": "daine",
+      "aus": true,
+      "spotify": "3tecKlv6qLZp70EbU0AfxD",
+      "apple": "6781383162"
+    },
+    {
+      "id": 142,
+      "title": "PQC",
+      "artist": "daine",
+      "aus": true,
+      "spotify": "0bP1I4aL8vehpEkXQ3dmgO",
+      "apple": "6769934424"
+    },
+    {
+      "id": 145,
+      "title": "Product of Profit (P.O.P)",
+      "artist": "daine",
+      "aus": true,
+      "spotify": "1XnNDJViFRxCmktJ3EEKWh",
+      "apple": "6769934908"
+    },
+    {
+      "id": 945,
+      "title": "Whiskey Driven",
+      "artist": "Daisy Kilbourne",
+      "aus": true,
+      "spotify": "4DhPD9Ipk2PmouKSpLadYs",
+      "apple": "1864780569"
+    },
+    {
+      "id": 147,
+      "title": "Wishbone",
+      "artist": "Darcie Haven",
+      "aus": true,
+      "spotify": "7i3h2gKgOpVgEPSDQXK7eN",
+      "apple": "1892369097"
+    },
+    {
+      "id": 148,
+      "title": "Used To",
+      "artist": "Day We Ran",
+      "aus": true,
+      "spotify": "3m9DyEgwXzoDXebPqosRgT",
+      "apple": "6766584949"
+    },
+    {
+      "id": 149,
+      "title": "WHATS THE MOVE?",
+      "artist": "Day1",
+      "aus": true,
+      "spotify": "7M21Lgr6PWpnF0yigusVxI",
+      "apple": "6786551948"
+    },
+    {
+      "id": 150,
+      "title": "Actin' Tough",
+      "artist": "Dean Turnley",
+      "aus": true,
+      "spotify": "507j66jaEEUU11uFSTOHFM",
+      "apple": "1881996627"
+    },
+    {
+      "id": 151,
+      "title": "Break Bread",
+      "artist": "DEM MOB",
+      "aus": true,
+      "spotify": "1IH2cY6YOptYclJFmIr0l4",
+      "apple": "1889492109"
+    },
+    {
+      "id": 946,
+      "title": "Complicated",
+      "artist": "DEM MOB & Djanaba",
+      "aus": true,
+      "spotify": "03PzXJ9aMLK4QgTnL7lOmK",
+      "apple": "6825766680"
+    },
+    {
+      "id": 152,
+      "title": "DIFFERENCE [Ft. Yebba]",
+      "artist": "Denzel Curry & Kenneth Blume",
+      "aus": false,
+      "spotify": "1qHqHoENhzVRJVNW3atibD",
+      "apple": "6788466287"
+    },
+    {
+      "id": 153,
+      "title": "LIT EFFECT [Ft. Bktherula & LAZER DIM 700]",
+      "artist": "Denzel Curry & The Scythe",
+      "aus": false,
+      "spotify": "3WqMNIr7PwpmQOovAoyjaJ",
+      "apple": "1888625056"
+    },
+    {
+      "id": 156,
+      "title": "best friend",
+      "artist": "Dev Lemons",
+      "aus": false,
+      "spotify": "2w7vsxbXzWdgAACGE3wp5u",
+      "apple": "6796856895"
+    },
+    {
+      "id": 155,
+      "title": "eat the pavement",
+      "artist": "Dev Lemons",
+      "aus": false,
+      "spotify": "5WnxvPtkEJ31yXF8ZPwQr2",
+      "apple": "6775375377"
+    },
+    {
+      "id": 157,
+      "title": "in the middle of the night",
+      "artist": "Dev Lemons",
+      "aus": false,
+      "spotify": "4jmJRk8jb4hH4cmEXFhBET",
+      "apple": "6778074379"
+    },
+    {
+      "id": 158,
+      "title": "DANCEHEAD",
+      "artist": "DEVAURA",
+      "aus": true,
+      "spotify": "2tXjGN9f9LVYWC7RROErvn",
+      "apple": "1857546243"
+    },
+    {
+      "id": 159,
+      "title": "HOME",
+      "artist": "DEVAURA",
+      "aus": true,
+      "spotify": "5h3s7DuhKOOHPPHgMynX73",
+      "apple": "1874799242"
+    },
+    {
+      "id": 160,
+      "title": "I Wanna Be Down [triple j Like A Version 2026]",
+      "artist": "DEVAURA",
+      "aus": true,
+      "spotify": "1D9xWrfuDAz5zZr2vfEfR8",
+      "apple": "6791490419"
+    },
+    {
+      "id": 947,
+      "title": "CÉLINE DION (BACK TO SENDER)",
+      "artist": "DEVAURA & DRIZZZ",
+      "aus": true,
+      "spotify": "2zrn5j6m5RyCI8P5aCWZdh",
+      "apple": "6828246741"
+    },
+    {
+      "id": 161,
+      "title": "snake the drain",
+      "artist": "Devon Again",
+      "aus": false,
+      "spotify": "0Si5ByBdGENpWVZ9JafxFR",
+      "apple": "6771506655"
+    },
+    {
+      "id": 162,
+      "title": "Call Me For A Good Time",
+      "artist": "DICE",
+      "aus": true,
+      "spotify": "15Hxn8j9iVrhBkf4F5phDC",
+      "apple": "6778482058"
+    },
+    {
+      "id": 163,
+      "title": "Cooler",
+      "artist": "DICE",
+      "aus": true,
+      "spotify": "6qpjzxe83v9i0yQiofIiAX",
+      "apple": "1882176361"
+    },
+    {
+      "id": 164,
+      "title": "Echo",
+      "artist": "DICE",
+      "aus": true,
+      "spotify": "4hfDYojXgzAYIR8NePfhKR",
+      "apple": "1892009413"
+    },
+    {
+      "id": 165,
+      "title": "Deeper",
+      "artist": "Disclosure & Leon Thomas",
+      "aus": false,
+      "spotify": "3hpuSKYKfjDPopXtU0OnWI",
+      "apple": "1851214638"
+    },
+    {
+      "id": 166,
+      "title": "Head Chef",
+      "artist": "Divers",
+      "aus": true,
+      "spotify": "7CJOpdZExMUimvvzKpc6rf",
+      "apple": "1878201112"
+    },
+    {
+      "id": 167,
+      "title": "The Mouse",
+      "artist": "Divers",
+      "aus": true,
+      "spotify": "3i2rjBcpRDhDESxfq5sYh1",
+      "apple": "1889910868"
+    },
+    {
+      "id": 168,
+      "title": "Focus On Me",
+      "artist": "Dizzy Days",
+      "aus": true,
+      "spotify": "3HttBN1nby9x0bvMYXqIce",
+      "apple": "6769357391"
+    },
+    {
+      "id": 169,
+      "title": "Lately",
+      "artist": "Dizzy Days",
+      "aus": true,
+      "spotify": "4oJgpxKsmgDERXIq6lwbqk",
+      "apple": "1873270580"
+    },
+    {
+      "id": 170,
+      "title": "Over & Over",
+      "artist": "Dizzy Days",
+      "aus": true,
+      "spotify": "370uktGT65PND5exrojZZy",
+      "apple": "1889518853"
+    },
+    {
+      "id": 171,
+      "title": "The Wave [Ft. just lil]",
+      "artist": "DJ Seinfeld",
+      "aus": false,
+      "spotify": "1xIbvPoDlX5c143CNWlp1S",
+      "apple": "1871227337"
+    },
+    {
+      "id": 172,
+      "title": "Fail-safe",
+      "artist": "DJ_Dave",
+      "aus": false,
+      "spotify": "3a8iTdYCX6sxmb3Vq4VtR9",
+      "apple": "1893808625"
+    },
+    {
+      "id": 173,
+      "title": "Buster",
+      "artist": "Djanaba & Hylander",
+      "aus": true,
+      "spotify": "4sysYECdYekuLUXThVgOf7",
+      "apple": "1859857164"
+    },
+    {
+      "id": 177,
+      "title": "Emailz",
+      "artist": "DMA'S",
+      "aus": true,
+      "spotify": "2rGaO3kO003kM8k9rBYClO",
+      "apple": "6762935759"
+    },
+    {
+      "id": 176,
+      "title": "Heatin Park",
+      "artist": "DMA'S",
+      "aus": true,
+      "spotify": "6yiZojYqPqkHTyAXcYN1Ca",
+      "apple": "6762935758"
+    },
+    {
+      "id": 178,
+      "title": "Hurracane",
+      "artist": "DMA'S",
+      "aus": true,
+      "spotify": "1xSQFAP6pfng02tJa1jnLc",
+      "apple": "6762935756"
+    },
+    {
+      "id": 175,
+      "title": "Killing Time",
+      "artist": "DMA'S",
+      "aus": true,
+      "spotify": "4Vey6RaBSbEYvBJi5mpwEE",
+      "apple": "6762935757"
+    },
+    {
+      "id": 174,
+      "title": "My Baby's Place",
+      "artist": "DMA'S",
+      "aus": true,
+      "spotify": "2eHv4fUzvDqODpziNznK7l",
+      "apple": "6822981139"
+    },
+    {
+      "id": 179,
+      "title": "girl, get up. [Ft. SZA]",
+      "artist": "Doechii",
+      "aus": false,
+      "spotify": "2igNvPf7RLTZG688Mx8GtU",
+      "apple": "1865239527"
+    },
+    {
+      "id": 948,
+      "title": "Addicted To Bass [Dom Dolla Relapse]",
+      "artist": "Dom Dolla & Puretone",
+      "aus": true,
+      "spotify": "0umvGSFCXSyrHGcXKwsvCg",
+      "apple": "1879803384"
+    },
+    {
+      "id": 181,
+      "title": "DANGER DANGER [Ft. Skepta]",
+      "artist": "Dom Dolla & Solomun",
+      "aus": true,
+      "spotify": "4PyDd3GxUijMVOdJA2IQEG",
+      "apple": "6815033840"
+    },
+    {
+      "id": 182,
+      "title": "Don't Worry Baby",
+      "artist": "Dom Dolla & Tiga",
+      "aus": true,
+      "spotify": "4nuw7DBPuiNHGSeUqkAEb4",
+      "apple": "6762437637"
+    },
+    {
+      "id": 186,
+      "title": "Boylife In America [triple j Like A Version 2026]",
+      "artist": "Dominic Fike",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 185,
+      "title": "PANGEA",
+      "artist": "Dominic Fike",
+      "aus": false,
+      "spotify": "0BA0Gdyz3UK8PJC7c44lK7",
+      "apple": "6805707172"
+    },
+    {
+      "id": 183,
+      "title": "WALLFLOWER",
+      "artist": "Dominic Fike",
+      "aus": false,
+      "spotify": "0IeBxP5BlIH2BDhQYVsRq3",
+      "apple": "6805707170"
+    },
+    {
+      "id": 184,
+      "title": "SMALL TOWN",
+      "artist": "Dominic Fike, Gabriel Jacoby & Emma Ogier",
+      "aus": false,
+      "spotify": "3i1eMUF4POV3G1xkQIisoN",
+      "apple": "6805707171"
+    },
+    {
+      "id": 189,
+      "title": "ATM",
+      "artist": "Don Toliver",
+      "aus": false,
+      "spotify": "0FrESd7LNffZyGZ37VuSmH",
+      "apple": "1871258339"
+    },
+    {
+      "id": 188,
+      "title": "Body",
+      "artist": "Don Toliver",
+      "aus": false,
+      "spotify": "0FlcmZ13DGRmscCroro9GO",
+      "apple": "1871258331"
+    },
+    {
+      "id": 190,
+      "title": "E85",
+      "artist": "Don Toliver",
+      "aus": false,
+      "spotify": "3B4cjvGlPvyBLNG3AzEgkZ",
+      "apple": "1871258330"
+    },
+    {
+      "id": 191,
+      "title": "Secondhand [Ft. Rema]",
+      "artist": "Don Toliver",
+      "aus": false,
+      "spotify": "4Z5KKoBGxpJo8YbDcGQXd5",
+      "apple": "1871258333"
+    },
+    {
+      "id": 193,
+      "title": "Buried Alive",
+      "artist": "Down And Out",
+      "aus": true,
+      "spotify": "4Vl8hvTMCjTrN3amHsFas4",
+      "apple": "6812211839"
+    },
+    {
+      "id": 192,
+      "title": "Messiah",
+      "artist": "Down And Out",
+      "aus": true,
+      "spotify": "2tqTobOiJUwNXT4EpPrsU4",
+      "apple": "1882992608"
+    },
+    {
+      "id": 195,
+      "title": "2 Hard 4 The Radio",
+      "artist": "Drake",
+      "aus": false,
+      "spotify": "7COiiObIVJIdBcW3J43Iy2",
+      "apple": "6769568610"
+    },
+    {
+      "id": 194,
+      "title": "Janice STFU",
+      "artist": "Drake",
+      "aus": false,
+      "spotify": "514joG57v4yKTsfQmz7stz",
+      "apple": "6769568596"
+    },
+    {
+      "id": 196,
+      "title": "National Treasures",
+      "artist": "Drake",
+      "aus": false,
+      "spotify": "393OFJFZKIIv66JmJcNm9D",
+      "apple": "6769649582"
+    },
+    {
+      "id": 198,
+      "title": "Ran To Atlanta",
+      "artist": "Drake, Future & Molly Santana",
+      "aus": false,
+      "spotify": "3DK90400cDlV5WUJPraMph",
+      "apple": "6769568597"
+    },
+    {
+      "id": 199,
+      "title": "Real!",
+      "artist": "Dream Boat",
+      "aus": true,
+      "spotify": "1yxpRDrcK5ExwNiThPa9Uh",
+      "apple": "6818580613"
+    },
+    {
+      "id": 200,
+      "title": "Rarrandharr",
+      "artist": "Drifting Clouds",
+      "aus": true,
+      "spotify": "6bUvsJ3XKCtgObS1RIO7Z0",
+      "apple": "6764162078"
+    },
+    {
+      "id": 202,
+      "title": "Priceless",
+      "artist": "DRIZZZ",
+      "aus": true,
+      "spotify": "2zfvZzXyIwx0FdGoDU2WWC",
+      "apple": "1874278977"
+    },
+    {
+      "id": 201,
+      "title": "VENTIN",
+      "artist": "DRIZZZ",
+      "aus": true,
+      "spotify": "2NMa13i7VhlDEwiwM4Hwgk",
+      "apple": "1891058372"
+    },
+    {
+      "id": 203,
+      "title": "Sharks",
+      "artist": "Dune Rats",
+      "aus": true,
+      "spotify": "1Q5izvlLFm6gQZyaxJHEHy",
+      "apple": "1863382400"
+    },
+    {
+      "id": 204,
+      "title": "BLEACH",
+      "artist": "Ecca Vandal",
+      "aus": true,
+      "spotify": "2ueiBDZUzMUvQGAA8CMFiI",
+      "apple": "1869795882"
+    },
+    {
+      "id": 207,
+      "title": "EYES SHUT",
+      "artist": "Ecca Vandal",
+      "aus": true,
+      "spotify": "7gxeA9FacXcZMWfNOe6LL4",
+      "apple": "1886485696"
+    },
+    {
+      "id": 206,
+      "title": "SORRY! CRASH!",
+      "artist": "Ecca Vandal",
+      "aus": true,
+      "spotify": "2jN608XWLNlnuxTgBs0sPO",
+      "apple": "1886485698"
+    },
+    {
+      "id": 205,
+      "title": "VERTICAL WORLDS",
+      "artist": "Ecca Vandal",
+      "aus": true,
+      "spotify": "0vpUOgjK7BmMv6YE2bnpQA",
+      "apple": "1886485699"
+    },
+    {
+      "id": 951,
+      "title": "Lick The Flame",
+      "artist": "effe",
+      "aus": true,
+      "spotify": "32TOQ5loDzoipxm7qLgkv3",
+      "apple": "6764562216"
+    },
+    {
+      "id": 208,
+      "title": "Tears Always Burn",
+      "artist": "effe",
+      "aus": true,
+      "spotify": "5eRigJE4gYutJ6YY0aZL10",
+      "apple": "6793798493"
+    },
+    {
+      "id": 211,
+      "title": "Catching Up/YOLO",
+      "artist": "Egoism",
+      "aus": true,
+      "spotify": "0QFMAzQFHA1ZQEGUFWzLma",
+      "apple": "1879688067"
+    },
+    {
+      "id": 210,
+      "title": "It Takes Two",
+      "artist": "Egoism",
+      "aus": true,
+      "spotify": "6L951VdYHOg9WsI9PJkuET",
+      "apple": "6797378178"
+    },
+    {
+      "id": 209,
+      "title": "Summer Again, Sung to the End",
+      "artist": "Egoism",
+      "aus": true,
+      "spotify": "2Gyyp0vl2wqRZ1hSya44TX",
+      "apple": "1888972686"
+    },
+    {
+      "id": 952,
+      "title": "I Need Your Connection",
+      "artist": "EGOISM",
+      "aus": true,
+      "spotify": "59qourBUJmUNiG7n4YLfyG",
+      "apple": "6827105999"
+    },
+    {
+      "id": 212,
+      "title": "i wanna waste my time with you on my mind",
+      "artist": "eli wan",
+      "aus": true,
+      "spotify": "0XcWat8cgEbPtlqzjBDVjH",
+      "apple": "6797472108"
+    },
+    {
+      "id": 213,
+      "title": "WANNA BE THERE",
+      "artist": "emjaysoul, Dylan Atlantis, Zion Garcia, Sollyy, Guano C, Station Hayds & Askro Ice Cold",
+      "aus": true,
+      "spotify": "4HRCcCDnAD0X6lrdKnsSMw",
+      "apple": "1887540003"
+    },
+    {
+      "id": 214,
+      "title": "Birds Of A Feather [Ft. Drifting Clouds] [triple j Like A Version 2026]",
+      "artist": "Emma Donovan",
+      "aus": true,
+      "spotify": "58wsig52MKBRrV3kvzt1gl",
+      "apple": "6790256753"
+    },
+    {
+      "id": 216,
+      "title": "Medicine",
+      "artist": "Emma Louise",
+      "aus": true,
+      "spotify": "1A3G4OXseKQZUrFD5U5ZSU",
+      "apple": "1869392116"
+    },
+    {
+      "id": 215,
+      "title": "Nothing Could Tear Us Apart",
+      "artist": "Emma Louise",
+      "aus": true,
+      "spotify": "3CUS5l2hGWvfEj1USkKgm0",
+      "apple": "1871157242"
+    },
+    {
+      "id": 217,
+      "title": "UGLY",
+      "artist": "Ennaria",
+      "aus": true,
+      "spotify": "7x1xAdLwl5LHic56Vwx0aw",
+      "apple": "1894458256"
+    },
+    {
+      "id": 219,
+      "title": "Saigon",
+      "artist": "Erica Avenue",
+      "aus": true,
+      "spotify": "7eqH0z0adPBaJ0u9vD0eTr",
+      "apple": "6784682040"
+    },
+    {
+      "id": 218,
+      "title": "Something as Good as Us",
+      "artist": "Erica Avenue",
+      "aus": true,
+      "spotify": "0Q5no1yO2creKrHw80GIlE",
+      "apple": "1856635329"
+    },
+    {
+      "id": 221,
+      "title": "Omens",
+      "artist": "EsDeeKid",
+      "aus": false,
+      "spotify": "28NKduvWszfoQSU3k5p7vg",
+      "apple": "1872546206"
+    },
+    {
+      "id": 220,
+      "title": "RockWave",
+      "artist": "EsDeeKid",
+      "aus": false,
+      "spotify": "7umWv57SsTnh1P4FFTa8bg",
+      "apple": "6781031400"
+    },
+    {
+      "id": 222,
+      "title": "Muse",
+      "artist": "Esha Tewari",
+      "aus": true,
+      "spotify": "6bsfzY8dSLCZPXG15y4nsJ",
+      "apple": "6783303551"
+    },
+    {
+      "id": 223,
+      "title": "Where Our Streets Met",
+      "artist": "Esha Tewari",
+      "aus": true,
+      "spotify": "45AqesrrtlFfeyBU3dv9mN",
+      "apple": "6783305102"
+    },
+    {
+      "id": 224,
+      "title": "reckless and arranged - day 56",
+      "artist": "Ethan French",
+      "aus": true,
+      "spotify": "5brYKTgX2J3dZgu8dwjJfb",
+      "apple": "6772054559"
+    },
+    {
+      "id": 225,
+      "title": "sight of me - day 10",
+      "artist": "Ethan French",
+      "aus": true,
+      "spotify": "3qrU5eHFcrmpk1sJE4j5Ct",
+      "apple": "6775666808"
+    },
+    {
+      "id": 226,
+      "title": "Angels and Fuselage [triple j Like A Version 2026]",
+      "artist": "Ethel Cain",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 227,
+      "title": "Blow The Speaker .",
+      "artist": "fakemink",
+      "aus": false,
+      "spotify": "27P75rHB4CvezhpyTJvn18",
+      "apple": "6804861822"
+    },
+    {
+      "id": 229,
+      "title": "Love is a Dog from Hell .",
+      "artist": "fakemink",
+      "aus": false,
+      "spotify": "6FTBFONYDv1QUOVVtbUB7b",
+      "apple": "6804865078"
+    },
+    {
+      "id": 230,
+      "title": "Night, Blooming Jasmine .",
+      "artist": "fakemink",
+      "aus": false,
+      "spotify": "4WKUmjoUeYkzyoEvTbiVdW",
+      "apple": "6804862326"
+    },
+    {
+      "id": 228,
+      "title": "Playlist .",
+      "artist": "fakemink",
+      "aus": false,
+      "spotify": "2cPU1MnlgHgeUKjaX7ZBKb",
+      "apple": "6804863650"
+    },
+    {
+      "id": 231,
+      "title": "Chiltern Firehouse .",
+      "artist": "fakemink & Skepta",
+      "aus": false,
+      "spotify": "4qS0HFIVCwj0AS3zR7hdyi",
+      "apple": "6818658882"
+    },
+    {
+      "id": 234,
+      "title": "Call It What You Want",
+      "artist": "Fat Dog",
+      "aus": false,
+      "spotify": "7M3KXts1VYicFwyjNcdWRs",
+      "apple": "6774692714"
+    },
+    {
+      "id": 233,
+      "title": "Cancel Me (I'm Tired)",
+      "artist": "Fat Dog",
+      "aus": false,
+      "spotify": "5cYKa4Cowu3Xl6qD2Mh2e6",
+      "apple": "6774692711"
+    },
+    {
+      "id": 232,
+      "title": "Go Fuck Urself",
+      "artist": "Fat Dog",
+      "aus": false,
+      "spotify": "6Jr1FqvrGFjYJgUzaS8CGP",
+      "apple": "1894253254"
+    },
+    {
+      "id": 235,
+      "title": "L.U.C.K.Y",
+      "artist": "Fcukers",
+      "aus": false,
+      "spotify": "1KoTSKG0vs2vbzMvrbpWjp",
+      "apple": "1861895147"
+    },
+    {
+      "id": 236,
+      "title": "Lonely",
+      "artist": "Fcukers",
+      "aus": false,
+      "spotify": "2hCM8z2UlTDQV9yXjga8Ox",
+      "apple": "1861895300"
+    },
+    {
+      "id": 954,
+      "title": "Only One",
+      "artist": "Fcukers",
+      "aus": false,
+      "spotify": "2Df1qZun61Mrj4xo6ndtTy",
+      "apple": "6812477315"
+    },
+    {
+      "id": 237,
+      "title": "Rain",
+      "artist": "FISHER",
+      "aus": true,
+      "spotify": "1zB4PS1IM9J1bisacyxAUZ",
+      "apple": "1868792119"
+    },
+    {
+      "id": 238,
+      "title": "What A Life",
+      "artist": "FISHER & Florence Arman",
+      "aus": true,
+      "spotify": "17Yb6SqefJod2ANofe8kZg",
+      "apple": "6777071966"
+    },
+    {
+      "id": 239,
+      "title": "Staring At The Sun",
+      "artist": "FISHER & LAUREL",
+      "aus": true,
+      "spotify": "670PD9AHJ6LvGeSVHUTWEL",
+      "apple": "6820037574"
+    },
+    {
+      "id": 240,
+      "title": "Favour",
+      "artist": "FISHER & Tones And I",
+      "aus": true,
+      "spotify": "3dltnNdpRDtPMydcL8eMSR",
+      "apple": "1888323880"
+    },
+    {
+      "id": 241,
+      "title": "On Your Mind [Ft. Lil Yachty]",
+      "artist": "FKA twigs",
+      "aus": false,
+      "spotify": "21C6u4k9di4S7w4JsQS1k7",
+      "apple": "6781433176"
+    },
+    {
+      "id": 245,
+      "title": "7563",
+      "artist": "Florence Road",
+      "aus": false,
+      "spotify": "2vJPGLhq3pub8fG9wAFN0Y",
+      "apple": "6793262776"
+    },
+    {
+      "id": 242,
+      "title": "Hanging Out To Dry",
+      "artist": "Florence Road",
+      "aus": false,
+      "spotify": "1GZ5KqHOdkU0cZoz1JfQo8",
+      "apple": "6779736630"
+    },
+    {
+      "id": 244,
+      "title": "Rabbits Can Swim",
+      "artist": "Florence Road",
+      "aus": false,
+      "spotify": "7Gd2oawSmPedbykPjqQJe5",
+      "apple": "1883155913"
+    },
+    {
+      "id": 246,
+      "title": "Wish Upon You",
+      "artist": "Florence Road",
+      "aus": false,
+      "spotify": "5S6Lu1hiwmipUZZV4g9n1Z",
+      "apple": "6813629982"
+    },
+    {
+      "id": 251,
+      "title": "Japan",
+      "artist": "Fontaines D.C.",
+      "aus": false,
+      "spotify": "29USgREdEXy48zHm3OnhAZ",
+      "apple": "6792085543"
+    },
+    {
+      "id": 247,
+      "title": "Marianne",
+      "artist": "Fontaines D.C.",
+      "aus": false,
+      "spotify": "6OciU5g0hekPBP9MqbCKFs",
+      "apple": "6792085056"
+    },
+    {
+      "id": 250,
+      "title": "Mimesis",
+      "artist": "Fontaines D.C.",
+      "aus": false,
+      "spotify": "0nLkVbVlIYIPsCTUYYiOuu",
+      "apple": "6792085060"
+    },
+    {
+      "id": 249,
+      "title": "Six Shot Morning",
+      "artist": "Fontaines D.C.",
+      "aus": false,
+      "spotify": "3GOOBbC0uedCdUQZfSrwOp",
+      "apple": "6792085054"
+    },
+    {
+      "id": 248,
+      "title": "Tongue",
+      "artist": "Fontaines D.C.",
+      "aus": false,
+      "spotify": "1tRUDLDDssC0OWOYjoOlId",
+      "apple": "6806364408"
+    },
+    {
+      "id": 252,
+      "title": "Keepsake",
+      "artist": "Fool Nelson",
+      "aus": true,
+      "spotify": "5Kp7StD6u2gQP9Di1mUnyJ",
+      "apple": "6766239215"
+    },
+    {
+      "id": 253,
+      "title": "Massive",
+      "artist": "FOURA",
+      "aus": true,
+      "spotify": "0NUwiZvVl2RaQRxGAGyn8K",
+      "apple": "6762784084"
+    },
+    {
+      "id": 254,
+      "title": "U Should Not Be Doing That [triple j Like A Version 2026]",
+      "artist": "Franz Ferdinand",
+      "aus": false,
+      "spotify": "2aOL1iZoORBRhIUV0VBnk8",
+      "apple": "1870442009"
+    },
+    {
+      "id": 255,
+      "title": "Lights Burn Dimmer",
+      "artist": "Fred again.. & Jamie T",
+      "aus": false,
+      "spotify": "0ABgQEAsfdvwtOyCe113lt",
+      "apple": "1874902790"
+    },
+    {
+      "id": 256,
+      "title": "skins",
+      "artist": "FRIDAY*",
+      "aus": true,
+      "spotify": "59JLmPHHjlpHZv9vIZeoIk",
+      "apple": "1861115768"
+    },
+    {
+      "id": 257,
+      "title": "Creep",
+      "artist": "Frost Children",
+      "aus": false,
+      "spotify": "0sVwFUDyDI5ZVFuS3bl3NE",
+      "apple": "6778593158"
+    },
+    {
+      "id": 258,
+      "title": "Hold On",
+      "artist": "FUKHED",
+      "aus": true,
+      "spotify": "3CjP5YfkcjAwzN3leFXNex",
+      "apple": "6794604578"
+    },
+    {
+      "id": 260,
+      "title": "LEZ GO!",
+      "artist": "G Flip & The Beaches",
+      "aus": true,
+      "spotify": "74UbZ0pZNzws8aaOc455kC",
+      "apple": "1876322724"
+    },
+    {
+      "id": 956,
+      "title": "Benny's Video",
+      "artist": "Gang Of Youths",
+      "aus": true,
+      "spotify": "5N4sQdc3npLGzNfjg8kxlY",
+      "apple": "6830996912"
+    },
+    {
+      "id": 261,
+      "title": "Things Take Time",
+      "artist": "Gang Of Youths",
+      "aus": true,
+      "spotify": "6FDIHTvOLT5HC4LqtZPWaE",
+      "apple": "6794962325"
+    },
+    {
+      "id": 262,
+      "title": "STORM II",
+      "artist": "GENER8ION & Yung Lean",
+      "aus": false,
+      "spotify": "0FZd4IaxB12sUTKSUUGwWq",
+      "apple": "1890018672"
+    },
+    {
+      "id": 265,
+      "title": "LIFE KEEPS GOING",
+      "artist": "Genesis Owusu",
+      "aus": true,
+      "spotify": "4ep8mJAaommVNyQ7q0dDpa",
+      "apple": "1887196758"
+    },
+    {
+      "id": 263,
+      "title": "Paint It Black [triple j Like A Version 2026]",
+      "artist": "Genesis Owusu",
+      "aus": true,
+      "spotify": "1tDueLdNpEPKpQ8BCAjSs7",
+      "apple": "6768892253"
+    },
+    {
+      "id": 264,
+      "title": "STAMPEDE",
+      "artist": "Genesis Owusu",
+      "aus": true,
+      "spotify": "42kLuGRNGRl1bHqfCf6qpA",
+      "apple": "1868995802"
+    },
+    {
+      "id": 957,
+      "title": "HUMAN AGAIN",
+      "artist": "Genesis Owusu & KYE",
+      "aus": true,
+      "spotify": "3uP7jqdt4haiuL4acLhrDY",
+      "apple": "6778046794"
+    },
+    {
+      "id": 267,
+      "title": "FALLING BOTH WAYS",
+      "artist": "Genesis Owusu & Ladyhawke",
+      "aus": true,
+      "spotify": "3kGAbm2ZDFUdwqEpaHf4l3",
+      "apple": "1887196747"
+    },
+    {
+      "id": 268,
+      "title": "Stupid Question",
+      "artist": "George Alice",
+      "aus": true,
+      "spotify": "75BQHXuQjH652IckM07Te7",
+      "apple": "6763124076"
+    },
+    {
+      "id": 958,
+      "title": "Rearranging Chairs on the Titanic",
+      "artist": "Georgia Maq",
+      "aus": true,
+      "spotify": "5p4WOVtZJjLWtCepM3nL9L",
+      "apple": "6827294791"
+    },
+    {
+      "id": 269,
+      "title": "Never Knew",
+      "artist": "Ghost Care",
+      "aus": true,
+      "spotify": "24ZTWIyRaieRvo1G81QhBv",
+      "apple": "6772544900"
+    },
+    {
+      "id": 270,
+      "title": "Summertime Sadness [triple j Like A Version 2026]",
+      "artist": "Gigi Perez",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 271,
+      "title": "blue",
+      "artist": "girl in red",
+      "aus": false,
+      "spotify": "0RJB6ldc79QC6jW5OR2Pv1",
+      "apple": "6822855702"
+    },
+    {
+      "id": 272,
+      "title": "I Wanted To Kiss You",
+      "artist": "Gordon's Grandson",
+      "aus": true,
+      "spotify": "10NnbOIBSykbkqlhMcXCBp",
+      "apple": "6775317140"
+    },
+    {
+      "id": 273,
+      "title": "Contact",
+      "artist": "Gorgon City & Interplanetary Criminal",
+      "aus": false,
+      "spotify": "2BVyRnQTr2by4dvTdhP6LI",
+      "apple": "1859706444"
+    },
+    {
+      "id": 278,
+      "title": "Good Reason",
+      "artist": "Gracie Abrams",
+      "aus": false,
+      "spotify": "11GUkH18CKNFLKCHORkceJ",
+      "apple": "6766751159"
+    },
+    {
+      "id": 959,
+      "title": "Here You Come, There You Go",
+      "artist": "Gracie Abrams",
+      "aus": false,
+      "spotify": "2zUjgk6YpHn78MCzkj4R5B",
+      "apple": "6827357438"
+    },
+    {
+      "id": 275,
+      "title": "Hit the Wall",
+      "artist": "Gracie Abrams",
+      "aus": false,
+      "spotify": "61Oyg0lrAOMjBpEStqfOZ1",
+      "apple": "6766750846"
+    },
+    {
+      "id": 276,
+      "title": "Look at My Life",
+      "artist": "Gracie Abrams",
+      "aus": false,
+      "spotify": "4Yf6QS1hjFWT1qMqvpzNcK",
+      "apple": "6766751158"
+    },
+    {
+      "id": 277,
+      "title": "Minibar",
+      "artist": "Gracie Abrams",
+      "aus": false,
+      "spotify": "4bDlONk2X1TMBHKaf8tjCn",
+      "apple": "6766751167"
+    },
+    {
+      "id": 960,
+      "title": "Angie",
+      "artist": "Great Gable",
+      "aus": true,
+      "spotify": "240zlJ2Gz8ysA4WZzXtmMZ",
+      "apple": "6825657367"
+    },
+    {
+      "id": 280,
+      "title": "after all",
+      "artist": "grentperez",
+      "aus": true,
+      "spotify": "4UCuyeaovBIUlyeecxU9Q4",
+      "apple": "1891129595"
+    },
+    {
+      "id": 281,
+      "title": "always",
+      "artist": "grentperez",
+      "aus": true,
+      "spotify": "1Bsm0rnxPlaUJVvNb4yVHv",
+      "apple": "6800903135"
+    },
+    {
+      "id": 279,
+      "title": "boy that's loving you",
+      "artist": "grentperez",
+      "aus": true,
+      "spotify": "3zuhn8OqdMQFjrQdlZJ5Hw",
+      "apple": "1887625459"
+    },
+    {
+      "id": 964,
+      "title": "Coming Up For Air",
+      "artist": "Gretta Ray",
+      "aus": true,
+      "spotify": "0BBpIEMWMw1rhLEq08aHPU",
+      "apple": "6798560012"
+    },
+    {
+      "id": 963,
+      "title": "Every Aching Minute",
+      "artist": "Gretta Ray",
+      "aus": true,
+      "spotify": "1mxFh0yxb2lZzqdy8jFseo",
+      "apple": "6798560010"
+    },
+    {
+      "id": 962,
+      "title": "Heartsong",
+      "artist": "Gretta Ray",
+      "aus": true,
+      "spotify": "7J6LXFuf20mDxA44PvAstn",
+      "apple": "6798560008"
+    },
+    {
+      "id": 961,
+      "title": "iPod Touch [triple j Like A Version 2026]",
+      "artist": "Gretta Ray",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 282,
+      "title": "Swimming, Crying",
+      "artist": "Gretta Ray",
+      "aus": true,
+      "spotify": "2UGflaT34H95OkhndWi9GN",
+      "apple": "6775308485"
+    },
+    {
+      "id": 283,
+      "title": "ACCELERANDO",
+      "artist": "Grimes & VADAKIN",
+      "aus": false,
+      "spotify": "3Vv6jWPmzKXlaoKsVwNM0O",
+      "apple": "6813724957"
+    },
+    {
+      "id": 286,
+      "title": "Goal Post",
+      "artist": "GRUB",
+      "aus": true,
+      "spotify": "2oJUwKNnM0eysM2IZAkJNS",
+      "apple": "6785026615"
+    },
+    {
+      "id": 284,
+      "title": "Shake It",
+      "artist": "GRUB",
+      "aus": true,
+      "spotify": "3lXqDx5XuvQpb1ZXiLgD8l",
+      "apple": "6785026607"
+    },
+    {
+      "id": 285,
+      "title": "Stability Please",
+      "artist": "GRUB",
+      "aus": true,
+      "spotify": "1PjnxqQM72HuEltJJU0Bbo",
+      "apple": "6785026606"
+    },
+    {
+      "id": 287,
+      "title": "Nobody's Coming To Save You",
+      "artist": "Gurriers",
+      "aus": false,
+      "spotify": "2lL01F1CyWgBezFE48ubOK",
+      "apple": "6762375213"
+    },
+    {
+      "id": 289,
+      "title": "Nothing Happens Twice",
+      "artist": "Gurriers",
+      "aus": false,
+      "spotify": "5HLID19cbcYTq1eIMO9Cvb",
+      "apple": "6762375230"
+    },
+    {
+      "id": 288,
+      "title": "Pins",
+      "artist": "Gurriers",
+      "aus": false,
+      "spotify": "6yRYGU9qaSUuQB7G8ODwH7",
+      "apple": "6762375225"
+    },
+    {
+      "id": 290,
+      "title": "Waiting For Fisher",
+      "artist": "Gurriers",
+      "aus": false,
+      "spotify": "1i6RUTWpIoXKTdhcU1upVf",
+      "apple": "6762375233"
+    },
+    {
+      "id": 291,
+      "title": "Carry the Weight",
+      "artist": "Halsey",
+      "aus": false,
+      "spotify": "7p3oJMceNz5skGLw52ZOjY",
+      "apple": "6763611647"
+    },
+    {
+      "id": 292,
+      "title": "ocean mail",
+      "artist": "hanbee",
+      "aus": false,
+      "spotify": "0Hj430PIncM2dpgZAxPcue",
+      "apple": "6764666741"
+    },
+    {
+      "id": 293,
+      "title": "Tenpin Haven",
+      "artist": "Hannah Brewer",
+      "aus": true,
+      "spotify": "037GCaGsFkiqvMRRszTMrk",
+      "apple": "1883996600"
+    },
+    {
+      "id": 294,
+      "title": "Yes, Man",
+      "artist": "Hannah Brewer",
+      "aus": true,
+      "spotify": "1DyR1urVZMo5DeGdCI9dqS",
+      "apple": "1883996603"
+    },
+    {
+      "id": 295,
+      "title": "I Did You Wrong",
+      "artist": "Harry Hayes",
+      "aus": true,
+      "spotify": "2onMysrdB7Hg2q9W7foPOP",
+      "apple": "1872851361"
+    },
+    {
+      "id": 297,
+      "title": "Moolah",
+      "artist": "Harry Hayes",
+      "aus": true,
+      "spotify": "0rhWe6AnzLyusled6mZJHP",
+      "apple": "6799818572"
+    },
+    {
+      "id": 296,
+      "title": "We Go So Good Together",
+      "artist": "Harry Hayes",
+      "aus": true,
+      "spotify": "3zf1Lxm6UoqMlQEhNlaeSt",
+      "apple": "1890094712"
+    },
+    {
+      "id": 298,
+      "title": "Femme Hysteria",
+      "artist": "Haute & Freddy",
+      "aus": false,
+      "spotify": "2g8y30PtQ3jO7fR4wKQaOU",
+      "apple": "1862829982"
+    },
+    {
+      "id": 300,
+      "title": "Film Noir",
+      "artist": "Haute & Freddy",
+      "aus": false,
+      "spotify": "7DjfpeQoZzZv2DUe0kHaLT",
+      "apple": "6820809149"
+    },
+    {
+      "id": 299,
+      "title": "Touch Touch",
+      "artist": "Haute & Freddy",
+      "aus": false,
+      "spotify": "18fRO6IsVaKNn5HIdVraSA",
+      "apple": "6795697099"
+    },
+    {
+      "id": 1043,
+      "title": "Sit With",
+      "artist": "Headsend",
+      "aus": true,
+      "spotify": "7gAaTedliEH4NFFjvqpA5H",
+      "apple": "6802489661"
+    },
+    {
+      "id": 301,
+      "title": "Raindrops",
+      "artist": "Headwreck",
+      "aus": true,
+      "spotify": "1CSluefLN93FJlCwAzg7zN",
+      "apple": "1892134928"
+    },
+    {
+      "id": 966,
+      "title": "Ruckus",
+      "artist": "Headwreck",
+      "aus": true,
+      "spotify": "6CejZXDqqKrTQEnvodK7pg",
+      "apple": "6822966174"
+    },
+    {
+      "id": 967,
+      "title": "flow at?",
+      "artist": "Hellcat Speedracer & Kobie Dee",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 302,
+      "title": "Stay Blessed",
+      "artist": "Hellcat Speedracer & LEGZDINA",
+      "aus": true,
+      "spotify": "6I2J6iwtx4DpuFF5YX1Tav",
+      "apple": "1878009643"
+    },
+    {
+      "id": 303,
+      "title": "Light Up",
+      "artist": "Hermitude & Bob Vylan",
+      "aus": true,
+      "spotify": "7EZg1A0CSwGyLKIgLEr2Fl",
+      "apple": "1875293618"
+    },
+    {
+      "id": 304,
+      "title": "I Want Ya",
+      "artist": "Hermitude & IsGwan",
+      "aus": true,
+      "spotify": "46YPT8AJc1OTx8RxD0jJyQ",
+      "apple": "1877053769"
+    },
+    {
+      "id": 307,
+      "title": "Birthmark",
+      "artist": "Holly Hebe",
+      "aus": true,
+      "spotify": "5bsuHnZ6BTYlzwRdyozlHb",
+      "apple": "1875512776"
+    },
+    {
+      "id": 305,
+      "title": "Crying Your Eyes Out",
+      "artist": "Holly Hebe",
+      "aus": true,
+      "spotify": "6w2619tvHS0l5vT03rIfv9",
+      "apple": "6762796147"
+    },
+    {
+      "id": 308,
+      "title": "Nineteen",
+      "artist": "Holly Hebe",
+      "aus": true,
+      "spotify": "4clchIqDn1HNHvlYPxyGgT",
+      "apple": "6762796672"
+    },
+    {
+      "id": 306,
+      "title": "Swimsuit",
+      "artist": "Holly Hebe",
+      "aus": true,
+      "spotify": "24A442LL2PBvR27lvqyzIi",
+      "apple": "1871220530"
+    },
+    {
+      "id": 312,
+      "title": "Cruel World",
+      "artist": "Holly Humberstone",
+      "aus": false,
+      "spotify": "35fi0WcdAVM8w2znoNsD2x",
+      "apple": "1859630041"
+    },
+    {
+      "id": 311,
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone",
+      "aus": false,
+      "spotify": "4qpOmcLuLFjaSvmbQIq4ft",
+      "apple": "1859630040"
+    },
+    {
+      "id": 969,
+      "title": "Too Cute To Be Lonely",
+      "artist": "Holly Humberstone",
+      "aus": false,
+      "spotify": "5iZbOxJZ2Rmo2ECMXRHU9a",
+      "apple": "6810766342"
+    },
+    {
+      "id": 313,
+      "title": "White Noise",
+      "artist": "Holly Humberstone",
+      "aus": false,
+      "spotify": "0rjGD5jVtVbj131wDsfbJG",
+      "apple": "1859630229"
+    },
+    {
+      "id": 310,
+      "title": "Wild World [triple j Like A Version 2025]",
+      "artist": "Holly Humberstone",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 317,
+      "title": "Numb [triple j Like A Version 2026]",
+      "artist": "Hooligan Hefs",
+      "aus": true,
+      "spotify": "0Ap9bHFLoQnqkkMlpaH0v8",
+      "apple": "6786944512"
+    },
+    {
+      "id": 315,
+      "title": "Sixth Sense",
+      "artist": "Hooligan Hefs",
+      "aus": true,
+      "spotify": "6YjpYMUcEjCje7AXYxQZtL",
+      "apple": "1887231245"
+    },
+    {
+      "id": 316,
+      "title": "Stuntn",
+      "artist": "Hooligan Hefs",
+      "aus": true,
+      "spotify": "0JnJ0ORubtspUsia6Lzc8q",
+      "apple": "6763262298"
+    },
+    {
+      "id": 318,
+      "title": "Whistle",
+      "artist": "Hooligan Hefs & Savage",
+      "aus": true,
+      "spotify": "3npT8vIhMJQp3NYrs9FjAB",
+      "apple": "1876683697"
+    },
+    {
+      "id": 319,
+      "title": "Exclusive",
+      "artist": "Hooligan Hefs & Youngn Lipz",
+      "aus": true,
+      "spotify": "0uucUWlkXK5XxwNhc3ZHvG",
+      "apple": "1887798335"
+    },
+    {
+      "id": 320,
+      "title": "The Gap",
+      "artist": "horse",
+      "aus": true,
+      "spotify": "0QqS4DQq9tVaQZwP1977M7",
+      "apple": "1875895032"
+    },
+    {
+      "id": 321,
+      "title": "Under Your Sun",
+      "artist": "horse",
+      "aus": true,
+      "spotify": "2S9P8IWTjjx9o0JkChTaxM",
+      "apple": "6764528868"
+    },
+    {
+      "id": 325,
+      "title": "earth is turning",
+      "artist": "horsegiirL",
+      "aus": false,
+      "spotify": "7IIFoFNgzZJ5qE6GnyEkx9",
+      "apple": "1893373640"
+    },
+    {
+      "id": 324,
+      "title": "hands hands hands",
+      "artist": "horsegiirL",
+      "aus": false,
+      "spotify": "6v0b4hmfSGpOiflc6DWuGh",
+      "apple": "1893373639"
+    },
+    {
+      "id": 323,
+      "title": "only the best",
+      "artist": "horsegiirL",
+      "aus": false,
+      "spotify": "08LeW0FNtfMfPWPK94TlQp",
+      "apple": "1876048177"
+    },
+    {
+      "id": 322,
+      "title": "that's my beach!",
+      "artist": "horsegiirL",
+      "aus": false,
+      "spotify": "5Wshn1HCkONGNXAJ9zg0x5",
+      "apple": "1893373637"
+    },
+    {
+      "id": 326,
+      "title": "I Don't Think It's the Right Time for Emojis",
+      "artist": "Hot Mulligan",
+      "aus": false,
+      "spotify": "3fHEfRMc4AbKCENtLnbkse",
+      "apple": "1867552205"
+    },
+    {
+      "id": 327,
+      "title": "10 HRS",
+      "artist": "Human Movement",
+      "aus": true,
+      "spotify": "5gPo2F7Swj0goIYl7i6ASQ",
+      "apple": "1885044169"
+    },
+    {
+      "id": 328,
+      "title": "Go!",
+      "artist": "iKeda",
+      "aus": false,
+      "spotify": "4lCIrVa8wxC1ItHo7iUpc5",
+      "apple": "6787540997"
+    },
+    {
+      "id": 329,
+      "title": "Vibez",
+      "artist": "Inkabee",
+      "aus": true,
+      "spotify": "1k7ZsjfXM2fVjHB7CdO6A2",
+      "apple": "1882937348"
+    },
+    {
+      "id": 330,
+      "title": "Where Is The Love? [triple j Like A Version 2026]",
+      "artist": "Inkabee",
+      "aus": true,
+      "spotify": "12lnRfA6SNQz6WOt1aNIP0",
+      "apple": "1889361094"
+    },
+    {
+      "id": 331,
+      "title": "HOLD DA PHONE",
+      "artist": "Interplanetary Criminal & Silva Bumpa",
+      "aus": false,
+      "spotify": "2IKns7PcTCTa8WcrfF7tsY",
+      "apple": "6803151134"
+    },
+    {
+      "id": 332,
+      "title": "SAME SH!T",
+      "artist": "Isaiah Rashad",
+      "aus": false,
+      "spotify": "6gbcv097aD6bzPeUo2BLhl",
+      "apple": "1892543102"
+    },
+    {
+      "id": 333,
+      "title": "Lipgloss",
+      "artist": "Ivoris",
+      "aus": true,
+      "spotify": "6oAQWAZf1PNxRSrbKoY0SI",
+      "apple": "6779828709"
+    },
+    {
+      "id": 970,
+      "title": "Make U Blush",
+      "artist": "Ivoris",
+      "aus": true,
+      "spotify": "037MAvYyO35gv4vODbE3nC",
+      "apple": "6773771756"
+    },
+    {
+      "id": 334,
+      "title": "internet luv",
+      "artist": "Ixaras",
+      "aus": true,
+      "spotify": "2zWbkYVKhhrv0qT74Ct4y6",
+      "apple": "6809410020"
+    },
+    {
+      "id": 335,
+      "title": "Crossed Out",
+      "artist": "J Emz",
+      "aus": true,
+      "spotify": "3zOsjeYUu2MFa0qRP8PcLO",
+      "apple": "6809695589"
+    },
+    {
+      "id": 336,
+      "title": "Two Six",
+      "artist": "J. Cole",
+      "aus": false,
+      "spotify": "57ENogEkvFsU7Wmt3lvQMG",
+      "apple": "1875080974"
+    },
+    {
+      "id": 340,
+      "title": "Blind Lovin'",
+      "artist": "Jack Gray",
+      "aus": true,
+      "spotify": "2VNWAAT6IXcZnKjNmOPnF9",
+      "apple": "1885438782"
+    },
+    {
+      "id": 339,
+      "title": "Look At You",
+      "artist": "Jack Gray",
+      "aus": true,
+      "spotify": "3WQJSRxr74NVU2nAGKbux9",
+      "apple": "1885438789"
+    },
+    {
+      "id": 337,
+      "title": "Swimming In Jeans",
+      "artist": "Jack Gray",
+      "aus": true,
+      "spotify": "1aRUn0iZxcHJWvAcwXjesg",
+      "apple": "1885438783"
+    },
+    {
+      "id": 338,
+      "title": "Tattoos",
+      "artist": "Jack Gray",
+      "aus": true,
+      "spotify": "55IJRlxMamDtU7gzGerJKr",
+      "apple": "1868650391"
+    },
+    {
+      "id": 341,
+      "title": "Trade Places",
+      "artist": "Jack Harlow",
+      "aus": false,
+      "spotify": "3yBI1IVune0k7Tsmcy8BVh",
+      "apple": "1878823464"
+    },
+    {
+      "id": 971,
+      "title": "Borderline",
+      "artist": "Jack River",
+      "aus": true,
+      "spotify": "5Qj3cEnp9XuBFdVGmnHmZF",
+      "apple": "6824857227"
+    },
+    {
+      "id": 343,
+      "title": "Aeroplanes",
+      "artist": "JACOTÉNE",
+      "aus": true,
+      "spotify": "101tRf52n3KPEkORJUuHZz",
+      "apple": "6795608326"
+    },
+    {
+      "id": 342,
+      "title": "Tell Me (I Heard It From My Father)",
+      "artist": "JACOTÉNE",
+      "aus": true,
+      "spotify": "7wsFRm5jYAwtcl1qcQFN6D",
+      "apple": "6768721587"
+    },
+    {
+      "id": 344,
+      "title": "Naked",
+      "artist": "Jaguar Jonze",
+      "aus": true,
+      "spotify": "36wOqngqH5JAETL8EYIRIm",
+      "apple": "1888558040"
+    },
+    {
+      "id": 345,
+      "title": "Barbie Bebé",
+      "artist": "Jalmar & Pinky Promise",
+      "aus": true,
+      "spotify": "0NoCQ2q9FkIz7778sN3l2E",
+      "apple": "1876405976"
+    },
+    {
+      "id": 347,
+      "title": "Beauty Sleep",
+      "artist": "Jane Remover",
+      "aus": false,
+      "spotify": "1RrEB90qVYRsVE1DQsqwuJ",
+      "apple": "6813213903"
+    },
+    {
+      "id": 346,
+      "title": "So What?",
+      "artist": "Jane Remover",
+      "aus": false,
+      "spotify": "6NTCshSoJFNO35tFYZKiiY",
+      "apple": "1856018520"
+    },
+    {
+      "id": 348,
+      "title": "TAP TAP TAP!",
+      "artist": "Jazzy Dale",
+      "aus": true,
+      "spotify": "0e4TQO9bH7jSTv2DazmpZg",
+      "apple": "1878979033"
+    },
+    {
+      "id": 351,
+      "title": "All I'm Thinking About",
+      "artist": "Jem Cassar-Daley",
+      "aus": true,
+      "spotify": "6ZWHDNIoroLVwZtzKqKecV",
+      "apple": "6778690779"
+    },
+    {
+      "id": 349,
+      "title": "Clichés",
+      "artist": "Jem Cassar-Daley",
+      "aus": true,
+      "spotify": "1XEdMAAUhFYBF8NPkinmNK",
+      "apple": "1870136752"
+    },
+    {
+      "id": 352,
+      "title": "Into Sunsets",
+      "artist": "Jem Cassar-Daley",
+      "aus": true,
+      "spotify": "45N0YzlkCqoVRFQ4ctzTTJ",
+      "apple": "6778690773"
+    },
+    {
+      "id": 350,
+      "title": "Speak Now",
+      "artist": "Jem Cassar-Daley",
+      "aus": true,
+      "spotify": "1IdmdvRgbEhHPQZ6bJyzGB",
+      "apple": "1884181257"
+    },
+    {
+      "id": 353,
+      "title": "Who Can It Be Now? [triple j Like A Version 2026]",
+      "artist": "Jem Cassar-Daley",
+      "aus": true,
+      "spotify": "6Q9lIvNU9Dvhp9dsTOqL72",
+      "apple": "6810545039"
+    },
+    {
+      "id": 354,
+      "title": "Say My Name",
+      "artist": "JessB & Tasker",
+      "aus": true,
+      "spotify": "5DJKJkKlFxioS0K9VkNVmk",
+      "apple": "1854272153"
+    },
+    {
+      "id": 355,
+      "title": "American Heartthrob",
+      "artist": "Jett Blyton",
+      "aus": true,
+      "spotify": "3Fhu901YvfhYEvzkyKrQZz",
+      "apple": "1887513376"
+    },
+    {
+      "id": 356,
+      "title": "I Know You",
+      "artist": "Jewel Owusu",
+      "aus": true,
+      "spotify": "2Qnl7loD3A37dzheDhwFVF",
+      "apple": "6816061201"
+    },
+    {
+      "id": 972,
+      "title": "X",
+      "artist": "JHAYCO",
+      "aus": false,
+      "spotify": "2jxAeWwgNBd4XgYPn1POoX",
+      "apple": "6812477297"
+    },
+    {
+      "id": 357,
+      "title": "car crash",
+      "artist": "jigitz & Charlotte Plank",
+      "aus": true,
+      "spotify": "47z8JPQCgjtRcFqt1kUyoA",
+      "apple": "1888339561"
+    },
+    {
+      "id": 358,
+      "title": "thumbs",
+      "artist": "jigitz & Lambb",
+      "aus": false,
+      "spotify": "5UBJLjnWWPU2dPwhfyVYqy",
+      "apple": "6774542950"
+    },
+    {
+      "id": 359,
+      "title": "seeing stars",
+      "artist": "jigitz & venbee",
+      "aus": false,
+      "spotify": "4sVsOR2Gsi42ClWuzB1i9x",
+      "apple": "6791576339"
+    },
+    {
+      "id": 360,
+      "title": "idk idk",
+      "artist": "Jim Legxacy",
+      "aus": false,
+      "spotify": "3CZ0ba4RIVdv40FbjHpOEA",
+      "apple": "1886524286"
+    },
+    {
+      "id": 361,
+      "title": "Looking For A Reason",
+      "artist": "Joan & The Giants",
+      "aus": true,
+      "spotify": "5Xfz2hhQNnYqRakiVU9NiT",
+      "apple": "6791431836"
+    },
+    {
+      "id": 362,
+      "title": "Security [triple j Like A Version 2026]",
+      "artist": "Joey Valence & Brae",
+      "aus": false,
+      "spotify": "52LetYAtuQr8CkMu4eAziy",
+      "apple": "6771578759"
+    },
+    {
+      "id": 363,
+      "title": "LIGHTS GO OUT",
+      "artist": "John Summit",
+      "aus": false,
+      "spotify": "2iyMHe42Q6bY0mKp29KaHw",
+      "apple": "1870833473"
+    },
+    {
+      "id": 364,
+      "title": "WITH ME",
+      "artist": "John Summit & Julia Wolf",
+      "aus": false,
+      "spotify": "2LwVs4VcKzTgeqM0QaXDvh",
+      "apple": "1878538039"
+    },
+    {
+      "id": 365,
+      "title": "SHADES OF BLUE",
+      "artist": "John Summit, Devault & Julia Church",
+      "aus": false,
+      "spotify": "6Pr51Pbeeu9PXskLUBfaBf",
+      "apple": "1874015488"
+    },
+    {
+      "id": 368,
+      "title": "Bluffin [with The Kid LAROI]",
+      "artist": "Joji",
+      "aus": true,
+      "spotify": "0eh0TQK1S209s9kovG0EWf",
+      "apple": "6772951032"
+    },
+    {
+      "id": 367,
+      "title": "Hotel California",
+      "artist": "Joji",
+      "aus": false,
+      "spotify": "0haXcqxsgfbGTq6OYjLyIs",
+      "apple": "1849707040"
+    },
+    {
+      "id": 369,
+      "title": "Last of a Dying Breed",
+      "artist": "Joji",
+      "aus": false,
+      "spotify": "7b9FXvaDafdfqKuoq9ai5Q",
+      "apple": "6772950590"
+    },
+    {
+      "id": 366,
+      "title": "LOVE YOU LESS",
+      "artist": "Joji",
+      "aus": false,
+      "spotify": "4eFV1LfWlYCVJnPTuSo3db",
+      "apple": "1849706858"
+    },
+    {
+      "id": 371,
+      "title": "THEMSELVES",
+      "artist": "Jordan Ward",
+      "aus": false,
+      "spotify": "3vzSGr8Anj3SLaMrp613Gm",
+      "apple": "1845287173"
+    },
+    {
+      "id": 374,
+      "title": "Alive [Ft. Wizkid]",
+      "artist": "Jorja Smith",
+      "aus": false,
+      "spotify": "4LMRZo0fJ9UcfvVqvsn6CY",
+      "apple": "6774640667"
+    },
+    {
+      "id": 372,
+      "title": "Don't Leave",
+      "artist": "Jorja Smith",
+      "aus": false,
+      "spotify": "44kUOVs16iRf11YjO7aaRW",
+      "apple": "1872418573"
+    },
+    {
+      "id": 375,
+      "title": "I Lied, You Lied",
+      "artist": "Jorja Smith",
+      "aus": false,
+      "spotify": "4AtKiiVqo5lIZZBwfOmshW",
+      "apple": "6793253197"
+    },
+    {
+      "id": 373,
+      "title": "What's Done Is Done",
+      "artist": "Jorja Smith",
+      "aus": false,
+      "spotify": "0kImcnXuI3y1Jc5SBjvOvd",
+      "apple": "6771532676"
+    },
+    {
+      "id": 377,
+      "title": "babygirl",
+      "artist": "JPEGMAFIA",
+      "aus": false,
+      "spotify": "4aayS1uReTPeEVCOVTPm6n",
+      "apple": "1888572450"
+    },
+    {
+      "id": 378,
+      "title": "Pretty Please",
+      "artist": "Juice Webster",
+      "aus": true,
+      "spotify": "3WQGQ6hgzP6NcL1BIWYYqx",
+      "apple": "6802814434"
+    },
+    {
+      "id": 974,
+      "title": "Not Your Baby",
+      "artist": "Juicy Romance",
+      "aus": true,
+      "spotify": "3zLsWKhV4XPLNqqQms9zsd",
+      "apple": "6814667432"
+    },
+    {
+      "id": 379,
+      "title": "Every Morning [triple j Like A Version 2026]",
+      "artist": "Julia Jacklin",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 380,
+      "title": "Get Away From Me (I Think I'll Love You Soon)",
+      "artist": "Julia Jacklin",
+      "aus": true,
+      "spotify": "1u2tyMNIqJQ9jbQxmGI9lo",
+      "apple": "6771009711"
+    },
+    {
+      "id": 381,
+      "title": "If I Had The Hand of God",
+      "artist": "Julia Jacklin",
+      "aus": true,
+      "spotify": "0DmTPymFPVxzG4Ji2ivOJP",
+      "apple": "6771009691"
+    },
+    {
+      "id": 382,
+      "title": "The Hardest Thing",
+      "artist": "Julia Jacklin",
+      "aus": true,
+      "spotify": "48MwQbaGtmx4RWwOIf4xq4",
+      "apple": "6771009694"
+    },
+    {
+      "id": 383,
+      "title": "I Wish",
+      "artist": "Julia Jacklin & The Maes",
+      "aus": true,
+      "spotify": "4nOYIkLMPJyxmZmhxsIOfk",
+      "apple": "6771009809"
+    },
+    {
+      "id": 384,
+      "title": "Deep End",
+      "artist": "Julia Wolf",
+      "aus": false,
+      "spotify": "2IcSuogCYSlvO7S9gG4eBo",
+      "apple": "6766334926"
+    },
+    {
+      "id": 385,
+      "title": "lamb [Ft. Kellin Quinn]",
+      "artist": "Julia Wolf",
+      "aus": false,
+      "spotify": "4KcJQSNtKzqi42wAdhlIml",
+      "apple": "6803612868"
+    },
+    {
+      "id": 386,
+      "title": "Carry On",
+      "artist": "Jungle",
+      "aus": false,
+      "spotify": "5SHtU2P8fASB2tjdOh1jMc",
+      "apple": "1886730539"
+    },
+    {
+      "id": 388,
+      "title": "Someday, Somewhere",
+      "artist": "Jungle",
+      "aus": false,
+      "spotify": "20FqWsyuUaQTU5tk4nP6eN",
+      "apple": "1886730726"
+    },
+    {
+      "id": 389,
+      "title": "Sunshine",
+      "artist": "Jungle",
+      "aus": false,
+      "spotify": "07lwMZLo0Nxc01nMXuiVL8",
+      "apple": "1886730532"
+    },
+    {
+      "id": 387,
+      "title": "The Wave",
+      "artist": "Jungle",
+      "aus": false,
+      "spotify": "0T0MpMfY1qUj7dfyLSaIHo",
+      "apple": "1886730541"
+    },
+    {
+      "id": 390,
+      "title": "Flower In A Hurricane [Ft. Tame Impala, SZA & King Gizzard & The Lizard Wizard]",
+      "artist": "Justice",
+      "aus": true,
+      "spotify": "4HCOHRCSQelz2GPX8iTamO",
+      "apple": "6819802968"
+    },
+    {
+      "id": 391,
+      "title": "Dry Spell",
+      "artist": "Kacey Musgraves",
+      "aus": false,
+      "spotify": "1iZxQqbalIOYwcMWw4NccR",
+      "apple": "1883177258"
+    },
+    {
+      "id": 392,
+      "title": "Lemon Squeezy",
+      "artist": "Kaiit",
+      "aus": true,
+      "spotify": "6PzciMYs1p02o2ILMNLLOX",
+      "apple": "6815450520"
+    },
+    {
+      "id": 393,
+      "title": "Muévelo",
+      "artist": "Kali Uchis",
+      "aus": false,
+      "spotify": "7N3mR4WnEuq1MUQlxb6JWH",
+      "apple": "1862045490"
+    },
+    {
+      "id": 975,
+      "title": "Mulholland, Going Down",
+      "artist": "Kate Stephenson",
+      "aus": false,
+      "spotify": "6pxsQkxNCvloPHS7AmefIb",
+      "apple": "6815054023"
+    },
+    {
+      "id": 394,
+      "title": "765",
+      "artist": "Kayps",
+      "aus": true,
+      "spotify": "5czqG0q26Fy6n2dx2bNbRk",
+      "apple": "6781167189"
+    },
+    {
+      "id": 395,
+      "title": "BUNUBA BABY",
+      "artist": "Kayps",
+      "aus": true,
+      "spotify": "7vJWLvuDuXDd9hK0eGjgKT",
+      "apple": "6781167194"
+    },
+    {
+      "id": 396,
+      "title": "GOODY",
+      "artist": "Kayps",
+      "aus": true,
+      "spotify": "41nlwvxTJFlssTRAkHsM2E",
+      "apple": "6781167207"
+    },
+    {
+      "id": 397,
+      "title": "SHIPS [Ft. Flewnt & JJ Vacant]",
+      "artist": "Kayps",
+      "aus": true,
+      "spotify": "1O5tPX9rFdpHhlb2Ht94wu",
+      "apple": "6781167187"
+    },
+    {
+      "id": 976,
+      "title": "Tieduprightnow [triple j Like A Version 2026]",
+      "artist": "Kayps",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 400,
+      "title": "Anotha Luva [Ft. Lil Wayne]",
+      "artist": "Kehlani",
+      "aus": false,
+      "spotify": "1LCiGi699HYk4nznLRQovN",
+      "apple": "1885055314"
+    },
+    {
+      "id": 398,
+      "title": "Back and Forth [Ft. Missy Elliott]",
+      "artist": "Kehlani",
+      "aus": false,
+      "spotify": "5ef7ImE49GWJq3vvL5oxae",
+      "apple": "1885055415"
+    },
+    {
+      "id": 399,
+      "title": "Sweet Nuthins [Ft. Leon Thomas]",
+      "artist": "Kehlani",
+      "aus": false,
+      "spotify": "6Q1biSMDWjVrtpcZNeAd5A",
+      "apple": "1885055432"
+    },
+    {
+      "id": 402,
+      "title": "crystalize",
+      "artist": "Kelela",
+      "aus": false,
+      "spotify": "4dDECyaCvbKYrPYy4qCbzm",
+      "apple": "1888561846"
+    },
+    {
+      "id": 403,
+      "title": "idea 1",
+      "artist": "Kelela",
+      "aus": false,
+      "spotify": "0p7MiR9kVY9pX8z3v4vys3",
+      "apple": "1884060944"
+    },
+    {
+      "id": 401,
+      "title": "linknb",
+      "artist": "Kelela",
+      "aus": false,
+      "spotify": "1J3tjMAfIQFrSBHApTA3R4",
+      "apple": "1888561848"
+    },
+    {
+      "id": 404,
+      "title": "point blank",
+      "artist": "Kelela",
+      "aus": false,
+      "spotify": "5IokAwXoNXuCGg13sBrr4D",
+      "apple": "1888561542"
+    },
+    {
+      "id": 405,
+      "title": "the bridge",
+      "artist": "Kelela & PinkPantheress",
+      "aus": false,
+      "spotify": "1PpODh3GDSFoG7EGOekVu2",
+      "apple": "1888561852"
+    },
+    {
+      "id": 407,
+      "title": "Love Was A Stranger",
+      "artist": "Keli Holiday",
+      "aus": true,
+      "spotify": "33hVymJErBDnJpIpMoBGn6",
+      "apple": "6808637265"
+    },
+    {
+      "id": 406,
+      "title": "More",
+      "artist": "Keli Holiday",
+      "aus": true,
+      "spotify": "68MVhCraIUdjnZcaGUxz9q",
+      "apple": "1825549194"
+    },
+    {
+      "id": 408,
+      "title": "Somebody",
+      "artist": "Keli Holiday",
+      "aus": true,
+      "spotify": "6zBOIUL3QBiBNhpJZmF0Ms",
+      "apple": "1825549189"
+    },
+    {
+      "id": 977,
+      "title": "Sunburnt St",
+      "artist": "Keli Holiday",
+      "aus": true,
+      "spotify": "1GcWZxhpLg0syUlfwS4wGW",
+      "apple": "6825769074"
+    },
+    {
+      "id": 410,
+      "title": "Comes and Goes",
+      "artist": "KETTAMA",
+      "aus": false,
+      "spotify": "3xQPerJjDVZrSFVE340D8r",
+      "apple": "6766618932"
+    },
+    {
+      "id": 411,
+      "title": "Think of You",
+      "artist": "KETTAMA, PROSPA  & Rohan Pinnock-Hamilton",
+      "aus": false,
+      "spotify": "0sPP9TW0xSgke7EKBW6Gui",
+      "apple": "6817065307"
+    },
+    {
+      "id": 412,
+      "title": "Goodbye Horses [triple j Like A Version 2026]",
+      "artist": "Kevin Abstract",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 414,
+      "title": "Kill For The Steel",
+      "artist": "King Gizzard & The Lizard Wizard",
+      "aus": true,
+      "spotify": null,
+      "apple": "6794011486"
+    },
+    {
+      "id": 413,
+      "title": "Level 5",
+      "artist": "King Gizzard & The Lizard WIzard",
+      "aus": true,
+      "spotify": null,
+      "apple": "6775858070"
+    },
+    {
+      "id": 415,
+      "title": "Bluray",
+      "artist": "Kita Alexander",
+      "aus": true,
+      "spotify": "4IWJI3tyhAMjfrqX6Nz8wu",
+      "apple": "1851927317"
+    },
+    {
+      "id": 416,
+      "title": "Rage",
+      "artist": "Kita Alexander",
+      "aus": true,
+      "spotify": "4WAWPLY7EBPmtjg4X4X1HD",
+      "apple": "1868572406"
+    },
+    {
+      "id": 417,
+      "title": "Worth It",
+      "artist": "Kita Alexander",
+      "aus": true,
+      "spotify": "7MRoIVZ0QuVy3xDu9Z6Thu",
+      "apple": "1878261824"
+    },
+    {
+      "id": 418,
+      "title": "Liars Tale",
+      "artist": "KNEECAP",
+      "aus": false,
+      "spotify": "1NoRJJ4QFJayxdmW4yq36h",
+      "apple": "1862207951"
+    },
+    {
+      "id": 420,
+      "title": "Aim For The Stars",
+      "artist": "Kobie Dee",
+      "aus": true,
+      "spotify": "4XYw3gJ3YUzRjQbGH7mFd5",
+      "apple": "1893861625"
+    },
+    {
+      "id": 419,
+      "title": "My Heart",
+      "artist": "Kobie Dee",
+      "aus": true,
+      "spotify": "3KzqPheSwyNSvYtjtOtmP4",
+      "apple": "6788995952"
+    },
+    {
+      "id": 421,
+      "title": "Miracle",
+      "artist": "Kook Joey",
+      "aus": true,
+      "spotify": "7cdfHQtVJJ2248Vz9T2W2U",
+      "apple": "6803188248"
+    },
+    {
+      "id": 422,
+      "title": "Release Me",
+      "artist": "KSMBA",
+      "aus": true,
+      "spotify": "66PKx8UjBJtOsZFUytpUns",
+      "apple": "1878555621"
+    },
+    {
+      "id": 423,
+      "title": "Touch",
+      "artist": "KSMBA",
+      "aus": true,
+      "spotify": "6lWxlTEQc7XNxHPsFvwTqS",
+      "apple": "6793794210"
+    },
+    {
+      "id": 424,
+      "title": "Never Give Up On Loving You",
+      "artist": "KUČKA",
+      "aus": true,
+      "spotify": "3cd2zbZkfxt4olZ7ajzqe7",
+      "apple": "1852871264"
+    },
+    {
+      "id": 426,
+      "title": "Let Me Burn",
+      "artist": "Kyla-Belle",
+      "aus": true,
+      "spotify": "5sVo4jru3lf3QUxsBDD60n",
+      "apple": "6776433370"
+    },
+    {
+      "id": 425,
+      "title": "Took A Turn [Ft. Nooky]",
+      "artist": "Kyla-Belle",
+      "aus": true,
+      "spotify": "3N0HjGYBEpbecvFNJ1jqbh",
+      "apple": "1886683647"
+    },
+    {
+      "id": 427,
+      "title": "Bad to the Bone",
+      "artist": "Ladyhawke",
+      "aus": false,
+      "spotify": "6NFhJLpovj3CqgT1rKC95l",
+      "apple": "6798438932"
+    },
+    {
+      "id": 428,
+      "title": "fort",
+      "artist": "Lambb",
+      "aus": false,
+      "spotify": "4Agth86P1m44DRAwqPjrwU",
+      "apple": "1881952404"
+    },
+    {
+      "id": 429,
+      "title": "TALK",
+      "artist": "Lambb",
+      "aus": false,
+      "spotify": "24PC2ZyPZ3L746gTjb0pYI",
+      "apple": "6809951515"
+    },
+    {
+      "id": 430,
+      "title": "The Basement",
+      "artist": "Lambrini Girls",
+      "aus": false,
+      "spotify": "6b1M7lKBrXFUp2kimbTmRu",
+      "apple": "6805175532"
+    },
+    {
+      "id": 981,
+      "title": "Crazy For You",
+      "artist": "Lana Del Rey",
+      "aus": false,
+      "spotify": "7atOpwxr1aIeRlyGEPNn0C",
+      "apple": "6812477319"
+    },
+    {
+      "id": 431,
+      "title": "First Light",
+      "artist": "Lana Del Rey",
+      "aus": false,
+      "spotify": "2vd3HbaEqhEJpvVNHEago8",
+      "apple": "1893438278"
+    },
+    {
+      "id": 432,
+      "title": "White Feather Hawk Tail Deer Hunter",
+      "artist": "Lana Del Rey",
+      "aus": false,
+      "spotify": "7IM4xK4W4n06UAV48ZXMup",
+      "apple": "1877234387"
+    },
+    {
+      "id": 433,
+      "title": "Gold",
+      "artist": "Lara Buchanan",
+      "aus": true,
+      "spotify": "3Cu4apMkDxFIIh8aKNFNPg",
+      "apple": "1873884901"
+    },
+    {
+      "id": 434,
+      "title": "Only Once",
+      "artist": "Lara Buchanan",
+      "aus": true,
+      "spotify": "60y9NUrmZTu0gtyeJWwNP5",
+      "apple": "6786779739"
+    },
+    {
+      "id": 435,
+      "title": "I Love You Out Loud",
+      "artist": "Larissa Lambert",
+      "aus": true,
+      "spotify": "0q6lzneDYrXhiEDRkMJojB",
+      "apple": "1874859586"
+    },
+    {
+      "id": 438,
+      "title": "So Close",
+      "artist": "Larissa Lambert",
+      "aus": true,
+      "spotify": "6i8XXoMxeH6bQjdycGSS4A",
+      "apple": "6775780251"
+    },
+    {
+      "id": 436,
+      "title": "Tunnel Vision",
+      "artist": "Larissa Lambert",
+      "aus": true,
+      "spotify": "3rFcgqq2tPwNT5G5TzISDA",
+      "apple": "6786749894"
+    },
+    {
+      "id": 437,
+      "title": "Yearning",
+      "artist": "Larissa Lambert",
+      "aus": true,
+      "spotify": "2N1ppcmn1zJVTooSi27O1p",
+      "apple": "6769654159"
+    },
+    {
+      "id": 439,
+      "title": "Ivy",
+      "artist": "Late 90s",
+      "aus": true,
+      "spotify": "7BhoFJxc0NQmdvDWeZMTjv",
+      "apple": "1875222351"
+    },
+    {
+      "id": 440,
+      "title": "Millington",
+      "artist": "Late 90s",
+      "aus": true,
+      "spotify": "4sqJywFkoT1pra0Pg4Njvx",
+      "apple": "6793844827"
+    },
+    {
+      "id": 441,
+      "title": "Madwoman",
+      "artist": "Laufey",
+      "aus": false,
+      "spotify": "0UqHzMvRQnaOXEPKgFVhxN",
+      "apple": "1890301847"
+    },
+    {
+      "id": 442,
+      "title": "Crown",
+      "artist": "Lazy Haze",
+      "aus": true,
+      "spotify": "7sHN8RIwceMrQtEuKUlRpr",
+      "apple": "1885402683"
+    },
+    {
+      "id": 443,
+      "title": "Chain My Heart To Plastic",
+      "artist": "Le Shiv",
+      "aus": true,
+      "spotify": "3ULvttoUlVAKIFDP8eXyiK",
+      "apple": "1860240253"
+    },
+    {
+      "id": 444,
+      "title": "Gummy Bear",
+      "artist": "Le Shiv",
+      "aus": true,
+      "spotify": "3QyuHDL1hZyISsSfCrjgP9",
+      "apple": "6823709713"
+    },
+    {
+      "id": 445,
+      "title": "purr",
+      "artist": "leecerti",
+      "aus": true,
+      "spotify": "5WKEBmDB1Fxgfrodra8MkI",
+      "apple": "1872670464"
+    },
+    {
+      "id": 447,
+      "title": "I Know You're The Moon",
+      "artist": "Leyla Ebrahimi",
+      "aus": false,
+      "spotify": "4CYGX2s2iEHtKA86LAmSj2",
+      "apple": "6770775000"
+    },
+    {
+      "id": 446,
+      "title": "I'm Sorry Maria",
+      "artist": "Leyla Ebrahimi",
+      "aus": false,
+      "spotify": "4EjxI9RB9xRLkOxgBOD20x",
+      "apple": "6770774998"
+    },
+    {
+      "id": 448,
+      "title": "What You Saying",
+      "artist": "Lil Uzi Vert",
+      "aus": false,
+      "spotify": "3DjMtj3Q1gUm1wIVnVekPC",
+      "apple": "1863528318"
+    },
+    {
+      "id": 983,
+      "title": "Did You Get The Memo?",
+      "artist": "Lime Cordiale",
+      "aus": true,
+      "spotify": "0d3CY0Bj5pTvPabzMHWldb",
+      "apple": "6834270515"
+    },
+    {
+      "id": 982,
+      "title": "Household Name [with the Sydney Symphony Orchestra]",
+      "artist": "Lime Cordiale",
+      "aus": true,
+      "spotify": "3OXyfGJzlbid51YjdRAO1k",
+      "apple": "6815458253"
+    },
+    {
+      "id": 449,
+      "title": "Cross My Heart",
+      "artist": "Lime Garden",
+      "aus": false,
+      "spotify": "2uEWM5lSQsl0ubzbxFd6U7",
+      "apple": "1856558788"
+    },
+    {
+      "id": 450,
+      "title": "Learning",
+      "artist": "Lipstick Palms",
+      "aus": true,
+      "spotify": "1RRtIoSwbrjTCJ9wq8TXL7",
+      "apple": "1871283115"
+    },
+    {
+      "id": 451,
+      "title": "Making Promises",
+      "artist": "Lithe",
+      "aus": true,
+      "spotify": "4kVLd059k0S5WGNo8ULoZh",
+      "apple": "6778615526"
+    },
+    {
+      "id": 984,
+      "title": "ride or die",
+      "artist": "lithu, 719023 & ashvs",
+      "aus": true,
+      "spotify": "05hCCuTj0PK0bFUHQ43gh4",
+      "apple": "1883518765"
+    },
+    {
+      "id": 452,
+      "title": "Ugly things",
+      "artist": "Lizzy McAlpine",
+      "aus": false,
+      "spotify": "0ANotAkjPrCjfbdqwqSaSK",
+      "apple": "6791793747"
+    },
+    {
+      "id": 453,
+      "title": "Fangs",
+      "artist": "Loathe",
+      "aus": false,
+      "spotify": "6amjt9z0UcPusbO9UQ7zlp",
+      "apple": "6763148062"
+    },
+    {
+      "id": 454,
+      "title": "Tonsil Hockey",
+      "artist": "Lola Scott",
+      "aus": true,
+      "spotify": "3dl0Z828s3eM5IdIDQJDs1",
+      "apple": "6802531120"
+    },
+    {
+      "id": 455,
+      "title": "From Down Here",
+      "artist": "Lola Young",
+      "aus": false,
+      "spotify": "7Hg7l5aOygIHuaNDVFp3ox",
+      "apple": "6768357142"
+    },
+    {
+      "id": 457,
+      "title": "LUCKY2LOVE",
+      "artist": "Lotte Gallagher",
+      "aus": true,
+      "spotify": "1mW77T4avyWmwtuLV51B9z",
+      "apple": "6804228216"
+    },
+    {
+      "id": 456,
+      "title": "WISH",
+      "artist": "Lotte Gallagher",
+      "aus": true,
+      "spotify": "66uYXQ4hE6bRbTWS6xCzxQ",
+      "apple": "6795406972"
+    },
+    {
+      "id": 458,
+      "title": "Important To You",
+      "artist": "Lottie McLeod",
+      "aus": true,
+      "spotify": "6cff1WwMZ9UOHUooaH8RSk",
+      "apple": "1862363667"
+    },
+    {
+      "id": 459,
+      "title": "Sunburnt",
+      "artist": "Lottie McLeod",
+      "aus": true,
+      "spotify": "2nATfLBgUWvkLvz5hN6O9d",
+      "apple": "1892165096"
+    },
+    {
+      "id": 460,
+      "title": "Wednesdays at the Waterloo",
+      "artist": "Lottie McLeod",
+      "aus": true,
+      "spotify": "2zjpxU9e8sgnQZ4ChWjvOA",
+      "apple": "6787850581"
+    },
+    {
+      "id": 461,
+      "title": "Adored",
+      "artist": "Lucky",
+      "aus": true,
+      "spotify": "1L5fr8HfTHXdGNBWo2920R",
+      "apple": "1872910700"
+    },
+    {
+      "id": 462,
+      "title": "Biting Heels",
+      "artist": "Lucky",
+      "aus": true,
+      "spotify": "5iOdeNCM2wzGYzH3I1pUdV",
+      "apple": "1872910945"
+    },
+    {
+      "id": 463,
+      "title": "Take It",
+      "artist": "Lucky",
+      "aus": true,
+      "spotify": "18sbcV3RQ2wgP3CCz61cMe",
+      "apple": "6797552197"
+    },
+    {
+      "id": 464,
+      "title": "Planting Tomatoes",
+      "artist": "Lucy Dacus",
+      "aus": false,
+      "spotify": "0BuI2IX8F4HlGjIxywA09L",
+      "apple": "1891521785"
+    },
+    {
+      "id": 465,
+      "title": "Who Knows [triple j Like A Version 2026]",
+      "artist": "Lucy Dacus",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 466,
+      "title": "Never Adds Up [Ft. Inéz]",
+      "artist": "Luude",
+      "aus": true,
+      "spotify": "1R3FN813kLcfvc9rcGsE41",
+      "apple": "1888065159"
+    },
+    {
+      "id": 467,
+      "title": "Blessed [Ft. BOY SODA]",
+      "artist": "luv",
+      "aus": true,
+      "spotify": "20dDIAqQEqaRBFWWkEjwhI",
+      "apple": "6808505422"
+    },
+    {
+      "id": 469,
+      "title": "For Business Reasons",
+      "artist": "Lyric",
+      "aus": true,
+      "spotify": "6cgBa2A4TILIO3pQUu7f9b",
+      "apple": "6771755676"
+    },
+    {
+      "id": 468,
+      "title": "Go Tell Your Stories",
+      "artist": "Lyric",
+      "aus": true,
+      "spotify": "2rD2GNbK2M3bScSdk5CH8u",
+      "apple": "6812838455"
+    },
+    {
+      "id": 470,
+      "title": "TELL ME [Remix]",
+      "artist": "MADEN LANE",
+      "aus": true,
+      "spotify": "6bxrOrKwgNTwfplOe9yxQp",
+      "apple": "1860341268"
+    },
+    {
+      "id": 471,
+      "title": "the 5 stages of heartbreak",
+      "artist": "Mahalia",
+      "aus": false,
+      "spotify": "0eFNKgtxSByzY9fDkP5ZWs",
+      "apple": "6820207023"
+    },
+    {
+      "id": 472,
+      "title": "Everything On Fire",
+      "artist": "Maia Toakley",
+      "aus": true,
+      "spotify": "0UQqqjAgaF55dma8PxwMXp",
+      "apple": "6794834402"
+    },
+    {
+      "id": 476,
+      "title": "Kingmaker [with Julia Michaels]",
+      "artist": "Maisie Peters",
+      "aus": false,
+      "spotify": "4fUaCRjZ2GP8OIGM36oy7H",
+      "apple": "1871502692"
+    },
+    {
+      "id": 474,
+      "title": "My Regards",
+      "artist": "Maisie Peters",
+      "aus": false,
+      "spotify": "4RpzbwarDmGs02dgNMlKJG",
+      "apple": "1871502698"
+    },
+    {
+      "id": 475,
+      "title": "Old Fashioned",
+      "artist": "Maisie Peters",
+      "aus": false,
+      "spotify": "4JdBpvPdmds2xRsitakvaW",
+      "apple": "1871502689"
+    },
+    {
+      "id": 473,
+      "title": "Questions",
+      "artist": "Maisie Peters",
+      "aus": false,
+      "spotify": "0eaFxL9uBQJlbt1mKXAdZI",
+      "apple": "1871502847"
+    },
+    {
+      "id": 479,
+      "title": "Breathe",
+      "artist": "Malcolm Todd",
+      "aus": false,
+      "spotify": "750WAWBfyKE1KOMhDUW5kF",
+      "apple": "1882808152"
+    },
+    {
+      "id": 480,
+      "title": "Difficult Love",
+      "artist": "Malcolm Todd",
+      "aus": false,
+      "spotify": "0UDEtLcKGBU73D15u5g1r3",
+      "apple": "6762883069"
+    },
+    {
+      "id": 477,
+      "title": "I Saw Your Face",
+      "artist": "Malcolm Todd",
+      "aus": false,
+      "spotify": "3cLBx0lEWPKSM99hx5RVcx",
+      "apple": "6762312295"
+    },
+    {
+      "id": 478,
+      "title": "Malcolm In The Middle",
+      "artist": "Malcolm Todd",
+      "aus": false,
+      "spotify": "6fLWI86qpzbxvAQO90tiwR",
+      "apple": "6762883070"
+    },
+    {
+      "id": 481,
+      "title": "Phoebe [triple j Like A Version 2026]",
+      "artist": "Malcolm Todd",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 482,
+      "title": "I Feel The Love",
+      "artist": "Malugi & Sam Harper",
+      "aus": false,
+      "spotify": "4EFiddelscAtM5atK22z61",
+      "apple": "1878187632"
+    },
+    {
+      "id": 483,
+      "title": "Big Mouth",
+      "artist": "Maple's Pet Dinosaur",
+      "aus": true,
+      "spotify": "2OB8PVvmPDzJ5sFAvMR3Y6",
+      "apple": "6796212476"
+    },
+    {
+      "id": 484,
+      "title": "Splinters",
+      "artist": "Mariae Cassandra",
+      "aus": true,
+      "spotify": "436sEAxM7K2CeUlje8jbcB",
+      "apple": "6795673811"
+    },
+    {
+      "id": 485,
+      "title": "Party People",
+      "artist": "Marlon Hoffstadt",
+      "aus": false,
+      "spotify": "4Rbj7CS2UJq6ehpZgiY7Kw",
+      "apple": "6785621400"
+    },
+    {
+      "id": 486,
+      "title": "My Darlin'",
+      "artist": "Marlon Hoffstadt & Rose Gray",
+      "aus": false,
+      "spotify": "3YCPMgglyGmlBAgIHE8KJw",
+      "apple": "6794165359"
+    },
+    {
+      "id": 488,
+      "title": "Chain Reaction",
+      "artist": "Matilda Mann",
+      "aus": false,
+      "spotify": "02kiA7m6xx7F7KC1ukLpTq",
+      "apple": "6790420346"
+    },
+    {
+      "id": 487,
+      "title": "The Fig Tree",
+      "artist": "Matilda Mann",
+      "aus": false,
+      "spotify": "3M6o3mpUnt1ADgN7KZUCql",
+      "apple": "6767390310"
+    },
+    {
+      "id": 489,
+      "title": "Dracula [triple j Like A Version 2026]",
+      "artist": "Matt Corby",
+      "aus": true,
+      "spotify": "4OtJEB0HiB4t1a21jSgabZ",
+      "apple": "6772838007"
+    },
+    {
+      "id": 492,
+      "title": "King of Denial",
+      "artist": "Matt Corby",
+      "aus": true,
+      "spotify": "4EBftIGZwmHUtDGbzFOemQ",
+      "apple": "1843558453"
+    },
+    {
+      "id": 493,
+      "title": "Locked In",
+      "artist": "Matt Corby",
+      "aus": true,
+      "spotify": "2TCy2y6fVqjSfTQ1kx1rEq",
+      "apple": "1843558734"
+    },
+    {
+      "id": 491,
+      "title": "War To Love",
+      "artist": "Matt Corby",
+      "aus": true,
+      "spotify": "0JWDvpDjF62NsxwYt1A6lE",
+      "apple": "1843558736"
+    },
+    {
+      "id": 496,
+      "title": "Catching Up 2 U",
+      "artist": "MAY-A",
+      "aus": true,
+      "spotify": "5VWOA9qAdt2VfAtByrLmF6",
+      "apple": "1852444212"
+    },
+    {
+      "id": 495,
+      "title": "Edge Of Seventeen [triple j Like A Version 2026]",
+      "artist": "MAY-A",
+      "aus": true,
+      "spotify": "0h7t7Ue2XkcpKwmLHWEOcn",
+      "apple": "6764238172"
+    },
+    {
+      "id": 497,
+      "title": "Last Man on Earth",
+      "artist": "MAY-A",
+      "aus": true,
+      "spotify": "55P8rIE0Lva9mR2QYLFeE3",
+      "apple": "1852444225"
+    },
+    {
+      "id": 498,
+      "title": "Taste My Tongue",
+      "artist": "MAY-A",
+      "aus": true,
+      "spotify": "0OpIjd8T7Ic1wOWpYLR7Yu",
+      "apple": "1852444215"
+    },
+    {
+      "id": 494,
+      "title": "Writing's on the Wall",
+      "artist": "MAY-A",
+      "aus": true,
+      "spotify": "403zsZipYJ2eeG9V2TidRz",
+      "apple": "6802926927"
+    },
+    {
+      "id": 499,
+      "title": "I Don't Know Why I Said That",
+      "artist": "Me As A Girl",
+      "aus": false,
+      "spotify": "0sGgseWHrfxZsCSLZ1YjtZ",
+      "apple": "6804106417"
+    },
+    {
+      "id": 500,
+      "title": "I'm Gonna _ Somebody",
+      "artist": "Meg Mac",
+      "aus": true,
+      "spotify": "21JIefWd2vfOaEjncMlCWd",
+      "apple": "1857544625"
+    },
+    {
+      "id": 501,
+      "title": "Starving",
+      "artist": "Meiia",
+      "aus": true,
+      "spotify": "1WBqDYKMDN4XqEDDlBcnvq",
+      "apple": "6811064748"
+    },
+    {
+      "id": 502,
+      "title": "Show Me",
+      "artist": "Mell Hall & Alex Hosking",
+      "aus": true,
+      "spotify": "1uDz214PoS5KFzQaH39oV6",
+      "apple": "1882625457"
+    },
+    {
+      "id": 985,
+      "title": "Are you holding on?",
+      "artist": "Memphis LK",
+      "aus": true,
+      "spotify": "7tGD9cSJDw687rsBENBYdx",
+      "apple": "6825900413"
+    },
+    {
+      "id": 504,
+      "title": "Out My Body",
+      "artist": "Memphis LK",
+      "aus": true,
+      "spotify": "1pA3PUVtJALwxZIQ6wj42X",
+      "apple": "6762794914"
+    },
+    {
+      "id": 503,
+      "title": "Some Kinda Heaven",
+      "artist": "Memphis LK",
+      "aus": true,
+      "spotify": "6nlH3iGFED7iT2HYGVksCV",
+      "apple": "1862763337"
+    },
+    {
+      "id": 505,
+      "title": "Isn't It Funny",
+      "artist": "Mia Wray",
+      "aus": true,
+      "spotify": "4If1l3YZaVWrqGEozSX13c",
+      "apple": "6763485462"
+    },
+    {
+      "id": 506,
+      "title": "When We Were Young",
+      "artist": "Mia Wray",
+      "aus": true,
+      "spotify": "0ZRMhpe4OOujgvmivonlCK",
+      "apple": "1860458872"
+    },
+    {
+      "id": 507,
+      "title": "Madness",
+      "artist": "Mid Drift",
+      "aus": true,
+      "spotify": "3lqQYWspYx2NarIeN4puvd",
+      "apple": "6834510868"
+    },
+    {
+      "id": 986,
+      "title": "big freak",
+      "artist": "Middle Kids",
+      "aus": true,
+      "spotify": "0Q8i1QvYeXRAJyDFWMfufR",
+      "apple": "6820325202"
+    },
+    {
+      "id": 509,
+      "title": "closer",
+      "artist": "Miles Nautu",
+      "aus": true,
+      "spotify": "7dUnpBgAO2oHqnplCHwgor",
+      "apple": "6766025437"
+    },
+    {
+      "id": 508,
+      "title": "the front",
+      "artist": "Miles Nautu",
+      "aus": true,
+      "spotify": "6eyBSZhtlz524zaw0t7sto",
+      "apple": "1875891205"
+    },
+    {
+      "id": 510,
+      "title": "wrath of cain",
+      "artist": "Miles Nautu",
+      "aus": true,
+      "spotify": "2F6ewqNZ69Q1aTSzhOlcrZ",
+      "apple": "6812804466"
+    },
+    {
+      "id": 987,
+      "title": "apple",
+      "artist": "Miles Nautu & BINA.",
+      "aus": true,
+      "spotify": "7nvJKmP1RmWry4TwwARTYn",
+      "apple": "6814746646"
+    },
+    {
+      "id": 511,
+      "title": "lost",
+      "artist": "Miles Nautu & Coops",
+      "aus": true,
+      "spotify": "110127WJIyOYQOyik6DkQL",
+      "apple": "6771278749"
+    },
+    {
+      "id": 988,
+      "title": "Eastern Rosellas",
+      "artist": "Miles Phillips",
+      "aus": true,
+      "spotify": "44Uzl6Q8nNEsuvem75ZCPN",
+      "apple": "6790713888"
+    },
+    {
+      "id": 512,
+      "title": "Just The Way You Are",
+      "artist": "Milky & Mall Grab",
+      "aus": true,
+      "spotify": "1LepWHpwtahzEQL0vNjpEt",
+      "apple": "1872915570"
+    },
+    {
+      "id": 513,
+      "title": "Bad Thoughts",
+      "artist": "Mincy & Soma",
+      "aus": true,
+      "spotify": "469Oe8vahhJpCyC0wk09He",
+      "apple": "1867423658"
+    },
+    {
+      "id": 515,
+      "title": "HANDOUT [Ft. Jamahl Yami]",
+      "artist": "Miss Kaninna",
+      "aus": true,
+      "spotify": "3v4GDXibV0EcyViPek8I1d",
+      "apple": "6779303916"
+    },
+    {
+      "id": 514,
+      "title": "MOB TIES",
+      "artist": "Miss Kaninna",
+      "aus": true,
+      "spotify": "6wA0UaXLi5neXMhV36G8SP",
+      "apple": "1870895936"
+    },
+    {
+      "id": 516,
+      "title": "STOLEN WAGES",
+      "artist": "Miss Kaninna",
+      "aus": true,
+      "spotify": "2aiHW27abPahmF26aVA395",
+      "apple": "6779303923"
+    },
+    {
+      "id": 517,
+      "title": "LOOK AT ME NOW",
+      "artist": "Miss Kaninna & Kobie Dee",
+      "aus": true,
+      "spotify": "320gHSUcb0numEXh1McmTZ",
+      "apple": "6779303635"
+    },
+    {
+      "id": 519,
+      "title": "I'll Change For You",
+      "artist": "Mitski",
+      "aus": false,
+      "spotify": "0MRooJn2J6iXQnzFdFSpRR",
+      "apple": "1860622841"
+    },
+    {
+      "id": 521,
+      "title": "If I Leave",
+      "artist": "Mitski",
+      "aus": false,
+      "spotify": "4eMXMUkWS4aChMfA1UO4YJ",
+      "apple": "1860622560"
+    },
+    {
+      "id": 520,
+      "title": "Where's My Phone?",
+      "artist": "Mitski",
+      "aus": false,
+      "spotify": "6ApJPH38pM4dBKJFuW0NrX",
+      "apple": "1860622553"
+    },
+    {
+      "id": 522,
+      "title": "My Man",
+      "artist": "Molly Millington",
+      "aus": true,
+      "spotify": "7g2WN1ngLPUD5TJE6KhlNC",
+      "apple": "1854046585"
+    },
+    {
+      "id": 523,
+      "title": "Just A Dance",
+      "artist": "Ms. Thandi & Kuda",
+      "aus": false,
+      "spotify": "2u3zBl3trUDfQ06WiZRBHF",
+      "apple": "1881444698"
+    },
+    {
+      "id": 989,
+      "title": "EPITAPH",
+      "artist": "MUDRAT",
+      "aus": true,
+      "spotify": "0PU4ouHMxR2mvPLIh3rkTD",
+      "apple": "6822651043"
+    },
+    {
+      "id": 524,
+      "title": "Dancing On The Wall",
+      "artist": "MUNA",
+      "aus": false,
+      "spotify": "7G2NR2p31c87FwPAmT5HJJ",
+      "apple": "1870702698"
+    },
+    {
+      "id": 526,
+      "title": "Eastside Girls",
+      "artist": "MUNA",
+      "aus": false,
+      "spotify": "2GmMuH5UXe9DazNasUgGgM",
+      "apple": "1870703307"
+    },
+    {
+      "id": 525,
+      "title": "So What",
+      "artist": "MUNA",
+      "aus": false,
+      "spotify": "1JLOoLimYd0O1KSyBxdAGw",
+      "apple": "1870703328"
+    },
+    {
+      "id": 527,
+      "title": "Fēi",
+      "artist": "MUNGMUNG",
+      "aus": true,
+      "spotify": "1X5WKY7crRf23jq0bDRonC",
+      "apple": "1852939756"
+    },
+    {
+      "id": 529,
+      "title": "GASS [Ft. Travis Scott]",
+      "artist": "Nemzzz",
+      "aus": false,
+      "spotify": "4TtFvGGps7haO0XbmhVz2y",
+      "apple": "6796029943"
+    },
+    {
+      "id": 528,
+      "title": "GEEKIN [Ft. Lil Yachty]",
+      "artist": "Nemzzz",
+      "aus": false,
+      "spotify": "6Wu2yPTcnY9pGJ3tmJxwAU",
+      "apple": "6831729214"
+    },
+    {
+      "id": 530,
+      "title": "SexyBack [triple j Like A Version 2026]",
+      "artist": "Nerve",
+      "aus": true,
+      "spotify": "1PZ9VufcMOaL9nAI6YnuXV",
+      "apple": "6796498468"
+    },
+    {
+      "id": 531,
+      "title": "You",
+      "artist": "Nerve",
+      "aus": true,
+      "spotify": "3OGhY7gLnDbilSiSfIKt4g",
+      "apple": "6781943207"
+    },
+    {
+      "id": 532,
+      "title": "Blue",
+      "artist": "Nerve & CAM3OOG",
+      "aus": true,
+      "spotify": "10mqm1vzKmcWtCUqGYLM1J",
+      "apple": "6792612878"
+    },
+    {
+      "id": 533,
+      "title": "Aussie Thunder",
+      "artist": "Nerve & Sir Spyro",
+      "aus": true,
+      "spotify": "6UBjEAribxxkcpp7Xesb7Y",
+      "apple": "6768164221"
+    },
+    {
+      "id": 534,
+      "title": "Opium",
+      "artist": "Nerve, Kali & Staffy",
+      "aus": true,
+      "spotify": "1AIZv9HePSbfAwLhECMz5Q",
+      "apple": "1851616512"
+    },
+    {
+      "id": 535,
+      "title": "High On Heaven",
+      "artist": "Nessa Barrett",
+      "aus": false,
+      "spotify": "4VDT0bb5RpkfoUoiVjGlrR",
+      "apple": "1859071765"
+    },
+    {
+      "id": 537,
+      "title": "Jolene [triple j Like A Version 2026]",
+      "artist": "Nessa Barrett",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 536,
+      "title": "Tough Love",
+      "artist": "Nessa Barrett",
+      "aus": false,
+      "spotify": "1qeDiZrY4LBsycOVHSlYWI",
+      "apple": "6790607135"
+    },
+    {
+      "id": 538,
+      "title": "carry",
+      "artist": "Newport",
+      "aus": true,
+      "spotify": "2zaeUBQObunKCSOzgfBc3g",
+      "apple": "6763214464"
+    },
+    {
+      "id": 539,
+      "title": "Fickle",
+      "artist": "Newport",
+      "aus": true,
+      "spotify": "4FCLTBBVlva3LnaX3UpNgH",
+      "apple": "6802177782"
+    },
+    {
+      "id": 543,
+      "title": "Boys In Blue",
+      "artist": "Nia Archives",
+      "aus": false,
+      "spotify": "5Kg6DLCE0wm08Hxjju6HPY",
+      "apple": "1892436920"
+    },
+    {
+      "id": 540,
+      "title": "Danger",
+      "artist": "Nia Archives",
+      "aus": false,
+      "spotify": "59796t4NTJIA3AVYlOYaes",
+      "apple": "1885822963"
+    },
+    {
+      "id": 541,
+      "title": "Get Me Down [Ft. Jorja Smith]",
+      "artist": "Nia Archives",
+      "aus": false,
+      "spotify": "4s0WWsnbCvEtOjsFo6ZdkR",
+      "apple": "1892437366"
+    },
+    {
+      "id": 542,
+      "title": "There Goes Ma Head",
+      "artist": "Nia Archives",
+      "aus": false,
+      "spotify": "0ceKqpXrrC3CtFwFiLJeoY",
+      "apple": "1892436915"
+    },
+    {
+      "id": 544,
+      "title": "Vertical",
+      "artist": "Nia Archives",
+      "aus": false,
+      "spotify": "4NtxljRbu3KMqIfirhZJPP",
+      "apple": "1892436336"
+    },
+    {
+      "id": 545,
+      "title": "Cementing",
+      "artist": "Nick Keogh",
+      "aus": true,
+      "spotify": "3unwxkvuJ8rsg9Bev1iHXw",
+      "apple": "6806058602"
+    },
+    {
+      "id": 991,
+      "title": "In My Head",
+      "artist": "Nick Ward",
+      "aus": true,
+      "spotify": "4grxfg9Oc2ff8lC6ZYITsh",
+      "apple": "6803412272"
+    },
+    {
+      "id": 547,
+      "title": "Jenny",
+      "artist": "Nick Ward",
+      "aus": true,
+      "spotify": "67zxIv3yivtuIG6riPQa3U",
+      "apple": "6803412274"
+    },
+    {
+      "id": 990,
+      "title": "Making Time",
+      "artist": "Nick Ward",
+      "aus": true,
+      "spotify": "2ugaCgUAfAzzIC7XyHJW9m",
+      "apple": "6803412267"
+    },
+    {
+      "id": 546,
+      "title": "Piano [Ft. Glenn Gould]",
+      "artist": "Nick Ward",
+      "aus": true,
+      "spotify": "2RP10Jwt6qUGcqIizirlwi",
+      "apple": "6803412270"
+    },
+    {
+      "id": 992,
+      "title": "Year Of The Snake",
+      "artist": "Nick Ward",
+      "aus": true,
+      "spotify": "0YLdCs1jfvDhJFe9cw9eNJ",
+      "apple": "6803412473"
+    },
+    {
+      "id": 548,
+      "title": "WannaCry",
+      "artist": "Ninajirachi & Porter Robinson",
+      "aus": true,
+      "spotify": "7JW8FRWVCOQDs40IjEXdPi",
+      "apple": "6789021487"
+    },
+    {
+      "id": 549,
+      "title": "2033",
+      "artist": "Noah Dillon",
+      "aus": true,
+      "spotify": "74eko7OrtIML0wyzKdMEAC",
+      "apple": "6785484413"
+    },
+    {
+      "id": 550,
+      "title": "It's All In My Head",
+      "artist": "Noah Hill",
+      "aus": true,
+      "spotify": "25HNg1oeLmmUenUgyBudcN",
+      "apple": "6772523380"
+    },
+    {
+      "id": 552,
+      "title": "American Cars",
+      "artist": "Noah Kahan",
+      "aus": false,
+      "spotify": "3WRgRy12YW4I9mjodKXWwy",
+      "apple": "6762757729"
+    },
+    {
+      "id": 551,
+      "title": "Doors",
+      "artist": "Noah Kahan",
+      "aus": false,
+      "spotify": "3iU2qsthCTo5EeTE03l3Si",
+      "apple": "1872239879"
+    },
+    {
+      "id": 555,
+      "title": "Orbiter",
+      "artist": "Noah Kahan",
+      "aus": false,
+      "spotify": "4W6yulge3h7FSy0zGFrNKs",
+      "apple": "6762757958"
+    },
+    {
+      "id": 554,
+      "title": "Porch Light",
+      "artist": "Noah Kahan",
+      "aus": false,
+      "spotify": "0AV4GhGeGCVJphsMTxDWdE",
+      "apple": "1872239892"
+    },
+    {
+      "id": 553,
+      "title": "The Great Divide",
+      "artist": "Noah Kahan",
+      "aus": false,
+      "spotify": "77zqs8ucHCSk5jh9TYec4b",
+      "apple": "1872239886"
+    },
+    {
+      "id": 558,
+      "title": "Crucified",
+      "artist": "Northlane",
+      "aus": true,
+      "spotify": "16RujY71B7zUln5H6q8CPk",
+      "apple": "6810572610"
+    },
+    {
+      "id": 557,
+      "title": "CUT_it",
+      "artist": "Northlane",
+      "aus": true,
+      "spotify": "20UAoMZQ3XFRrc1U7eGDgB",
+      "apple": "6796652810"
+    },
+    {
+      "id": 556,
+      "title": "Evian",
+      "artist": "Northlane",
+      "aus": true,
+      "spotify": "0VPMvHXO7K1Ukj0DAmtvPs",
+      "apple": "1891588618"
+    },
+    {
+      "id": 559,
+      "title": "Ache",
+      "artist": "Not for Radio",
+      "aus": false,
+      "spotify": "0PjgmRsexiNpf3lgFVzdOO",
+      "apple": "1892180581"
+    },
+    {
+      "id": 562,
+      "title": "#5",
+      "artist": "Nothing But Thieves",
+      "aus": false,
+      "spotify": "4RPgsLbTlrpoLwXqEpkhQD",
+      "apple": "6772182926"
+    },
+    {
+      "id": 561,
+      "title": "A Different Kind of Happiness",
+      "artist": "Nothing But Thieves",
+      "aus": false,
+      "spotify": "1Hd2Cw8guWWMyVx8cGftYA",
+      "apple": "6772183095"
+    },
+    {
+      "id": 560,
+      "title": "Evolution",
+      "artist": "Nothing But Thieves",
+      "aus": false,
+      "spotify": "2vpO3zMJ82SxEY1MzjNNrp",
+      "apple": "6769156314"
+    },
+    {
+      "id": 563,
+      "title": "U KNOW",
+      "artist": "NOTION & X CLUB.",
+      "aus": true,
+      "spotify": "2zD75uKSkgolgsBO2psrXE",
+      "apple": "6778056073"
+    },
+    {
+      "id": 564,
+      "title": "My Forever Drug",
+      "artist": "Ocean Sleeper",
+      "aus": true,
+      "spotify": "1rDQgaYVTyPkLMzR3lc5vf",
+      "apple": "6771125695"
+    },
+    {
+      "id": 565,
+      "title": "Never Alone [Ft. Lizzy Land]",
+      "artist": "Odd Mob",
+      "aus": true,
+      "spotify": "1UAY4CHyzaFtqZDQ8z63GS",
+      "apple": "1874495409"
+    },
+    {
+      "id": 566,
+      "title": "Super High",
+      "artist": "Odd Mob & FAST BOY",
+      "aus": true,
+      "spotify": "01ttMtGfWUAvSuMsZSvGIH",
+      "apple": "6806910458"
+    },
+    {
+      "id": 567,
+      "title": "Can't Say Nah [Ft. Benni Ola]",
+      "artist": "Odd Mob, Walker & Royce",
+      "aus": true,
+      "spotify": "1wQYUksfWhqFKcoQzjHGHO",
+      "apple": "6779051684"
+    },
+    {
+      "id": 568,
+      "title": "AAAH!",
+      "artist": "Odette",
+      "aus": true,
+      "spotify": "59Fsi1QsrBreviqFlZfeqf",
+      "apple": "6779025456"
+    },
+    {
+      "id": 993,
+      "title": "Blink",
+      "artist": "Odette",
+      "aus": true,
+      "spotify": "6QwvZiYsfbndQd72JE07ih",
+      "apple": "6785339059"
+    },
+    {
+      "id": 994,
+      "title": "Hating On Me [Ft. Larissa Lambert]",
+      "artist": "Offset",
+      "aus": false,
+      "spotify": "67bIsRXZwTXb7280odei50",
+      "apple": "6832784255"
+    },
+    {
+      "id": 570,
+      "title": "Calm Down",
+      "artist": "Offset Vision",
+      "aus": true,
+      "spotify": "4G20NrWLkGu3PbEck4ItAt",
+      "apple": "6803826111"
+    },
+    {
+      "id": 571,
+      "title": "Hey There Delilah [triple j Like A Version 2026]",
+      "artist": "Oklou",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 576,
+      "title": "Adeline",
+      "artist": "Old Mervs",
+      "aus": true,
+      "spotify": "06rpq1YGWFvUxIevdldh96",
+      "apple": "6783660317"
+    },
+    {
+      "id": 572,
+      "title": "Heavy in the Morning",
+      "artist": "Old Mervs",
+      "aus": true,
+      "spotify": "4Nn6PlcomWlc7AwphbMK6x",
+      "apple": "1876375962"
+    },
+    {
+      "id": 575,
+      "title": "Old Friend",
+      "artist": "Old Mervs",
+      "aus": true,
+      "spotify": "7pcpOKCSFC7UmEC3IXxACo",
+      "apple": "6783660320"
+    },
+    {
+      "id": 574,
+      "title": "She Said",
+      "artist": "Old Mervs",
+      "aus": true,
+      "spotify": "6u9zy4O0H6Jwpp9gNofcaT",
+      "apple": "6783660334"
+    },
+    {
+      "id": 573,
+      "title": "Tether",
+      "artist": "Old Mervs",
+      "aus": true,
+      "spotify": "0vfNhLtCr8h6frGFQlRbmM",
+      "apple": "6783660328"
+    },
+    {
+      "id": 579,
+      "title": "I'll come back to you",
+      "artist": "Olivia C. Dacal",
+      "aus": true,
+      "spotify": "21Ge8ogqA0uTuQbenAcMTf",
+      "apple": "1884028425"
+    },
+    {
+      "id": 577,
+      "title": "Lover, where'd you go",
+      "artist": "Olivia C. Dacal",
+      "aus": true,
+      "spotify": "6BQ1cFHSN2CgBigZqBoCzq",
+      "apple": "1860880971"
+    },
+    {
+      "id": 580,
+      "title": "My Tragic Love Story",
+      "artist": "Olivia C. Dacal",
+      "aus": true,
+      "spotify": "6fIkgdMrq2OzoHKcpEYO8z",
+      "apple": "6781055873"
+    },
+    {
+      "id": 578,
+      "title": "Take A Video",
+      "artist": "Olivia C. Dacal",
+      "aus": true,
+      "spotify": "5yieRaZS2kd0XLGMkcYcpP",
+      "apple": "6818640712"
+    },
+    {
+      "id": 583,
+      "title": "drop dead",
+      "artist": "Olivia Rodrigo",
+      "aus": false,
+      "spotify": "0yO9QD2Ga7eUzqnNYsSSPo",
+      "apple": "1889992113"
+    },
+    {
+      "id": 581,
+      "title": "expectations",
+      "artist": "Olivia Rodrigo",
+      "aus": false,
+      "spotify": "25nbeJzxF3dwvtTq57QKZi",
+      "apple": "1889992129"
+    },
+    {
+      "id": 585,
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo",
+      "aus": false,
+      "spotify": "6LJYBq1h5GElQO4sKFdRA9",
+      "apple": "6803283192"
+    },
+    {
+      "id": 582,
+      "title": "stupid song",
+      "artist": "Olivia Rodrigo",
+      "aus": false,
+      "spotify": "4LfCY65LvojKjWEnU7fNN4",
+      "apple": "1889992115"
+    },
+    {
+      "id": 584,
+      "title": "the cure",
+      "artist": "Olivia Rodrigo",
+      "aus": false,
+      "spotify": "55pBIZO1cqoldeqpp5WR7H",
+      "apple": "1889992123"
+    },
+    {
+      "id": 586,
+      "title": "HIM",
+      "artist": "ONEFOUR",
+      "aus": true,
+      "spotify": "3nIZYfa1Ij4XrarJd1TNXP",
+      "apple": "6793358478"
+    },
+    {
+      "id": 587,
+      "title": "In The Air Tonight [Ft. Jimmy Barnes & Jessica Mauboy] [triple j Like A Version 2026]",
+      "artist": "ONEFOUR",
+      "aus": true,
+      "spotify": "3U8U7PXfdJGgQKWF3we93p",
+      "apple": "6812578364"
+    },
+    {
+      "id": 588,
+      "title": "Ghost",
+      "artist": "Oscar the Wild",
+      "aus": true,
+      "spotify": "7oElcdPTAmdu27XzZhVEgq",
+      "apple": "1874898492"
+    },
+    {
+      "id": 589,
+      "title": "Sunrise",
+      "artist": "Oscar the Wild",
+      "aus": true,
+      "spotify": "0FIlNSXyhWAKAYZv3hWHen",
+      "apple": "6768271190"
+    },
+    {
+      "id": 590,
+      "title": "i buy air",
+      "artist": "Oshua",
+      "aus": true,
+      "spotify": "7mkWhQB1GFRI9JVTgFt5G0",
+      "apple": "1869879154"
+    },
+    {
+      "id": 1044,
+      "title": "I think i’m addicted",
+      "artist": "oskar med k & Haley Joelle",
+      "aus": false,
+      "spotify": "6ux2llhjAuhSLggEaBoaLY",
+      "apple": "6781394835"
+    },
+    {
+      "id": 591,
+      "title": "Can't Let Go",
+      "artist": "Ownlife",
+      "aus": true,
+      "spotify": "00YZltk1oxAekttUzDKBhX",
+      "apple": "6773949317"
+    },
+    {
+      "id": 596,
+      "title": "Eat Me Alive",
+      "artist": "Pacific Avenue",
+      "aus": true,
+      "spotify": "4l7cWerSRkJxQVr1qxZltH",
+      "apple": "1848187775"
+    },
+    {
+      "id": 592,
+      "title": "I Say A Little Prayer [triple j Like A Version 2026]",
+      "artist": "Pacific Avenue",
+      "aus": true,
+      "spotify": "48EcVzcfUz7Nd0ES9G1iDY",
+      "apple": "6817194267"
+    },
+    {
+      "id": 593,
+      "title": "Off The Record",
+      "artist": "Pacific Avenue",
+      "aus": true,
+      "spotify": "2SyxzJhXv6nitTZTqHN5OB",
+      "apple": "1848187785"
+    },
+    {
+      "id": 594,
+      "title": "Tell Me It Ain't Over",
+      "artist": "Pacific Avenue",
+      "aus": true,
+      "spotify": "50m3JU4UKyu1pr4y7jWjfg",
+      "apple": "1848187795"
+    },
+    {
+      "id": 595,
+      "title": "Things We Wanna Say",
+      "artist": "Pacific Avenue",
+      "aus": true,
+      "spotify": "34dtcb02q0hjoEckGksyoq",
+      "apple": "1848187773"
+    },
+    {
+      "id": 597,
+      "title": "Pandemonium",
+      "artist": "Pamela.",
+      "aus": true,
+      "spotify": "6wgcjO8cMqlgl5pMlOrKBn",
+      "apple": "6767159935"
+    },
+    {
+      "id": 995,
+      "title": "Heaven Can Wait",
+      "artist": "Pania",
+      "aus": true,
+      "spotify": "67e7NN5Q1IjyGj3SVPZUCg",
+      "apple": "6824719112"
+    },
+    {
+      "id": 598,
+      "title": "Pumpin",
+      "artist": "Partiboi69 & KETTAMA",
+      "aus": true,
+      "spotify": "51KLyIiHMGywXh2yh9Lk5d",
+      "apple": "6781387540"
+    },
+    {
+      "id": 599,
+      "title": "PUNK B!TCH",
+      "artist": "PARTYOF2",
+      "aus": false,
+      "spotify": "2EBaXWK5WkRKAnVeQVJcqU",
+      "apple": "6764451708"
+    },
+    {
+      "id": 600,
+      "title": "Suffer",
+      "artist": "PASH",
+      "aus": true,
+      "spotify": "3zGI96kPHlSjDfMTEssWJS",
+      "apple": "6805114527"
+    },
+    {
+      "id": 601,
+      "title": "Old News",
+      "artist": "Peach Fuzz",
+      "aus": true,
+      "spotify": "1nm4xrN63KfQrmbACr9169",
+      "apple": "1875247409"
+    },
+    {
+      "id": 604,
+      "title": "Back To You",
+      "artist": "Peach PRC",
+      "aus": true,
+      "spotify": "3RKoCa2WzvJ7w0Yqn6zmYl",
+      "apple": "6800172801"
+    },
+    {
+      "id": 603,
+      "title": "Hold It For Her",
+      "artist": "Peach PRC",
+      "aus": true,
+      "spotify": "3x8ROvzmBSnxj6t1LELGwf",
+      "apple": "6800172796"
+    },
+    {
+      "id": 605,
+      "title": "Oasis",
+      "artist": "Peach PRC",
+      "aus": true,
+      "spotify": "6NOCIE9dAHECAHY9WkxEwo",
+      "apple": "1861380257"
+    },
+    {
+      "id": 602,
+      "title": "Out Loud",
+      "artist": "Peach PRC",
+      "aus": true,
+      "spotify": "2O16lvuF1flDNrO3I5hMKm",
+      "apple": "6800173053"
+    },
+    {
+      "id": 608,
+      "title": "Paradise",
+      "artist": "Peking Duk",
+      "aus": true,
+      "spotify": "61ekTX6pGkKKvcvPRqzHre",
+      "apple": "1886660078"
+    },
+    {
+      "id": 609,
+      "title": "Do Your Best",
+      "artist": "Peking Duk & Kah-Lo",
+      "aus": true,
+      "spotify": "4RM10HCJuhoZzWWg1eSsuu",
+      "apple": "6772978958"
+    },
+    {
+      "id": 611,
+      "title": "Thrills",
+      "artist": "Peking Duk & Rico Nasty",
+      "aus": true,
+      "spotify": "3Cq4tuFqivRPL9OWlr8OHP",
+      "apple": "1886660085"
+    },
+    {
+      "id": 996,
+      "title": "Real Love [Ft. Cat & Calmell]",
+      "artist": "Perfectworld",
+      "aus": true,
+      "spotify": "2ld8uM46qEl9PtRqkTjjLl",
+      "apple": "6826981690"
+    },
+    {
+      "id": 614,
+      "title": "Bobby",
+      "artist": "Phoebe Bridgers",
+      "aus": false,
+      "spotify": "6TSHGfV9E66qCNu4UP6xZu",
+      "apple": "6781051283"
+    },
+    {
+      "id": 615,
+      "title": "I Can't Wait",
+      "artist": "Phoebe Bridgers",
+      "aus": false,
+      "spotify": "5s50vIGQHK8FG8LfSdHC5q",
+      "apple": "6781051574"
+    },
+    {
+      "id": 613,
+      "title": "Lost Boys",
+      "artist": "Phoebe Bridgers",
+      "aus": false,
+      "spotify": "2Rbkkd9pKlLtBOhsp5NmSI",
+      "apple": "6781051275"
+    },
+    {
+      "id": 612,
+      "title": "On Video",
+      "artist": "Phoebe Bridgers",
+      "aus": false,
+      "spotify": "1QA6xgUEZ1BqOj2xuroM3N",
+      "apple": "6809563688"
+    },
+    {
+      "id": 616,
+      "title": "The Governor's Waltz",
+      "artist": "Phoebe Bridgers",
+      "aus": false,
+      "spotify": "2hAQCoAswuQ643VhIuRC2p",
+      "apple": "6781051282"
+    },
+    {
+      "id": 997,
+      "title": "AHH YEA",
+      "artist": "Playboi Carti",
+      "aus": false,
+      "spotify": "5tLZfwzwK8KxoBsNwbNFDI",
+      "apple": "6812477266"
+    },
+    {
+      "id": 998,
+      "title": "3310",
+      "artist": "Playlunch",
+      "aus": true,
+      "spotify": "1pbSTMhpZSGEbAMLzEcaF0",
+      "apple": "6822542449"
+    },
+    {
+      "id": 617,
+      "title": "Chemistry [Ft. Master Peace]",
+      "artist": "PNAU",
+      "aus": true,
+      "spotify": "6k8UrKM6ScUbXGpPVz4xXf",
+      "apple": "6773664036"
+    },
+    {
+      "id": 618,
+      "title": "Rollin",
+      "artist": "PNAU & MEDUZA",
+      "aus": true,
+      "spotify": "0byV24r3mAPFKqU4ZCvpQL",
+      "apple": "1873362512"
+    },
+    {
+      "id": 619,
+      "title": "Tu Corazón (Your Heart)",
+      "artist": "PNAU & The Warning",
+      "aus": true,
+      "spotify": "64PXpstU2BDJ1iMcPNLJyS",
+      "apple": "1882288134"
+    },
+    {
+      "id": 620,
+      "title": "Without You",
+      "artist": "Polaris",
+      "aus": true,
+      "spotify": "70ylRIQ5Hkz8CUPd0gfnLi",
+      "apple": "6801374567"
+    },
+    {
+      "id": 621,
+      "title": "Doubt",
+      "artist": "Polly",
+      "aus": true,
+      "spotify": "7qCM1EcfkgJLETEDo4W1gA",
+      "apple": "1893910763"
+    },
+    {
+      "id": 999,
+      "title": "I'm Here, You're Gone",
+      "artist": "Polly",
+      "aus": true,
+      "spotify": "0iLnBP5f8qA7TcHKAMYLoy",
+      "apple": "6828985698"
+    },
+    {
+      "id": 622,
+      "title": "Shut Up",
+      "artist": "Polly",
+      "aus": true,
+      "spotify": "4WjrgoF9adFmRRzEhaympt",
+      "apple": "6767485876"
+    },
+    {
+      "id": 623,
+      "title": "Terrestrials",
+      "artist": "Pond",
+      "aus": true,
+      "spotify": "2zNYy4o5FNpOw8inCLlE3s",
+      "apple": "1886186315"
+    },
+    {
+      "id": 624,
+      "title": "Time Will Tell",
+      "artist": "Poppy",
+      "aus": false,
+      "spotify": "1v9OAyGabSeIOH2VWIJ0wx",
+      "apple": "1852046339"
+    },
+    {
+      "id": 625,
+      "title": "Body Step",
+      "artist": "Pretty Girl",
+      "aus": true,
+      "spotify": "23Kpkv7C3YRnFQTnjAeppb",
+      "apple": "6775983342"
+    },
+    {
+      "id": 1000,
+      "title": "We Know You",
+      "artist": "Pretty Girl",
+      "aus": true,
+      "spotify": "4l9ZAERoQHlFCuxkwXs1HO",
+      "apple": "6820743346"
+    },
+    {
+      "id": 626,
+      "title": "Free Your Mind",
+      "artist": "Prospa & Cloonee",
+      "aus": false,
+      "spotify": "6TWbY1dq8eYtFiMiGdBlOa",
+      "apple": "1884097804"
+    },
+    {
+      "id": 627,
+      "title": "Cut It Out",
+      "artist": "Public Figures",
+      "aus": true,
+      "spotify": "3ZGUHN7vCL1ylsV7pV0X79",
+      "apple": "1872137151"
+    },
+    {
+      "id": 628,
+      "title": "Push My Buttons",
+      "artist": "Public Figures",
+      "aus": true,
+      "spotify": "4MdZDv0iHDYCHGIKy0pSPM",
+      "apple": "6803619951"
+    },
+    {
+      "id": 629,
+      "title": "Wait",
+      "artist": "Purée",
+      "aus": true,
+      "spotify": "41PxgLzmcgcTcxFMzJ6e87",
+      "apple": "6792956590"
+    },
+    {
+      "id": 631,
+      "title": "Half Asleep Behind the Wheel [Ft. Little Guilt]",
+      "artist": "Ra Ra Viper",
+      "aus": true,
+      "spotify": "0LMnkc15gLwY34F41sy6df",
+      "apple": "6785592526"
+    },
+    {
+      "id": 630,
+      "title": "Record Baby",
+      "artist": "Ra Ra Viper",
+      "aus": true,
+      "spotify": "2WA8LHuT4GBZQopwFZLqlg",
+      "apple": "1849069991"
+    },
+    {
+      "id": 633,
+      "title": "Broken chair",
+      "artist": "Rachel Chinouriri",
+      "aus": false,
+      "spotify": "7tkVtE5Tf2vM2W4oZD0hqd",
+      "apple": "6792960885"
+    },
+    {
+      "id": 632,
+      "title": "One song away from crying",
+      "artist": "Rachel Chinouriri",
+      "aus": false,
+      "spotify": "7E8rNzgr0EmLgH0Vx6jcGH",
+      "apple": "6792960697"
+    },
+    {
+      "id": 634,
+      "title": "Pretty Girls",
+      "artist": "Rachel Chinouriri",
+      "aus": false,
+      "spotify": "7c0oKEgUPN6nQ5dwhzzs3m",
+      "apple": "6792960700"
+    },
+    {
+      "id": 636,
+      "title": "Crying With You",
+      "artist": "Radio Free Alice",
+      "aus": true,
+      "spotify": "09GkMxrqOX6Ao3krVUoHp5",
+      "apple": "6803259422"
+    },
+    {
+      "id": 637,
+      "title": "DJ Got Us Fallin' In Love [triple j Like A Version 2026]",
+      "artist": "Radio Free Alice",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 1002,
+      "title": "Kick In The Shins",
+      "artist": "Radio Free Alice",
+      "aus": true,
+      "spotify": "5gCoJ6qnzhsjvtEWBNOfqJ",
+      "apple": "6792837587"
+    },
+    {
+      "id": 635,
+      "title": "Lunch Money",
+      "artist": "Radio Free Alice",
+      "aus": true,
+      "spotify": "4AYfvSMS7JQ0qHG6jDphiG",
+      "apple": "6774752297"
+    },
+    {
+      "id": 1001,
+      "title": "The Intersection",
+      "artist": "Radio Free Alice",
+      "aus": true,
+      "spotify": "5s6OlGDfWIIuJ7SfWBGeFs",
+      "apple": "6803259723"
+    },
+    {
+      "id": 638,
+      "title": "Daddy",
+      "artist": "Radium Dolls",
+      "aus": true,
+      "spotify": "6EGEqbpAjoxWOJsdPmuaCo",
+      "apple": "1858344938"
+    },
+    {
+      "id": 639,
+      "title": "CONTROL",
+      "artist": "RAGEFLOWER",
+      "aus": true,
+      "spotify": "5jVnsiAv69IZiRsqDZVALc",
+      "apple": "1883850966"
+    },
+    {
+      "id": 641,
+      "title": "Handle",
+      "artist": "Ravyn Lenae",
+      "aus": false,
+      "spotify": "4MEYu03CxywIaxNuL3wRnt",
+      "apple": "6771922623"
+    },
+    {
+      "id": 642,
+      "title": "In & Out",
+      "artist": "Ravyn Lenae",
+      "aus": false,
+      "spotify": "6KLLoGHAIYPfNYfRo4U1Ql",
+      "apple": "6771922626"
+    },
+    {
+      "id": 640,
+      "title": "Reputation [Ft. Dominic Fike]",
+      "artist": "Ravyn Lenae",
+      "aus": false,
+      "spotify": "2voFM8iCndPGWuYtHaOPTc",
+      "apple": "1888615203"
+    },
+    {
+      "id": 643,
+      "title": "Saturday Night",
+      "artist": "Ravyn Lenae",
+      "aus": false,
+      "spotify": "7gSPJdd7ZcmLmTOWqzlZG3",
+      "apple": "6771922634"
+    },
+    {
+      "id": 644,
+      "title": "Click Clack Symphony. [Ft. Hans Zimmer]",
+      "artist": "RAYE",
+      "aus": false,
+      "spotify": "5PspYmmQ8nKESNTcBY2LlX",
+      "apple": "1871085694"
+    },
+    {
+      "id": 648,
+      "title": "Nightingale Lane.",
+      "artist": "RAYE",
+      "aus": false,
+      "spotify": "7j7J2M3ZsKOsrhBueDjhqF",
+      "apple": "1871085724"
+    },
+    {
+      "id": 646,
+      "title": "The WhatsApp Shakespeare.",
+      "artist": "RAYE",
+      "aus": false,
+      "spotify": "59TbbTEDx5kbwjYOEZ9IT5",
+      "apple": "1871085686"
+    },
+    {
+      "id": 647,
+      "title": "Winter Woman.",
+      "artist": "RAYE",
+      "aus": false,
+      "spotify": "78RbVzmxF51GURFpCNRvz2",
+      "apple": "1871085690"
+    },
+    {
+      "id": 645,
+      "title": "Joy.",
+      "artist": "RAYE, Amma & Absolutely",
+      "aus": false,
+      "spotify": "5CKbUv7zkOdf8X2602qgei",
+      "apple": "1871086036"
+    },
+    {
+      "id": 651,
+      "title": "Fame Is A Gun [triple j Like A Version 2025]",
+      "artist": "Rebecca Black",
+      "aus": false,
+      "spotify": "3pvo1AGd8ZyL8wSxLS4Wtm",
+      "apple": "1860759931"
+    },
+    {
+      "id": 650,
+      "title": "Hot Wet Delirious",
+      "artist": "Rebecca Black",
+      "aus": false,
+      "spotify": "5fNv5SsTHoslI2nu3DPeXT",
+      "apple": "6780569887"
+    },
+    {
+      "id": 649,
+      "title": "Michael.",
+      "artist": "Rebecca Black",
+      "aus": false,
+      "spotify": "3xhmPXv3i8IvuTpd6kqkMZ",
+      "apple": "6791653924"
+    },
+    {
+      "id": 652,
+      "title": "life",
+      "artist": "REDD.",
+      "aus": true,
+      "spotify": "6ozYUMhIxt34AqHVqamnwH",
+      "apple": "6781892139"
+    },
+    {
+      "id": 653,
+      "title": "juliet",
+      "artist": "REDD. & ixaras",
+      "aus": true,
+      "spotify": "2P8pNgwiuYljC9cx33NZbn",
+      "apple": "1872836991"
+    },
+    {
+      "id": 654,
+      "title": "Serum",
+      "artist": "Reliqa",
+      "aus": true,
+      "spotify": "70sk82ZNyjpgGU43bLJqT0",
+      "apple": "6817652273"
+    },
+    {
+      "id": 656,
+      "title": "Bottle",
+      "artist": "Remi Wolf",
+      "aus": false,
+      "spotify": "6RE9jLqeJftjRXERFYOK9E",
+      "apple": "6800467167"
+    },
+    {
+      "id": 659,
+      "title": "Burn Me Blue",
+      "artist": "Remi Wolf",
+      "aus": false,
+      "spotify": "1BNeebWyMKE93hGYHPUGzo",
+      "apple": "6800467353"
+    },
+    {
+      "id": 657,
+      "title": "Champagne",
+      "artist": "Remi Wolf",
+      "aus": false,
+      "spotify": "0Rxs96nQeboThWCNzP4H0c",
+      "apple": "6800467168"
+    },
+    {
+      "id": 658,
+      "title": "I Won't Cry",
+      "artist": "Remi Wolf",
+      "aus": false,
+      "spotify": "1FP6gZVvRnvFkaFhgfGYBT",
+      "apple": "6800467358"
+    },
+    {
+      "id": 655,
+      "title": "Twiggy",
+      "artist": "Remi Wolf",
+      "aus": false,
+      "spotify": "3h7YuJtnEZbI9WtUVgogAu",
+      "apple": "6794074963"
+    },
+    {
+      "id": 660,
+      "title": "fever dream",
+      "artist": "RinRin",
+      "aus": true,
+      "spotify": "0RkGXPK7gU68W5buwhag6Y",
+      "apple": "6806408393"
+    },
+    {
+      "id": 661,
+      "title": "Don't Be Long",
+      "artist": "RISSA",
+      "aus": true,
+      "spotify": "1puuac4DiN2y2ATKZ1Ix2G",
+      "apple": "1893400179"
+    },
+    {
+      "id": 663,
+      "title": "BRB",
+      "artist": "Robert Baxter",
+      "aus": true,
+      "spotify": "3GpZsB0YnSzPMCBYqr4VOT",
+      "apple": "6801417248"
+    },
+    {
+      "id": 664,
+      "title": "KITTY CAT",
+      "artist": "Robert Baxter",
+      "aus": true,
+      "spotify": "7mLPog2BhWvvX8xMkOTemb",
+      "apple": "6769274084"
+    },
+    {
+      "id": 662,
+      "title": "NAMELESS",
+      "artist": "Robert Baxter",
+      "aus": true,
+      "spotify": "3oaNxIBzgNhkXflgExhdq9",
+      "apple": "6798126929"
+    },
+    {
+      "id": 665,
+      "title": "ICY (TAKE IT OFF)",
+      "artist": "Robert Baxter & Sweatbaby",
+      "aus": true,
+      "spotify": "1Hs5hD1y5CCCHwFkM26kv3",
+      "apple": "1856749339"
+    },
+    {
+      "id": 666,
+      "title": "Sucker For Love",
+      "artist": "Robyn",
+      "aus": false,
+      "spotify": "5O8GYy3zDYonQno0UWYc9n",
+      "apple": "1852752617"
+    },
+    {
+      "id": 668,
+      "title": "Harmony",
+      "artist": "ROLE MODEL",
+      "aus": false,
+      "spotify": "57a0usyQgVXthMoFZotx85",
+      "apple": "6772366453"
+    },
+    {
+      "id": 667,
+      "title": "High Hopes 3000",
+      "artist": "ROLE MODEL",
+      "aus": false,
+      "spotify": "1dKUibfoGwiApjEYJhB9R2",
+      "apple": "6772366438"
+    },
+    {
+      "id": 669,
+      "title": "Joy",
+      "artist": "ROLE MODEL",
+      "aus": false,
+      "spotify": "4WOsZ7Rq8NmEiLpXM8Zvd5",
+      "apple": "6772366447"
+    },
+    {
+      "id": 670,
+      "title": "Love I You",
+      "artist": "ROLE MODEL",
+      "aus": false,
+      "spotify": "5va7AdTu5BWzZcziPkdxSP",
+      "apple": "6772366441"
+    },
+    {
+      "id": 1003,
+      "title": "SPELL.",
+      "artist": "ROMME",
+      "aus": true,
+      "spotify": "1lUkfQKu3aPvZd0N55GkPv",
+      "apple": "6812561671"
+    },
+    {
+      "id": 674,
+      "title": "Firepile",
+      "artist": "Ruby Fields",
+      "aus": true,
+      "spotify": "39EZSo9aVqoCLMvEJkVOQK",
+      "apple": "1884206934"
+    },
+    {
+      "id": 673,
+      "title": "Mikey Echo",
+      "artist": "Ruby Fields",
+      "aus": true,
+      "spotify": "3TNpqZYuJ13xIUCVF4Fv5K",
+      "apple": "1884206910"
+    },
+    {
+      "id": 672,
+      "title": "Muscle",
+      "artist": "Ruby Fields",
+      "aus": true,
+      "spotify": "5KObsDFzwANy5BeXbeXNTa",
+      "apple": "1878233059"
+    },
+    {
+      "id": 671,
+      "title": "Stay",
+      "artist": "Ruby Fields",
+      "aus": true,
+      "spotify": "0uUqWC45nL973CGAScwWq5",
+      "apple": "1884206915"
+    },
+    {
+      "id": 675,
+      "title": "Aunty",
+      "artist": "Ruby Mae",
+      "aus": true,
+      "spotify": "0gTUiLtW8Hv0kOHQ6rLyRr",
+      "apple": "1885834000"
+    },
+    {
+      "id": 676,
+      "title": "I'll Be In The Sun",
+      "artist": "Ruby Rodgers",
+      "aus": true,
+      "spotify": "2iYabbQ0d0lPMUrIp1Agcx",
+      "apple": "6786149899"
+    },
+    {
+      "id": 678,
+      "title": "Debbie Don't Cry",
+      "artist": "Ruel",
+      "aus": true,
+      "spotify": "49ZL7sxUzSsLmN3Iezgd6c",
+      "apple": "6780868438"
+    },
+    {
+      "id": 679,
+      "title": "Don't Say That",
+      "artist": "Ruel",
+      "aus": true,
+      "spotify": "6DLEHczuEFptUa2M4NTG3g",
+      "apple": "1872955087"
+    },
+    {
+      "id": 677,
+      "title": "Faking Smiles",
+      "artist": "Ruel",
+      "aus": true,
+      "spotify": "7yfJ34THmquy71A2IxeyY3",
+      "apple": "1886108704"
+    },
+    {
+      "id": 680,
+      "title": "Hate Myself",
+      "artist": "Ruel",
+      "aus": true,
+      "spotify": "5vyBZTmgck9n0ZfFUb4lZT",
+      "apple": "1893063941"
+    },
+    {
+      "id": 681,
+      "title": "In Your Mind",
+      "artist": "Ruel",
+      "aus": true,
+      "spotify": "4sZnoyVZqqbehDjJkGqQmk",
+      "apple": "1886108703"
+    },
+    {
+      "id": 686,
+      "title": "Coal Dust",
+      "artist": "Rum Jungle",
+      "aus": true,
+      "spotify": "06KfkORzhzjNK76CA3PvAy",
+      "apple": "1864973500"
+    },
+    {
+      "id": 684,
+      "title": "Got Time",
+      "artist": "Rum Jungle",
+      "aus": true,
+      "spotify": "4iW1tRzk2VEISiqjGPV0tH",
+      "apple": "6763070224"
+    },
+    {
+      "id": 682,
+      "title": "Lowlife",
+      "artist": "Rum Jungle",
+      "aus": true,
+      "spotify": "7zkFExdpXEiwuEliDpCb8q",
+      "apple": "1881722370"
+    },
+    {
+      "id": 683,
+      "title": "Quiet When You're Listening",
+      "artist": "Rum Jungle",
+      "aus": true,
+      "spotify": "4dOWpZNo7FSTOCVgudEyPg",
+      "apple": "6764086624"
+    },
+    {
+      "id": 1004,
+      "title": "The Elephants Head",
+      "artist": "Rum Jungle",
+      "aus": true,
+      "spotify": "2osORasEw1Qv3Ul8jhulnQ",
+      "apple": "6813583116"
+    },
+    {
+      "id": 687,
+      "title": "Crushed",
+      "artist": "Running Touch",
+      "aus": true,
+      "spotify": "4acUdxqwBlbx3HRD8vvHCV",
+      "apple": "6796636273"
+    },
+    {
+      "id": 688,
+      "title": "2099",
+      "artist": "Sade Olutola",
+      "aus": false,
+      "spotify": "4ooICmT2zrfMprazExomIi",
+      "apple": "1874573982"
+    },
+    {
+      "id": 689,
+      "title": "COCONUT [Ft. Eem Triplin]",
+      "artist": "SAILORR",
+      "aus": false,
+      "spotify": "3nQA8Wj3KmWQRKq7yu4Db3",
+      "apple": "1856319084"
+    },
+    {
+      "id": 691,
+      "title": "Ascension",
+      "artist": "Sam Alfred",
+      "aus": true,
+      "spotify": "3Sz8u6tlAiSXBsDbWfKVKt",
+      "apple": "6793965829"
+    },
+    {
+      "id": 690,
+      "title": "No More",
+      "artist": "Sam Alfred",
+      "aus": true,
+      "spotify": "56US40GllguPaCuhGcgeUj",
+      "apple": "6785908230"
+    },
+    {
+      "id": 692,
+      "title": "BLESSINGS",
+      "artist": "Sam Alfred & WOLTERS",
+      "aus": true,
+      "spotify": "1jR4vYqx6ngrv8AREMvTnm",
+      "apple": "1874259905"
+    },
+    {
+      "id": 1005,
+      "title": "Connected By Light",
+      "artist": "Sam Alfred, Luuk Van Dijk & Storm Mollison",
+      "aus": true,
+      "spotify": "1HBJvNFEPWy8puFVlud8GU",
+      "apple": "6793965817"
+    },
+    {
+      "id": 693,
+      "title": "oooshxt!",
+      "artist": "Samara Cyn",
+      "aus": false,
+      "spotify": "4BbNbIpxxKWYd2Lq39Gkhv",
+      "apple": "1879612533"
+    },
+    {
+      "id": 694,
+      "title": "Guilty",
+      "artist": "Sammi Heaney",
+      "aus": true,
+      "spotify": "6SEE7iA69AF9N8fqUYRdQr",
+      "apple": "6800912154"
+    },
+    {
+      "id": 695,
+      "title": "Repeaty",
+      "artist": "Sammy Virji",
+      "aus": false,
+      "spotify": "4PgcKyByDFEXm5RQA07WD2",
+      "apple": "6822410222"
+    },
+    {
+      "id": 696,
+      "title": "Location",
+      "artist": "Sampa the Great",
+      "aus": false,
+      "spotify": "6k15cYdLOjmEMSWHHCArUj",
+      "apple": "6800037032"
+    },
+    {
+      "id": 697,
+      "title": "Simon Says",
+      "artist": "Sampa the Great",
+      "aus": false,
+      "spotify": "5zFEpchBYlRZKehXXez3O6",
+      "apple": "6800037028"
+    },
+    {
+      "id": 698,
+      "title": "Miles Away",
+      "artist": "San Cisco",
+      "aus": true,
+      "spotify": "29tK0Cf37wzjtvBVy8IWOF",
+      "apple": "6808671384"
+    },
+    {
+      "id": 1007,
+      "title": "fwu",
+      "artist": "Scratching",
+      "aus": true,
+      "spotify": "1s4XvBgcL7fPFcrxhzLEDQ",
+      "apple": "6765589799"
+    },
+    {
+      "id": 700,
+      "title": "Creature of the Night",
+      "artist": "Selve",
+      "aus": true,
+      "spotify": "4vFK7ypirvD7KBwE4wrwLy",
+      "apple": "1889910694"
+    },
+    {
+      "id": 699,
+      "title": "Run Boy Run",
+      "artist": "Selve",
+      "aus": true,
+      "spotify": "2OfSWF84Sm03yg7gZUP2Rp",
+      "apple": "1889910698"
+    },
+    {
+      "id": 701,
+      "title": "Weekends",
+      "artist": "Selve",
+      "aus": true,
+      "spotify": "2h17Ej0W9xht6Mjh0YI3hu",
+      "apple": "6812838089"
+    },
+    {
+      "id": 703,
+      "title": "Kick In The Teeth",
+      "artist": "Sesame Girl",
+      "aus": true,
+      "spotify": "7x5rRIvAk4uKNKnInTFbwD",
+      "apple": "6768697673"
+    },
+    {
+      "id": 702,
+      "title": "Superstar",
+      "artist": "Sesame Girl",
+      "aus": true,
+      "spotify": "1gASiDf6Bvpq4LaISXXBzt",
+      "apple": "6766850738"
+    },
+    {
+      "id": 704,
+      "title": "Alyse",
+      "artist": "Shygirl",
+      "aus": false,
+      "spotify": "2D2ForDZ3hTmpvVawDDjxX",
+      "apple": "6793558223"
+    },
+    {
+      "id": 705,
+      "title": "Lucky[Hymn]",
+      "artist": "Shygirl",
+      "aus": false,
+      "spotify": "6L6XwxyuE5oHGiO5NPvCMG",
+      "apple": "6795185355"
+    },
+    {
+      "id": 706,
+      "title": "Hahaha [Ft. Bootleg Baby]",
+      "artist": "Sidney Phillips",
+      "aus": true,
+      "spotify": "27oTHVMLH0ohvxvHXdObU5",
+      "apple": "6768194552"
+    },
+    {
+      "id": 1008,
+      "title": "Currency",
+      "artist": "Skepta",
+      "aus": false,
+      "spotify": "2nVP6HXSfFSD5ISwQmaQ8w",
+      "apple": "6817875041"
+    },
+    {
+      "id": 707,
+      "title": "Pandora's Box",
+      "artist": "Skepta",
+      "aus": false,
+      "spotify": "6zpeQpV1meY5BVLKYlmgwX",
+      "apple": "6817875043"
+    },
+    {
+      "id": 708,
+      "title": "Innocent Smile",
+      "artist": "Skepta, Suggs & Chase & Status",
+      "aus": false,
+      "spotify": "2vaQLoyoTBiG07lwseHd3f",
+      "apple": "6808720078"
+    },
+    {
+      "id": 1009,
+      "title": "Go Get",
+      "artist": "Skin On Skin",
+      "aus": true,
+      "spotify": "6DbRqowdA83mz1XmhfADuz",
+      "apple": "6832629253"
+    },
+    {
+      "id": 709,
+      "title": "Let Me Say This",
+      "artist": "Skin On Skin",
+      "aus": true,
+      "spotify": "19iQuyF5zc3zT1LdY3y5G7",
+      "apple": "1856603221"
+    },
+    {
+      "id": 710,
+      "title": "Someone Like You",
+      "artist": "Skin On Skin",
+      "aus": true,
+      "spotify": "34kzZyRcTKCDql0or0qKLS",
+      "apple": "6812663930"
+    },
+    {
+      "id": 711,
+      "title": "brand new chanel$",
+      "artist": "Slayyyter",
+      "aus": false,
+      "spotify": "3FZoov0ORtnr8TznSNI1y2",
+      "apple": "6793636948"
+    },
+    {
+      "id": 713,
+      "title": "DANCE...",
+      "artist": "Slayyyter",
+      "aus": false,
+      "spotify": "5rfOARz6QO73wPATyMtQQZ",
+      "apple": "1867531306"
+    },
+    {
+      "id": 1010,
+      "title": "hey boyyy",
+      "artist": "Slayyyter",
+      "aus": false,
+      "spotify": "02q72hZq4Ds2pWiBrK8HZo",
+      "apple": "6818244697"
+    },
+    {
+      "id": 714,
+      "title": "I think he's got a girl",
+      "artist": "Slayyyter",
+      "aus": false,
+      "spotify": "5KJwFcJc0m1u4F8mVkwT5Y",
+      "apple": "6818244694"
+    },
+    {
+      "id": 715,
+      "title": "Violet [triple j Like A Version 2026]",
+      "artist": "Slayyyter",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 716,
+      "title": "ITS FINE",
+      "artist": "sleepazoid",
+      "aus": true,
+      "spotify": "1EMj53LeX6IOKcLsdM5LIV",
+      "apple": "1837372631"
+    },
+    {
+      "id": 718,
+      "title": "Parallel",
+      "artist": "Slowly Slowly",
+      "aus": true,
+      "spotify": "5ItitFQcliurvEHZGrA1F3",
+      "apple": "6813120719"
+    },
+    {
+      "id": 717,
+      "title": "Sacrosaint",
+      "artist": "Slowly Slowly",
+      "aus": true,
+      "spotify": "3YQ78AFw7jMKe1WFTlQchm",
+      "apple": "6791702325"
+    },
+    {
+      "id": 1012,
+      "title": "Too Good To Be True",
+      "artist": "Slowly Slowly",
+      "aus": true,
+      "spotify": "5aXq3NezyyWUeuc6EKXnZp",
+      "apple": "6815062254"
+    },
+    {
+      "id": 720,
+      "title": "Look Down",
+      "artist": "Sly Withers",
+      "aus": true,
+      "spotify": "2UmnNj4tKCWP3HCrz07Auj",
+      "apple": "1863382815"
+    },
+    {
+      "id": 719,
+      "title": "Sick",
+      "artist": "Sly Withers",
+      "aus": true,
+      "spotify": "5pggFxOKWHrAiPdMghkjvj",
+      "apple": "1872392962"
+    },
+    {
+      "id": 1013,
+      "title": "Somebody That I Used To Know [triple j Like A Version 2026]",
+      "artist": "Sly Withers",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 721,
+      "title": "Above the Neck",
+      "artist": "SOFIA ISELLA",
+      "aus": false,
+      "spotify": "1QOjSg4LVUTFtLJba1SWha",
+      "apple": "1852411710"
+    },
+    {
+      "id": 722,
+      "title": "FAIR DINKUM [Ft. Breakfast Road, Church & Zion Garcia]",
+      "artist": "Sollyy",
+      "aus": true,
+      "spotify": "22je5kAHjwf98UwKbLUfh8",
+      "apple": "6770475281"
+    },
+    {
+      "id": 724,
+      "title": "Homewrecker",
+      "artist": "sombr",
+      "aus": false,
+      "spotify": "7tICCrK3CcyRFKza7yrR0z",
+      "apple": "1871595253"
+    },
+    {
+      "id": 726,
+      "title": "Man I Need [triple j Like A Version 2026]",
+      "artist": "sombr",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 725,
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "aus": false,
+      "spotify": "79RJg6MqIJlBuedcMqB9F0",
+      "apple": "6781074080"
+    },
+    {
+      "id": 723,
+      "title": "Potential",
+      "artist": "sombr",
+      "aus": false,
+      "spotify": "4cpHvqL4dvporE8JlQwkec",
+      "apple": "1892512227"
+    },
+    {
+      "id": 728,
+      "title": "Feel Again",
+      "artist": "Sonny Fodera",
+      "aus": true,
+      "spotify": "4fZLc0wDQI58O19N5rkK2K",
+      "apple": "1881610864"
+    },
+    {
+      "id": 727,
+      "title": "Let Me Be In Your Arms",
+      "artist": "Sonny Fodera & Libianca",
+      "aus": true,
+      "spotify": "4sWahbvbrftSvMr9gEuSys",
+      "apple": "6768754373"
+    },
+    {
+      "id": 729,
+      "title": "I Do",
+      "artist": "Sophia Stel",
+      "aus": false,
+      "spotify": "6AnJfenC96esArXnbqrGht",
+      "apple": "6808640027"
+    },
+    {
+      "id": 730,
+      "title": "BAD TRIP",
+      "artist": "Sophiya",
+      "aus": true,
+      "spotify": "7iwfHtx1NCRbBthKUnczhi",
+      "apple": "1834866991"
+    },
+    {
+      "id": 732,
+      "title": "Beautiful Noise In My Head",
+      "artist": "Soul Wun",
+      "aus": true,
+      "spotify": "2GoLYTvdOKOTNJYOBUk7N6",
+      "apple": "6769296843"
+    },
+    {
+      "id": 731,
+      "title": "On And On And On And",
+      "artist": "Soul Wun",
+      "aus": true,
+      "spotify": "5nmpglML8t85NugaoVdd2Y",
+      "apple": "1893241922"
+    },
+    {
+      "id": 733,
+      "title": "When The Rain Begins To Fall",
+      "artist": "Soul Wun",
+      "aus": true,
+      "spotify": "7dL7KC4VoEW8c0NfRSpSSl",
+      "apple": "6769277631"
+    },
+    {
+      "id": 738,
+      "title": "CHAMBERS",
+      "artist": "South Summit",
+      "aus": true,
+      "spotify": "7yGFNPQHjvT9pyhDl4dAN0",
+      "apple": "1868024340"
+    },
+    {
+      "id": 734,
+      "title": "HEARTLESS",
+      "artist": "South Summit",
+      "aus": true,
+      "spotify": "04Zl7qulrhQP35Qx14Y885",
+      "apple": "1868024115"
+    },
+    {
+      "id": 735,
+      "title": "NEW WORLD",
+      "artist": "South Summit",
+      "aus": true,
+      "spotify": "2z4h97jzhrbUuDmGuVGTpn",
+      "apple": "1868024338"
+    },
+    {
+      "id": 736,
+      "title": "ON THE DASH",
+      "artist": "South Summit",
+      "aus": true,
+      "spotify": "64VjyweME4Hm9cIHuCIREL",
+      "apple": "1871206739"
+    },
+    {
+      "id": 737,
+      "title": "WAITING ALL NIGHT",
+      "artist": "South Summit",
+      "aus": true,
+      "spotify": "6KEFB9JtD14SIjs1mwk2Pi",
+      "apple": "1868024330"
+    },
+    {
+      "id": 739,
+      "title": "Do You Really Love Her",
+      "artist": "Spacey Jane",
+      "aus": true,
+      "spotify": "3II8ry3bjOniwbCF78KRpb",
+      "apple": "1880666916"
+    },
+    {
+      "id": 740,
+      "title": "East Village",
+      "artist": "Spacey Jane",
+      "aus": true,
+      "spotify": "5LiP68DZdXab2WX8EcWREO",
+      "apple": "6766636006"
+    },
+    {
+      "id": 741,
+      "title": "I Never See Her",
+      "artist": "Spacey Jane",
+      "aus": true,
+      "spotify": "2W1vX96T1O3zaj206sG2fU",
+      "apple": "6766641395"
+    },
+    {
+      "id": 1015,
+      "title": "Fun!",
+      "artist": "Special Features",
+      "aus": true,
+      "spotify": "2BjDgOYaVX5xdNi8DFV6UW",
+      "apple": "6814455427"
+    },
+    {
+      "id": 742,
+      "title": "Poles",
+      "artist": "Special Features",
+      "aus": true,
+      "spotify": "0RUVO780hvunl7IZBgbc01",
+      "apple": "6777006395"
+    },
+    {
+      "id": 743,
+      "title": "face2face",
+      "artist": "Squid the Kid",
+      "aus": true,
+      "spotify": "5eWl6DhCN4VmG95WIMYPrV",
+      "apple": "6811869090"
+    },
+    {
+      "id": 744,
+      "title": "Ever",
+      "artist": "Stagger",
+      "aus": true,
+      "spotify": "5axaKZCKjBkkbWCYC3oxmm",
+      "apple": "6814945397"
+    },
+    {
+      "id": 1016,
+      "title": "EDGE OF VEGAS",
+      "artist": "Stand Atlantic",
+      "aus": true,
+      "spotify": "25HQY9biAf07O3C7NTwW63",
+      "apple": "6795086597"
+    },
+    {
+      "id": 746,
+      "title": "LUCID",
+      "artist": "Stand Atlantic",
+      "aus": true,
+      "spotify": "3R3BSshPMveoIiM2dUNVJa",
+      "apple": "6779649241"
+    },
+    {
+      "id": 747,
+      "title": "NEXT2U",
+      "artist": "Stand Atlantic",
+      "aus": true,
+      "spotify": "61NqDrUQ6O5iv4j4O0kSJP",
+      "apple": "6779649242"
+    },
+    {
+      "id": 748,
+      "title": "SO COOL",
+      "artist": "Stand Atlantic",
+      "aus": true,
+      "spotify": "7B8EdW5nswmkMLZmjhCHnn",
+      "apple": "6779649509"
+    },
+    {
+      "id": 745,
+      "title": "Velcro",
+      "artist": "Stand Atlantic",
+      "aus": true,
+      "spotify": "0TGOmbZ7eyjRFiUNRhCGku",
+      "apple": "6767193881"
+    },
+    {
+      "id": 751,
+      "title": "doom",
+      "artist": "Steve Lacy",
+      "aus": false,
+      "spotify": "3kKPZFQse4LtbnMRhnAlEO",
+      "apple": "6773775301"
+    },
+    {
+      "id": 750,
+      "title": "is it cool? [Ft. SZA]",
+      "artist": "Steve Lacy",
+      "aus": false,
+      "spotify": "0zprBQpAaNFdV82NqjyiNx",
+      "apple": "6773775294"
+    },
+    {
+      "id": 752,
+      "title": "oh yeah?",
+      "artist": "Steve Lacy",
+      "aus": false,
+      "spotify": "22NHkFYbgxB2Zirj29Gbp8",
+      "apple": "6773775282"
+    },
+    {
+      "id": 753,
+      "title": "show you me",
+      "artist": "Steve Lacy",
+      "aus": false,
+      "spotify": "4f50UTC41M2Ah5itifSGE5",
+      "apple": "6773775299"
+    },
+    {
+      "id": 749,
+      "title": "the feeling",
+      "artist": "Steve Lacy",
+      "aus": false,
+      "spotify": "3SoarlzPEiF7NgSeGsh44S",
+      "apple": "6773775295"
+    },
+    {
+      "id": 754,
+      "title": "A Long Long Time",
+      "artist": "Stimpies",
+      "aus": true,
+      "spotify": "4I0Bw6QCpkd1udPHP8ciU3",
+      "apple": "6781270977"
+    },
+    {
+      "id": 755,
+      "title": "24 Hours",
+      "artist": "Stormzy & Odeal",
+      "aus": false,
+      "spotify": "3xucyI8yC8RNSaE5QOeFxB",
+      "apple": "6771060076"
+    },
+    {
+      "id": 757,
+      "title": "Red Thunder",
+      "artist": "STÜM",
+      "aus": true,
+      "spotify": "09K9GFYPrWdkBZ5nfSe0Mj",
+      "apple": "1863420929"
+    },
+    {
+      "id": 756,
+      "title": "Way To High",
+      "artist": "STÜM",
+      "aus": true,
+      "spotify": "3rixlwHQ2x3TvC1rgUrhWX",
+      "apple": "6779182599"
+    },
+    {
+      "id": 758,
+      "title": "The Look",
+      "artist": "STÜM & X & Ivy",
+      "aus": true,
+      "spotify": "2mOi41NZ23YgCl4nVEXd0u",
+      "apple": "1852286358"
+    },
+    {
+      "id": 759,
+      "title": "Back In Love",
+      "artist": "Suki Waterhouse",
+      "aus": false,
+      "spotify": "62S62F7p3A7qOjkbApWe5i",
+      "apple": "1886199084"
+    },
+    {
+      "id": 1017,
+      "title": "Set It Free",
+      "artist": "Sumner",
+      "aus": true,
+      "spotify": "1DPiW05DfjvcEq2wDakWG3",
+      "apple": "6831057731"
+    },
+    {
+      "id": 1018,
+      "title": "MAKE UP YOUR MIND",
+      "artist": "Super Tight Hoodie Pull",
+      "aus": true,
+      "spotify": "4fOfvl0ibwAGxvURRhvHSH",
+      "apple": "6794370260"
+    },
+    {
+      "id": 760,
+      "title": "Heartblush",
+      "artist": "Surely Shirley",
+      "aus": true,
+      "spotify": "0AGcI0jKRUFTlVF0dpffsk",
+      "apple": "6803522326"
+    },
+    {
+      "id": 761,
+      "title": "Short Lived",
+      "artist": "Suzi",
+      "aus": true,
+      "spotify": "7ivGafFpwaDfWxc2WUyT8e",
+      "apple": "6762968694"
+    },
+    {
+      "id": 766,
+      "title": "2 C U",
+      "artist": "Swapmeet",
+      "aus": true,
+      "spotify": "6RIAFYqyOcwgpXohQ7yUcU",
+      "apple": "1880091939"
+    },
+    {
+      "id": 763,
+      "title": "Bonny",
+      "artist": "Swapmeet",
+      "aus": true,
+      "spotify": "7I2KJqvAvV909vi7w2LFOM",
+      "apple": "1880091927"
+    },
+    {
+      "id": 765,
+      "title": "Halfway",
+      "artist": "Swapmeet",
+      "aus": true,
+      "spotify": "3bOTGbOT5dnY13CafbWeN5",
+      "apple": "1880091930"
+    },
+    {
+      "id": 762,
+      "title": "I Know!",
+      "artist": "Swapmeet",
+      "aus": true,
+      "spotify": "3HdVQLeUvRVSpdYgYf54z2",
+      "apple": "1880091921"
+    },
+    {
+      "id": 764,
+      "title": "Sand",
+      "artist": "Swapmeet",
+      "aus": true,
+      "spotify": "3cqSAdJyZ9NxAYmvGaZfBj",
+      "apple": "1880092064"
+    },
+    {
+      "id": 767,
+      "title": "YOU MAKE ME",
+      "artist": "Sweatbaby & DEVAURA",
+      "aus": true,
+      "spotify": "3FDDUU2SUVSDJdehp8CNfd",
+      "apple": "6820344787"
+    },
+    {
+      "id": 771,
+      "title": "All That I've Been Feeling",
+      "artist": "Sycco",
+      "aus": true,
+      "spotify": "74TAjBZJe0pMosjMt5lR5q",
+      "apple": "6783852565"
+    },
+    {
+      "id": 769,
+      "title": "I've Loved and I've Lost",
+      "artist": "Sycco",
+      "aus": true,
+      "spotify": "4NHk4jvrsiaaaMHXnc6qJh",
+      "apple": "6795001818"
+    },
+    {
+      "id": 768,
+      "title": "Look Up",
+      "artist": "Sycco",
+      "aus": true,
+      "spotify": "4Zluf3UZvWHcx3nDe6PrXs",
+      "apple": "6783852412"
+    },
+    {
+      "id": 770,
+      "title": "Tell Me When You're Home",
+      "artist": "Sycco",
+      "aus": true,
+      "spotify": "1KrEwrOmCELF6Wi8BYdN7Q",
+      "apple": "6783852757"
+    },
+    {
+      "id": 772,
+      "title": "Romantic Comedy Coming of Age Film",
+      "artist": "Tamara and The Dreams",
+      "aus": true,
+      "spotify": "6D0ykMDX3DWdzwlHGBxu1X",
+      "apple": "6831133006"
+    },
+    {
+      "id": 1020,
+      "title": "Kiss from a Rose [triple j Like A Version 2026]",
+      "artist": "Tame Impala",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 773,
+      "title": "Something In The Water",
+      "artist": "Tash Sultana",
+      "aus": true,
+      "spotify": "44Q4mR9FCublrOcK8wBXD9",
+      "apple": "6828179990"
+    },
+    {
+      "id": 774,
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "aus": false,
+      "spotify": "2sFepQNyl1WjpROruP8bJ0",
+      "apple": "6822497774"
+    },
+    {
+      "id": 777,
+      "title": "All The Things She Said [triple j Like A Version 2026]",
+      "artist": "Teen Jesus and the Jean Teasers",
+      "aus": true,
+      "spotify": "7y50AIFTt44v4M0bshjaR5",
+      "apple": "6764237815"
+    },
+    {
+      "id": 775,
+      "title": "BATH WATER",
+      "artist": "Teen Jesus and the Jean Teasers",
+      "aus": true,
+      "spotify": "5uJK8IBQUwgE3jww2iEqbi",
+      "apple": "1880249892"
+    },
+    {
+      "id": 776,
+      "title": "GO WASTE MY TIME",
+      "artist": "Teen Jesus and the Jean Teasers",
+      "aus": true,
+      "spotify": "6F61md6HaZowM2Sw5Hx7ZM",
+      "apple": "1887187032"
+    },
+    {
+      "id": 778,
+      "title": "Find A Way",
+      "artist": "Teenage Dads",
+      "aus": true,
+      "spotify": "4quL9y7C69ixIVGn5knG7F",
+      "apple": "6822307859"
+    },
+    {
+      "id": 780,
+      "title": "Bandits",
+      "artist": "Teenage Joans",
+      "aus": true,
+      "spotify": "31vMpJwUUzD5gWTHmCjNWx",
+      "apple": "1867980938"
+    },
+    {
+      "id": 779,
+      "title": "Coming Up From Hell",
+      "artist": "Teenage Joans",
+      "aus": true,
+      "spotify": "474gI8ikMGHJvxhqtOGhNv",
+      "apple": "1891661495"
+    },
+    {
+      "id": 1045,
+      "title": "Straya Daze",
+      "artist": "Telander",
+      "aus": false,
+      "spotify": "7mZnGC5Ipd2ecFVTK8QyBP",
+      "apple": "6832173174"
+    },
+    {
+      "id": 781,
+      "title": "VAPOUR//SLOW DANCE",
+      "artist": "Telenova",
+      "aus": true,
+      "spotify": "7aZiF2bQmhdTWexUTLywug",
+      "apple": "1848044351"
+    },
+    {
+      "id": 782,
+      "title": "PETER PAN",
+      "artist": "That Gurl Bella",
+      "aus": true,
+      "spotify": "3Fa2JemEpgRlbBSZm22ril",
+      "apple": "1871472768"
+    },
+    {
+      "id": 784,
+      "title": "Dance Monkey [triple j Like A Version 2026]",
+      "artist": "thatboykwame",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 783,
+      "title": "YOUNGCHILD",
+      "artist": "thatboykwame",
+      "aus": true,
+      "spotify": "6UldAmwjOsuCLNEZEiFXpD",
+      "apple": "1889093613"
+    },
+    {
+      "id": 786,
+      "title": "House of Cards",
+      "artist": "The Amity Affliction",
+      "aus": true,
+      "spotify": "4pg7GrdrbsU2XBuzKcF5kJ",
+      "apple": "1871562986"
+    },
+    {
+      "id": 785,
+      "title": "Kickboxer",
+      "artist": "The Amity Affliction",
+      "aus": true,
+      "spotify": "08Q6bcPGaSSeBttJjToFJN",
+      "apple": "1871562983"
+    },
+    {
+      "id": 789,
+      "title": "Can't Get Over Losing You [Ft. Portraits Of Tracy]",
+      "artist": "The Avalanches",
+      "aus": true,
+      "spotify": "32oEEIjEsjx4oB2bMnNYYs",
+      "apple": "6794202803"
+    },
+    {
+      "id": 787,
+      "title": "Every Single Weekend [Ft. Jamie xx]",
+      "artist": "The Avalanches",
+      "aus": true,
+      "spotify": "0nac7FVmtrYm0O3Iu27ijo",
+      "apple": "6770445933"
+    },
+    {
+      "id": 790,
+      "title": "I Give Everything I Have 2 U [Ft. Loaded Honey]",
+      "artist": "The Avalanches",
+      "aus": true,
+      "spotify": "08DdQe8ybw5ya8ZMeYXkIu",
+      "apple": "6794202155"
+    },
+    {
+      "id": 788,
+      "title": "Together [Ft. Nikki Nair, Jessy Lanza & Prentiss]",
+      "artist": "The Avalanches",
+      "aus": true,
+      "spotify": "2o9FRHJ2RfZXmEt2W0bW00",
+      "apple": "6794202152"
+    },
+    {
+      "id": 791,
+      "title": "Happiness [triple j Like A Version 2026]",
+      "artist": "The Belair Lip Bombs",
+      "aus": true,
+      "spotify": "3xc1q63gDMFoR8FZMCmtsv",
+      "apple": "1875161122"
+    },
+    {
+      "id": 793,
+      "title": "Kill You Back",
+      "artist": "The Buoys",
+      "aus": true,
+      "spotify": "12pwlDy30ElV11puWzmebc",
+      "apple": "6776550191"
+    },
+    {
+      "id": 794,
+      "title": "Take It Over",
+      "artist": "The Buoys",
+      "aus": true,
+      "spotify": "0r2sEzSGrjOEhY9WG5b9CC",
+      "apple": "6785338084"
+    },
+    {
+      "id": 792,
+      "title": "Welcome to My Brain",
+      "artist": "The Buoys",
+      "aus": true,
+      "spotify": "3ED4oFhoGJunbyTkUaFQhc",
+      "apple": "6785338091"
+    },
+    {
+      "id": 1023,
+      "title": "Off It",
+      "artist": "The Chats",
+      "aus": true,
+      "spotify": "4Yb8otlM6n89NRvKpj3OTd",
+      "apple": "6813271619"
+    },
+    {
+      "id": 795,
+      "title": "Heading Home",
+      "artist": "The Dreggs",
+      "aus": true,
+      "spotify": "4zhLheQgQWmapYQ4r1y7ZL",
+      "apple": "1884826019"
+    },
+    {
+      "id": 1024,
+      "title": "Thinking of Me",
+      "artist": "The Gnomes",
+      "aus": true,
+      "spotify": "0cDYARtUCytpAFPESqaAsP",
+      "apple": "1890423615"
+    },
+    {
+      "id": 797,
+      "title": "Headnoise",
+      "artist": "The Good Kids",
+      "aus": true,
+      "spotify": "4WdhQ2GEGsMg7aG6CUOWNM",
+      "apple": "1893042093"
+    },
+    {
+      "id": 798,
+      "title": "No Parks (at the Beach)",
+      "artist": "The Good Kids",
+      "aus": true,
+      "spotify": "7uFEG3OEJtaClSP74e66OH",
+      "apple": "6800414996"
+    },
+    {
+      "id": 800,
+      "title": "Country Mile",
+      "artist": "The Grogans",
+      "aus": true,
+      "spotify": "4Vefl0xmqS9xxoPAzbt5LQ",
+      "apple": "6827290357"
+    },
+    {
+      "id": 1026,
+      "title": "One Step At A Time",
+      "artist": "The Grogans",
+      "aus": true,
+      "spotify": "1z54yaIV4j2v0kg2rm8Ld0",
+      "apple": "6820179897"
+    },
+    {
+      "id": 799,
+      "title": "Reasons",
+      "artist": "The Grogans",
+      "aus": true,
+      "spotify": "3zgXUYGsLsj52bOwlmiA0n",
+      "apple": "6827290352"
+    },
+    {
+      "id": 804,
+      "title": "A Moment Like That",
+      "artist": "The Jungle Giants",
+      "aus": true,
+      "spotify": "6CoLoVeOiMOX8FzlrG6jUN",
+      "apple": "1880007492"
+    },
+    {
+      "id": 802,
+      "title": "Born Slippy (Nuxx) [triple j Like A Version 2026]",
+      "artist": "The Jungle Giants",
+      "aus": true,
+      "spotify": "3oZflTxKtfop7wR0DNDvXh",
+      "apple": "6793355742"
+    },
+    {
+      "id": 806,
+      "title": "Is It Love?",
+      "artist": "The Jungle Giants",
+      "aus": true,
+      "spotify": "0KCFchUVwe6AUSOV8Lrcas",
+      "apple": "1880008329"
+    },
+    {
+      "id": 805,
+      "title": "Lovesick",
+      "artist": "The Jungle Giants",
+      "aus": true,
+      "spotify": "4ElRe4gQlyrwhItxgIdQhH",
+      "apple": "1880008328"
+    },
+    {
+      "id": 803,
+      "title": "Tell Me How It Feels",
+      "artist": "The Jungle Giants",
+      "aus": true,
+      "spotify": "4XlcVuKwhvvYupA8pYAhZv",
+      "apple": "1871129333"
+    },
+    {
+      "id": 810,
+      "title": "BACK WHEN YOU WERE MINE",
+      "artist": "The Kid LAROI",
+      "aus": true,
+      "spotify": "51L5WYJOZt4P1Ia8MVN4CW",
+      "apple": "6762907924"
+    },
+    {
+      "id": 807,
+      "title": "PIECES",
+      "artist": "The Kid LAROI",
+      "aus": true,
+      "spotify": "0LSnGEfj4T8vJyi7lVU3Gn",
+      "apple": "6762908054"
+    },
+    {
+      "id": 809,
+      "title": "RATHER BE [Ft. Lithe]",
+      "artist": "The Kid LAROI",
+      "aus": true,
+      "spotify": "1IwA4UYENdDLtR0IlfYFnE",
+      "apple": "1853697878"
+    },
+    {
+      "id": 808,
+      "title": "SLEEP",
+      "artist": "The Kid LAROI",
+      "aus": true,
+      "spotify": "0eXJqGwphplL1PYYVMIMGj",
+      "apple": "6805561370"
+    },
+    {
+      "id": 811,
+      "title": "Big Dog",
+      "artist": "The Last Dinner Party",
+      "aus": false,
+      "spotify": "4ZA7K9pRpqApVlIT3N9JZl",
+      "apple": "6776896271"
+    },
+    {
+      "id": 812,
+      "title": "Knocking at the Sky",
+      "artist": "The Last Dinner Party",
+      "aus": false,
+      "spotify": "16naEqXaSBJunVZvqLhsHq",
+      "apple": "6776896272"
+    },
+    {
+      "id": 814,
+      "title": "Always In The Back Of My Mind",
+      "artist": "The Lazy Eyes",
+      "aus": true,
+      "spotify": "6VKAxugYKYGJtreBFEi9w0",
+      "apple": "1880452796"
+    },
+    {
+      "id": 813,
+      "title": "The One Who Got Away",
+      "artist": "The Lazy Eyes",
+      "aus": true,
+      "spotify": "1MX4uVSt11514PoPPDpBpp",
+      "apple": "1880452589"
+    },
+    {
+      "id": 815,
+      "title": "Benefit",
+      "artist": "The Moving Stills",
+      "aus": true,
+      "spotify": "3mGHXcMY8iOBJja0C52Cax",
+      "apple": "6804213193"
+    },
+    {
+      "id": 816,
+      "title": "Rock Band",
+      "artist": "The Moving Stills",
+      "aus": true,
+      "spotify": "0zd1M7iWSbiBLECUFRA68C",
+      "apple": "6769387603"
+    },
+    {
+      "id": 818,
+      "title": "How to Breathe [Ft. Matt Corby]",
+      "artist": "The Rions",
+      "aus": true,
+      "spotify": "6B2OZ4hgTVFsBLW4kmOibB",
+      "apple": "1891792698"
+    },
+    {
+      "id": 817,
+      "title": "Idol",
+      "artist": "The Rions",
+      "aus": true,
+      "spotify": "2iL4ZiJV0tW0snhwNkmxrO",
+      "apple": "1875899274"
+    },
+    {
+      "id": 820,
+      "title": "Are You Getting High",
+      "artist": "The Rubens",
+      "aus": true,
+      "spotify": "6F42EEDzZnybJOpyr6BK4B",
+      "apple": "6767194753"
+    },
+    {
+      "id": 819,
+      "title": "Goanna",
+      "artist": "The Rubens",
+      "aus": true,
+      "spotify": "3KHWxm1Fllz1BcDjqGWHhO",
+      "apple": "1877000099"
+    },
+    {
+      "id": 821,
+      "title": "Love Me America",
+      "artist": "The Rubens",
+      "aus": true,
+      "spotify": "02fUqOg5aCM0TxqKF71qeS",
+      "apple": "6789560730"
+    },
+    {
+      "id": 822,
+      "title": "The Cannonball",
+      "artist": "The Rubens",
+      "aus": true,
+      "spotify": "7Im1xu7Rv5x0IPzaG8EJYF",
+      "apple": "6790778954"
+    },
+    {
+      "id": 823,
+      "title": "Take It Slow",
+      "artist": "The Sooks",
+      "aus": true,
+      "spotify": "23G8Q09SDZEmwYSrUWwFSq",
+      "apple": "1859969326"
+    },
+    {
+      "id": 825,
+      "title": "Going Shopping",
+      "artist": "The Strokes",
+      "aus": false,
+      "spotify": "18bHbpAKgsf8dor8F6qXHF",
+      "apple": "1891161450"
+    },
+    {
+      "id": 824,
+      "title": "Lonely in the Future",
+      "artist": "The Strokes",
+      "aus": false,
+      "spotify": "5gBMUQu2FVV1OYu92hbJjv",
+      "apple": "1891161447"
+    },
+    {
+      "id": 826,
+      "title": "Sign Of The Times [triple j Like A Version 2026]",
+      "artist": "The Temper Trap",
+      "aus": true,
+      "spotify": "2cUOmtBGTINJW3H0J37Oia",
+      "apple": "6817937192"
+    },
+    {
+      "id": 827,
+      "title": "Work Out Fine",
+      "artist": "the terrys",
+      "aus": true,
+      "spotify": "2GL3ureNXlitWxKzCelq5A",
+      "apple": "1866760967"
+    },
+    {
+      "id": 828,
+      "title": "Flight Path",
+      "artist": "The Tullamarines",
+      "aus": true,
+      "spotify": "0XiJyhqf5EpBkCXydRUBdk",
+      "apple": "6789548687"
+    },
+    {
+      "id": 829,
+      "title": "The Chain [triple j Like A Version 2026]",
+      "artist": "The Tullamarines",
+      "aus": true,
+      "spotify": "6Bqn0S0y0b2KbAIZlaY0Am",
+      "apple": "6780306907"
+    },
+    {
+      "id": 831,
+      "title": "Alone",
+      "artist": "The Velvet Club",
+      "aus": true,
+      "spotify": "1eDIGJd0nuKqv58Ssmh4ES",
+      "apple": "6764081194"
+    },
+    {
+      "id": 830,
+      "title": "We Don't Talk",
+      "artist": "The Velvet Club",
+      "aus": true,
+      "spotify": "4WqHK7GBlo92cFwL6PRtwE",
+      "apple": "6764081191"
+    },
+    {
+      "id": 832,
+      "title": "12 to 12 [triple j Like A Version 2026]",
+      "artist": "The Veronicas",
+      "aus": true,
+      "spotify": "6bbWS27e099GTDcbpcbM9X",
+      "apple": "1885993560"
+    },
+    {
+      "id": 1027,
+      "title": "Billy Came Back",
+      "artist": "This Is Lorelei",
+      "aus": false,
+      "spotify": "0lN4BWaZqamALbP1EX3pDi",
+      "apple": "6774172446"
+    },
+    {
+      "id": 801,
+      "title": "The Kid with the Crown",
+      "artist": "This Is Lorelei",
+      "aus": false,
+      "spotify": "6kBDO64MhuMjmEOAaqXeLA",
+      "apple": "6774172736"
+    },
+    {
+      "id": 833,
+      "title": "She Knows Too Much",
+      "artist": "Thundercat & Mac Miller",
+      "aus": false,
+      "spotify": "7c5JxJWGMJqG0IYABA04WS",
+      "apple": "1861531670"
+    },
+    {
+      "id": 834,
+      "title": "I Did This To Myself",
+      "artist": "Thundercat, Lil Yachty & Flying Lotus",
+      "aus": false,
+      "spotify": "7fJM4XjW6m30iPxPxKeGpb",
+      "apple": "1861531672"
+    },
+    {
+      "id": 835,
+      "title": "MEANT TO BE",
+      "artist": "Tiffany Day & glaive",
+      "aus": false,
+      "spotify": "7zJxlGeNQU0ABxIifFTStj",
+      "apple": "6820410892"
+    },
+    {
+      "id": 836,
+      "title": "CONSTANTLY",
+      "artist": "Tiffany Day & slayr",
+      "aus": false,
+      "spotify": "15vg0v6tZ1y8aZfpdz2KRY",
+      "apple": "6778115905"
+    },
+    {
+      "id": 837,
+      "title": "I Just Wanna Kiss You",
+      "artist": "Tilly Fenton",
+      "aus": true,
+      "spotify": "5gP1OdywabFwjfBxQpIR7I",
+      "apple": "6764351541"
+    },
+    {
+      "id": 838,
+      "title": "Crash Out",
+      "artist": "Tinashe",
+      "aus": false,
+      "spotify": "3IHTGwXvGyGslBbvHDDFrM",
+      "apple": "6789739156"
+    },
+    {
+      "id": 839,
+      "title": "Melatonin",
+      "artist": "Tinashe",
+      "aus": false,
+      "spotify": "0Fscl5Gt6r9UfJR6OWG1wI",
+      "apple": "6789739143"
+    },
+    {
+      "id": 841,
+      "title": "Nobody Wanna Dance Anymore",
+      "artist": "Tinashe",
+      "aus": false,
+      "spotify": "1ZiY6y9yI46xKiA3vFCLkx",
+      "apple": "6789739158"
+    },
+    {
+      "id": 840,
+      "title": "Pillow Fight",
+      "artist": "Tinashe",
+      "aus": false,
+      "spotify": "21Z76eAc2DWtBU4I3nYeAG",
+      "apple": "6789739157"
+    },
+    {
+      "id": 842,
+      "title": "Must Be",
+      "artist": "Tkay Maidza",
+      "aus": true,
+      "spotify": "4jYwgNne9MLJjkoQ3KTyX9",
+      "apple": "1887168688"
+    },
+    {
+      "id": 843,
+      "title": "Romanticize [Ft. Jenevieve]",
+      "artist": "Tkay Maidza",
+      "aus": true,
+      "spotify": "1eqXXzzOpPM98Rliz3BAoT",
+      "apple": "6775073421"
+    },
+    {
+      "id": 844,
+      "title": "Stay With Me Through The Night",
+      "artist": "Tobiahs",
+      "aus": true,
+      "spotify": "0pLMj9wDZPXjxJ3qEKM0rZ",
+      "apple": "6765594784"
+    },
+    {
+      "id": 845,
+      "title": "Where You Really Come From",
+      "artist": "Tobiahs & VV-Ace",
+      "aus": true,
+      "spotify": "0Oiwu7DlTKNZHnrI5muVTK",
+      "apple": "6802157294"
+    },
+    {
+      "id": 1028,
+      "title": "DANCE",
+      "artist": "Torren Foot & rhys from the sticks",
+      "aus": true,
+      "spotify": "699Wr7tqt9R0J95A5Bc1Jp",
+      "apple": "6815069421"
+    },
+    {
+      "id": 1029,
+      "title": "Blood In Your Eyes",
+      "artist": "Tove Lo",
+      "aus": false,
+      "spotify": "4h3tY2zV4easaHEAbHVmgj",
+      "apple": "6831700450"
+    },
+    {
+      "id": 847,
+      "title": "DNH",
+      "artist": "Tove Lo",
+      "aus": false,
+      "spotify": "6qVRph9axcbxl5n6p5jflL",
+      "apple": "6766440197"
+    },
+    {
+      "id": 846,
+      "title": "I'm your girl right?",
+      "artist": "Tove Lo",
+      "aus": false,
+      "spotify": "6rYyqOyyw9bgugmqUaoehR",
+      "apple": "6766440186"
+    },
+    {
+      "id": 848,
+      "title": "MAGNIFICENT",
+      "artist": "TOWNS",
+      "aus": true,
+      "spotify": "5wzXyNVtghqqE2ILyOg2kJ",
+      "apple": "6781655587"
+    },
+    {
+      "id": 849,
+      "title": "RHYNO",
+      "artist": "Travis Scott",
+      "aus": false,
+      "spotify": "2QrLrUqdSg5njDVEqq5QFp",
+      "apple": "6812477268"
+    },
+    {
+      "id": 850,
+      "title": "DID IT AGAIN",
+      "artist": "Travy, Elzzz & Fred again..",
+      "aus": false,
+      "spotify": "2MfWz9bUFvQyxK2lGygobj",
+      "apple": "6768614825"
+    },
+    {
+      "id": 852,
+      "title": "6 letter word",
+      "artist": "trials",
+      "aus": true,
+      "spotify": "5Jd1tYLdUEM97uaAdy8aIa",
+      "apple": "1856127376"
+    },
+    {
+      "id": 851,
+      "title": "what's the colour of love?",
+      "artist": "trials",
+      "aus": true,
+      "spotify": "47eEsmeENSQEgGxzIS7bFH",
+      "apple": "1856127623"
+    },
+    {
+      "id": 1030,
+      "title": "Get Ur I In",
+      "artist": "Trophy Wyfe",
+      "aus": true,
+      "spotify": "1wI4CxWXVPvMyvc10ZTlnt",
+      "apple": "6820795467"
+    },
+    {
+      "id": 853,
+      "title": "Spiders",
+      "artist": "Trophy Wyfe",
+      "aus": true,
+      "spotify": "5EoIK57x7sJBb88exsyc6R",
+      "apple": "6764527894"
+    },
+    {
+      "id": 857,
+      "title": "Canada Dry",
+      "artist": "Troye Sivan",
+      "aus": true,
+      "spotify": "0LXwUjycZDcukbIY68GHuV",
+      "apple": "6820299043"
+    },
+    {
+      "id": 858,
+      "title": "Cowboy",
+      "artist": "Troye Sivan",
+      "aus": true,
+      "spotify": "5jbQPSbdqspmRXJUPAII3K",
+      "apple": "6820299048"
+    },
+    {
+      "id": 856,
+      "title": "FF",
+      "artist": "Troye Sivan",
+      "aus": true,
+      "spotify": "7iONtdTeZ0o84uP1vjH3dy",
+      "apple": "6820299242"
+    },
+    {
+      "id": 855,
+      "title": "Party",
+      "artist": "Troye Sivan",
+      "aus": true,
+      "spotify": "3OEhcaHabVo4Oc2fdMb6DO",
+      "apple": "6820299042"
+    },
+    {
+      "id": 854,
+      "title": "She's the Best",
+      "artist": "Troye Sivan",
+      "aus": true,
+      "spotify": "75urJZyDYN83FOvUe0p9Pc",
+      "apple": "6820298789"
+    },
+    {
+      "id": 859,
+      "title": "Dusk Til Dawn",
+      "artist": "Tseba",
+      "aus": true,
+      "spotify": "2XFyqKJufrGK5mAzXbQWFU",
+      "apple": "1877018709"
+    },
+    {
+      "id": 860,
+      "title": "I Wanna Be Adored [triple j Like A Version 2026]",
+      "artist": "Turnstile",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 1031,
+      "title": "S.C.B.D",
+      "artist": "TwoSeventy",
+      "aus": true,
+      "spotify": "27GScyJOG5ossylLEosH33",
+      "apple": "1857264012"
+    },
+    {
+      "id": 864,
+      "title": "IS IT LOVE",
+      "artist": "Tyla",
+      "aus": false,
+      "spotify": "3LBZWdxMKp0dHCbaRJB82d",
+      "apple": "1894330842"
+    },
+    {
+      "id": 862,
+      "title": "KISS",
+      "artist": "Tyla",
+      "aus": false,
+      "spotify": "5NZ5vID2kNaNMGQ925VQyn",
+      "apple": "1894330856"
+    },
+    {
+      "id": 863,
+      "title": "SHE DID IT AGAIN [Ft. Zara Larsson]",
+      "artist": "Tyla",
+      "aus": false,
+      "spotify": "3jucj0h0tajme6rUEadmWN",
+      "apple": "1893706107"
+    },
+    {
+      "id": 861,
+      "title": "THAT GIRL",
+      "artist": "Tyla",
+      "aus": false,
+      "spotify": "7vn1jku0IydU4cVGm5C9lF",
+      "apple": "1894330855"
+    },
+    {
+      "id": 865,
+      "title": "How to Dance Pt.2",
+      "artist": "Ullah",
+      "aus": true,
+      "spotify": "1kHwK0eJjFkP1Ytp4EZBYb",
+      "apple": "1880869368"
+    },
+    {
+      "id": 870,
+      "title": "Hollywood Forever",
+      "artist": "underscores",
+      "aus": false,
+      "spotify": "3TpzJRU45jUPloLx6LKWcj",
+      "apple": "1878382599"
+    },
+    {
+      "id": 869,
+      "title": "Innuendo (I Get U)",
+      "artist": "underscores",
+      "aus": false,
+      "spotify": "1D84CoKziCbQw6NWVxorq4",
+      "apple": "1878382601"
+    },
+    {
+      "id": 867,
+      "title": "Tell Me (U Want It)",
+      "artist": "underscores",
+      "aus": false,
+      "spotify": "2fIv98BZ6NdkeYLZAvNzP7",
+      "apple": "1879508535"
+    },
+    {
+      "id": 868,
+      "title": "The Peace",
+      "artist": "underscores",
+      "aus": false,
+      "spotify": "6wm3t4VpTxSFfOUgTMlHZM",
+      "apple": "1878382600"
+    },
+    {
+      "id": 866,
+      "title": "Unlimited Love",
+      "artist": "underscores",
+      "aus": false,
+      "spotify": "7tCX63cXtClUjasZyBwSkW",
+      "apple": "6801280290"
+    },
+    {
+      "id": 871,
+      "title": "Ora Siamo Noi",
+      "artist": "UTILITY, DoloRRes & Brodinski",
+      "aus": true,
+      "spotify": "7wiZgBAI9pVXAQr1SvokwH",
+      "apple": "6809646503"
+    },
+    {
+      "id": 872,
+      "title": "Holy Grail",
+      "artist": "Vacations",
+      "aus": true,
+      "spotify": "4yVo2EpA12xgF0R2yVQlmv",
+      "apple": "6763691517"
+    },
+    {
+      "id": 873,
+      "title": "Fake Tree",
+      "artist": "Velvet Trip",
+      "aus": true,
+      "spotify": "1O6Ee63Z8bfdMZRx4sakcH",
+      "apple": "6803289426"
+    },
+    {
+      "id": 874,
+      "title": "Superstar",
+      "artist": "Velvet Trip",
+      "aus": true,
+      "spotify": "4bynuyRSEhF16dCLdxtY08",
+      "apple": "1842262632"
+    },
+    {
+      "id": 875,
+      "title": "Tell Me Why",
+      "artist": "Velvet Trip",
+      "aus": true,
+      "spotify": "4W3XltRy0SU91Dv4wUCuaD",
+      "apple": "1842262640"
+    },
+    {
+      "id": 878,
+      "title": "Creep [triple j Like A Version 2026]",
+      "artist": "Vera Blue",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 876,
+      "title": "Go Lucky",
+      "artist": "Vera Blue",
+      "aus": true,
+      "spotify": "1FrGkotToPd2PPtRMnYqDe",
+      "apple": "6771167912"
+    },
+    {
+      "id": 877,
+      "title": "Maze",
+      "artist": "Vera Blue",
+      "aus": true,
+      "spotify": "79rfg6mViVH2kQPCYBbKly",
+      "apple": "6771167911"
+    },
+    {
+      "id": 879,
+      "title": "595",
+      "artist": "Violet Grohl",
+      "aus": false,
+      "spotify": "173v3Q633bAXjdlAnA6rSi",
+      "apple": "1880470541"
+    },
+    {
+      "id": 880,
+      "title": "Bug In The Cake",
+      "artist": "Violet Grohl",
+      "aus": false,
+      "spotify": "0eqW8uWYZD19N46werkSTF",
+      "apple": "1880470542"
+    },
+    {
+      "id": 881,
+      "title": "High [triple j Like A Version 2026]",
+      "artist": "Violet Grohl",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 1046,
+      "title": "La Dolce Vita",
+      "artist": "Vlads",
+      "aus": true,
+      "spotify": "1BTpo6Jgz9r2Swh8Jgphgx",
+      "apple": "6785481208"
+    },
+    {
+      "id": 882,
+      "title": "Sunshine Love",
+      "artist": "Vlads",
+      "aus": true,
+      "spotify": "76q0oXVyhVqyeTZL55abIV",
+      "apple": "1860857724"
+    },
+    {
+      "id": 883,
+      "title": "Back Into It",
+      "artist": "Vv Pete & UTILITY",
+      "aus": true,
+      "spotify": "2fpBl6CLmbGJ6bT4IBt6Vm",
+      "apple": "6798502543"
+    },
+    {
+      "id": 884,
+      "title": "Toss It",
+      "artist": "Vv Pete, DEELA, Lisha G & UTILITY",
+      "aus": true,
+      "spotify": "6bOCT1tRZEq8c3F5JrGaWL",
+      "apple": "1862035847"
+    },
+    {
+      "id": 885,
+      "title": "Arjay",
+      "artist": "VV-Ace",
+      "aus": true,
+      "spotify": "0LucWOGREYuRYZ3EedhLcU",
+      "apple": "1854345539"
+    },
+    {
+      "id": 886,
+      "title": "Greenlight",
+      "artist": "VV-Ace",
+      "aus": true,
+      "spotify": "0iiD6v0oMdCvs9Cp5FEspc",
+      "apple": "1878724411"
+    },
+    {
+      "id": 887,
+      "title": "PRICE WENT UP",
+      "artist": "VV-Ace",
+      "aus": true,
+      "spotify": "3jp60De3OpeiVQnioUJEhz",
+      "apple": "6782896253"
+    },
+    {
+      "id": 889,
+      "title": "Bestie Song",
+      "artist": "WAAX",
+      "aus": true,
+      "spotify": "6P2NmodPmQ5DHB1cRNw3Vu",
+      "apple": "1872653445"
+    },
+    {
+      "id": 888,
+      "title": "Uh Oh (Bardcore Girls)",
+      "artist": "WAAX",
+      "aus": true,
+      "spotify": "2NjsHY0A6XJNBQMZZISm7I",
+      "apple": "1869223356"
+    },
+    {
+      "id": 890,
+      "title": "GO",
+      "artist": "Wafia",
+      "aus": true,
+      "spotify": "1KAV8Xo95JU3eNwmvW2imc",
+      "apple": "1891791778"
+    },
+    {
+      "id": 891,
+      "title": "GHETTO KID",
+      "artist": "Walkerboy",
+      "aus": true,
+      "spotify": "3KBv8LwIbRX8sRdQSl9gPB",
+      "apple": "1862007833"
+    },
+    {
+      "id": 892,
+      "title": "Officially",
+      "artist": "Way Dynamic",
+      "aus": true,
+      "spotify": "7BAeDxmHTLwFgelXyDiEL9",
+      "apple": "6820762348"
+    },
+    {
+      "id": 894,
+      "title": "Dobro",
+      "artist": "Westside Cowboy",
+      "aus": false,
+      "spotify": "35RDVhm4ENV44tT6hL2a2B",
+      "apple": "6767652039"
+    },
+    {
+      "id": 893,
+      "title": "Kick Stones (The Boys)",
+      "artist": "Westside Cowboy",
+      "aus": false,
+      "spotify": "6l5shPEg84qzJcojS0zMrV",
+      "apple": "6768651966"
+    },
+    {
+      "id": 895,
+      "title": "Pin Up Boys",
+      "artist": "Westside Cowboy",
+      "aus": false,
+      "spotify": "4BsobCMyjvO4dM049cvKJ3",
+      "apple": "6768652158"
+    },
+    {
+      "id": 896,
+      "title": "Everest",
+      "artist": "What So Not & Alina Pash",
+      "aus": true,
+      "spotify": "0L9hLpaILakNHtwvgNeMjA",
+      "apple": "6767330019"
+    },
+    {
+      "id": 897,
+      "title": "Still Loiteringgg",
+      "artist": "WHATMORE",
+      "aus": false,
+      "spotify": "2Znz3Cl82XDQZD6uo09xuw",
+      "apple": "1878820137"
+    },
+    {
+      "id": 898,
+      "title": "Treat You Better",
+      "artist": "WILL K",
+      "aus": true,
+      "spotify": "5chZVGGP9F9ad1FI3u3wZW",
+      "apple": "6787909371"
+    },
+    {
+      "id": 899,
+      "title": "Samurai",
+      "artist": "WILL K & Sanjin",
+      "aus": true,
+      "spotify": "0HAjFcSVqNrBiWSIlaxVoE",
+      "apple": "6764757012"
+    },
+    {
+      "id": 900,
+      "title": "Loose Pt. 3",
+      "artist": "WILL K, JAY1 & Ms Banks",
+      "aus": true,
+      "spotify": "2Hg1IXJ36JXi40dmTqJ5T4",
+      "apple": "1859770084"
+    },
+    {
+      "id": 901,
+      "title": "Talk On The Hill",
+      "artist": "WILLOW",
+      "aus": false,
+      "spotify": "1TAMOyFIwavNrf3c8XtI00",
+      "apple": "6769524458"
+    },
+    {
+      "id": 902,
+      "title": "click. [Ft. RinRin]",
+      "artist": "Windwaker",
+      "aus": true,
+      "spotify": "2KZyvMbD5DYEXwsY6xaG3K",
+      "apple": "1884181366"
+    },
+    {
+      "id": 903,
+      "title": "closer",
+      "artist": "Windwaker",
+      "aus": true,
+      "spotify": "6k1EUSGGbx3M3kvE9hjhw8",
+      "apple": "6781977072"
+    },
+    {
+      "id": 905,
+      "title": "GIRLS [triple j Like A Version 2026]",
+      "artist": "Windwaker",
+      "aus": true,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 904,
+      "title": "Low",
+      "artist": "Windwaker",
+      "aus": true,
+      "spotify": "3jiJ3zrTozWgiEI3HkFnpN",
+      "apple": "6781977070"
+    },
+    {
+      "id": 906,
+      "title": "Strike",
+      "artist": "Wishlist",
+      "aus": true,
+      "spotify": "00klnMivJGV9VkTGKmygbe",
+      "apple": "1852598958"
+    },
+    {
+      "id": 907,
+      "title": "Last Night On Earth [triple j Like A Version 2026]",
+      "artist": "WISP",
+      "aus": false,
+      "spotify": null,
+      "apple": null
+    },
+    {
+      "id": 908,
+      "title": "Could This Be Love",
+      "artist": "X & Ivy",
+      "aus": true,
+      "spotify": "3b0FdMBAlAyuE3c07oAgoe",
+      "apple": "1877087887"
+    },
+    {
+      "id": 909,
+      "title": "HU4D",
+      "artist": "X CLUB. & Matthew Dear",
+      "aus": true,
+      "spotify": "5MPZyHWn8YpxQEw4KqQ8FR",
+      "apple": "1863657979"
+    },
+    {
+      "id": 1032,
+      "title": "Virtual Lover",
+      "artist": "xiao xiao",
+      "aus": true,
+      "spotify": "2PpCKWp67hO4NKvQr10Q8o",
+      "apple": "6820197879"
+    },
+    {
+      "id": 1033,
+      "title": "Lotus",
+      "artist": "Yasmina Sadiki",
+      "aus": true,
+      "spotify": "025oYIKmq0W2h5msflcaB9",
+      "apple": "6772939257"
+    },
+    {
+      "id": 910,
+      "title": "Nosebleeds",
+      "artist": "Yes Boone",
+      "aus": true,
+      "spotify": "4nL8u0wNU4jUPNf0CnKzbp",
+      "apple": "6802879157"
+    },
+    {
+      "id": 1034,
+      "title": "Supernova",
+      "artist": "Yes Boone",
+      "aus": true,
+      "spotify": "6UzH32c5VrLD7bKCQFsg2p",
+      "apple": "6820966260"
+    },
+    {
+      "id": 911,
+      "title": "REAL GEEK",
+      "artist": "YNG Martyr",
+      "aus": true,
+      "spotify": "5TUXyezVmUXLcdJDoxcwkb",
+      "apple": "1875820433"
+    },
+    {
+      "id": 912,
+      "title": "Champion Sound [Ft. Riko Dan]",
+      "artist": "Young Franco",
+      "aus": true,
+      "spotify": "4Ag0BKfO775nIyLul37uwR",
+      "apple": "1894071643"
+    },
+    {
+      "id": 913,
+      "title": "Peaches",
+      "artist": "Young Franco & Charlotte Plank",
+      "aus": true,
+      "spotify": "4v6YvJeJ8D4tjgq9EGPUSy",
+      "apple": "1860178748"
+    },
+    {
+      "id": 914,
+      "title": "London Massive",
+      "artist": "Young Franco & General Levy",
+      "aus": true,
+      "spotify": "3rr6YbIEazaOv6H9snVRMT",
+      "apple": "1869203485"
+    },
+    {
+      "id": 915,
+      "title": "Ripa Na Xulipa",
+      "artist": "Young Franco & LF System",
+      "aus": true,
+      "spotify": "7mevSsvaFGWrokMRVvXh1Y",
+      "apple": "6775609259"
+    },
+    {
+      "id": 916,
+      "title": "Stay Blessed",
+      "artist": "Young Franco, Mel Blue & Erick the Architect",
+      "aus": true,
+      "spotify": "0BNV8qChVecUDgWV8xAmWl",
+      "apple": "1882214683"
+    },
+    {
+      "id": 918,
+      "title": "Cater to you",
+      "artist": "Youngn Lipz",
+      "aus": true,
+      "spotify": "09268G5sLPyaafvzvUZ7rS",
+      "apple": "1877048550"
+    },
+    {
+      "id": 1035,
+      "title": "Too Late Now",
+      "artist": "Yung Maynie",
+      "aus": true,
+      "spotify": "1jAMFffO3H9OtThlppYf7K",
+      "apple": "6815223871"
+    },
+    {
+      "id": 917,
+      "title": "HIGHER",
+      "artist": "Yung Milla",
+      "aus": true,
+      "spotify": "21HYZwBJujNlIKpYPXeNTe",
+      "apple": "6764498621"
+    },
+    {
+      "id": 1036,
+      "title": "Lethal",
+      "artist": "Yung Milla",
+      "aus": true,
+      "spotify": "58rslsk1TrHpA7RnxDy9tf",
+      "apple": "6817247380"
+    },
+    {
+      "id": 919,
+      "title": "Broke My Jaw",
+      "artist": "Zach Stephenson",
+      "aus": true,
+      "spotify": "2dtiMGU46xRCa4pw68kx6l",
+      "apple": "6805796777"
+    },
+    {
+      "id": 1038,
+      "title": "I Needed To Hear Me Say It",
+      "artist": "Zach Stephenson",
+      "aus": true,
+      "spotify": "0IYyXOUTFN7TujYe5qkYNq",
+      "apple": "6805796670"
+    },
+    {
+      "id": 920,
+      "title": "In N Out",
+      "artist": "Zach Stephenson",
+      "aus": true,
+      "spotify": "1qaXXn8O6sGopWeVXRnRr6",
+      "apple": "6803505984"
+    },
+    {
+      "id": 1037,
+      "title": "Suction Cup",
+      "artist": "Zach Stephenson",
+      "aus": true,
+      "spotify": "3GYfz14wywcK3JfJIGOPmE",
+      "apple": "6805796676"
+    },
+    {
+      "id": 1039,
+      "title": "Jeans In Japan",
+      "artist": "Zach Stephenson & Maisie Everett",
+      "aus": true,
+      "spotify": "2HDxAQsY2a9H9diCkq5JWV",
+      "apple": "6805796976"
+    },
+    {
+      "id": 922,
+      "title": "Scout's Honour",
+      "artist": "Zafty",
+      "aus": true,
+      "spotify": "2MHC4ldY1ghNxwtKhkjRcL",
+      "apple": "1878489544"
+    },
+    {
+      "id": 923,
+      "title": "Sunshine",
+      "artist": "Zafty",
+      "aus": true,
+      "spotify": "7524Qo6kFMAXbZGBfXKFlv",
+      "apple": "6785374640"
+    },
+    {
+      "id": 921,
+      "title": "Too Much",
+      "artist": "Zafty",
+      "aus": true,
+      "spotify": "3ojMrQCML41qqrNC479RHO",
+      "apple": "1855373053"
+    },
+    {
+      "id": 924,
+      "title": "i dont like that",
+      "artist": "Zaqquack",
+      "aus": true,
+      "spotify": "4gwlS11GtPmraiGKNOFLSW",
+      "apple": "6810547797"
+    },
+    {
+      "id": 925,
+      "title": "Mitsubishi Sheets",
+      "artist": "Zhuli",
+      "aus": true,
+      "spotify": "10mMuDV1n9OaUjPvPIteLh",
+      "apple": "1861435773"
+    },
+    {
+      "id": 927,
+      "title": "Consequences",
+      "artist": "Zipporah",
+      "aus": true,
+      "spotify": "0nFTnGB8MPGPayV78aKurN",
+      "apple": "1857716804"
+    },
+    {
+      "id": 1041,
+      "title": "Some Typa Way",
+      "artist": "Zipporah",
+      "aus": true,
+      "spotify": "0ZiNh8aCGj647QFLq0IUk4",
+      "apple": "1857560955"
+    },
+    {
+      "id": 926,
+      "title": "White Flag",
+      "artist": "Zipporah",
+      "aus": true,
+      "spotify": "2dMMIVUwUJWDPManF1iqtS",
+      "apple": "6803067418"
+    },
+    {
+      "id": 1042,
+      "title": "favourite mistake",
+      "artist": "zoevi",
+      "aus": true,
+      "spotify": "7wFXHwI5EsFg6PwREvhZiU",
+      "apple": "1882704328"
+    },
+    {
+      "id": 928,
+      "title": "urusai!",
+      "artist": "エミエミ (emi emi)",
+      "aus": true,
+      "spotify": "3MwdMBDBqT3S2RdPlZe1pP",
+      "apple": "6770524389"
+    }
+  ]
+}

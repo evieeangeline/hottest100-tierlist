@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Wordmark from '../components/Wordmark.astro';
+import App from '../components/app/App.tsx';
 
 // The countdown in January plays the songs of the year before.
 const YEAR = 2026;
@@ -10,15 +11,18 @@ const YEAR = 2026;
   <header class="hero">
     <Wordmark year={YEAR} />
     <p class="lede">
-      Too many bangers, only ten votes. Sort the year's songs into tiers, see what floats to the top, and{' '}
-      <em>vote with a clear head.</em>
+      1,000 songs, only ten votes. Listen through the year, heart the ones you love, then pick between them two at a
+      time until your <em>top 10 floats to the top.</em>
     </p>
   </header>
 
-  <main class="board card">
-    <!-- The tier list goes here (a React island). -->
-    <p class="soon">the tank is still filling up…</p>
-    <p>Your tier list will live here. Check back soon.</p>
+  <main class="main">
+    <!-- Rendered in the browser only: everything comes from this person's saved list. -->
+    <App client:only="react">
+      <p slot="fallback" class="app-loading">
+        filling the tank…
+      </p>
+    </App>
   </main>
 </Base>
 
@@ -27,15 +31,15 @@ const YEAR = 2026;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1.25rem;
     text-align: center;
     max-width: 44rem;
   }
   .lede {
     margin: 0;
-    font-size: clamp(1.1rem, 2.4vw, 1.3rem);
+    font-size: clamp(1.05rem, 2.4vw, 1.25rem);
     font-weight: 500;
-    max-width: 34rem;
+    max-width: 36rem;
     background: rgb(253 252 244 / 0.75);
     padding: 0.6rem 1.1rem;
     border-radius: var(--wobble-alt);
@@ -45,26 +49,7 @@ const YEAR = 2026;
     color: var(--ink);
     background: linear-gradient(transparent 60%, var(--yellow) 60%);
   }
-  .board {
-    position: relative;
-    z-index: 1;
-    width: min(100%, 56rem);
-    margin-top: clamp(2rem, 5vw, 3rem);
-    min-height: 16rem;
-    display: grid;
-    place-content: center;
-    text-align: center;
-    gap: 0.25rem;
-  }
-  .board p {
-    margin: 0;
-  }
-  .soon {
-    font-family: var(--font-hand);
-    font-weight: 700;
-    font-size: 1.7rem;
-    line-height: 1.1;
-    margin-bottom: 0.4rem !important;
-    color: var(--ink);
+  .main {
+    display: contents;
   }
 </style>

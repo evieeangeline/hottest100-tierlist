@@ -10,7 +10,8 @@
     "check": "astro check",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "import-songs": "node scripts/import-songs.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",
