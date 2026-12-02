@@ -1,0 +1,129 @@
+---
+/** The site title: chalky "hottest 100" over a scribbled "tierlist". */
+import Doodle from './Doodle.astro';
+import { sparkle, underline } from '../lib/doodle';
+import { palette as c } from '../lib/palette';
+
+interface Props {
+  year: number;
+}
+const { year } = Astro.props;
+---
+
+<h1 class="wordmark">
+  <span class="kicker">the unofficial</span>
+  <span class="hot">
+    hottest <span class="num">100</span>
+  </span>
+  <span class="tier">
+    tierlist
+    <svg class="crayon line" viewBox="-6 -12 312 24" preserveAspectRatio="none" aria-hidden="true">
+      <Doodle paths={underline(300, c.yellow, 7)} />
+    </svg>
+  </span>
+  <span class="year">{year}</span>
+  <svg class="crayon spark a" viewBox="-20 -20 40 40" aria-hidden="true">
+    <Doodle paths={sparkle(16, c.chalk, 3)} />
+  </svg>
+  <svg class="crayon spark b" viewBox="-20 -20 40 40" aria-hidden="true">
+    <Doodle paths={sparkle(12, c.chalk, 4)} />
+  </svg>
+</h1>
+
+<style>
+  .wordmark {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    line-height: 0.9;
+    text-align: center;
+  }
+  .kicker {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    color: var(--ink);
+    transform: rotate(-3deg);
+    margin-bottom: 0.3em;
+  }
+  .hot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(3.4rem, 19vw, 8.5rem);
+    color: var(--chalk);
+    letter-spacing: 0.01em;
+    text-shadow:
+      0 0 2px var(--chalk),
+      3px 4px 0 var(--ink),
+      6px 8px 0 rgb(42 42 158 / 0.35);
+  }
+  .num {
+    color: var(--ink);
+    text-shadow:
+      0 0 2px var(--ink),
+      3px 4px 0 var(--chalk);
+    transform: rotate(4deg);
+    margin-top: -0.08em;
+  }
+  .tier {
+    position: relative;
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 12vw, 5rem);
+    color: var(--ink);
+    transform: rotate(-3deg);
+    margin-top: 0.05em;
+    padding: 0 0.15em;
+  }
+  .line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -0.12em;
+    width: 100%;
+    height: 0.3em;
+    overflow: visible;
+    z-index: -1;
+  }
+  .year {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    color: var(--chalk);
+    background: var(--ink);
+    padding: 0.15em 0.7em 0.25em;
+    margin-top: 0.9em;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    transform: rotate(2deg);
+  }
+  .spark {
+    position: absolute;
+    overflow: visible;
+    animation: twinkle 3s ease-in-out infinite alternate;
+  }
+  .spark.a {
+    width: 2.6rem;
+    top: 18%;
+    right: -2.2rem;
+  }
+  .spark.b {
+    width: 1.8rem;
+    top: 4%;
+    left: -1.2rem;
+    animation-delay: -1.5s;
+  }
+  @keyframes twinkle {
+    from {
+      transform: scale(0.8) rotate(-10deg);
+      opacity: 0.6;
+    }
+    to {
+      transform: scale(1.1) rotate(10deg);
+      opacity: 1;
+    }
+  }
+</style>

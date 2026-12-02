@@ -1,0 +1,127 @@
+---
+/**
+ * The water behind everything: rising bubbles, drifting coral and sparkles.
+ * Fixed to the viewport, behind the page content.
+ */
+import Doodle from './Doodle.astro';
+import { bubble, coral, rng, sparkle } from '../lib/doodle';
+import { palette as c } from '../lib/palette';
+
+const rand = rng(100);
+const ringColours = [c.chalk, c.chalk, c.lilac, c.ink, c.teal];
+
+const bubbles = Array.from({ length: 18 }, (_, i) => {
+  const r = 5 + rand() * 16;
+  return {
+    left: rand() * 100,
+    size: r * 2 + 8,
+    r,
+    paths: bubble(r, ringColours[i % ringColours.length], 300 + i),
+    duration: 16 + rand() * 18,
+    delay: -rand() * 30,
+  };
+});
+
+// Static scribbles scattered around the edges of the water.
+const floaters = [
+  { top: 14, left: 4, paths: coral(70, c.lime, 41), size: 90 },
+  { top: 30, left: 90, paths: coral(80, c.teal, 42), size: 100 },
+  { top: 58, left: 7, paths: sparkle(14, c.chalk, 43), size: 40 },
+  { top: 9, left: 78, paths: sparkle(10, c.chalk, 44), size: 30 },
+  { top: 48, left: 95, paths: sparkle(9, c.lilac, 45), size: 28 },
+  { top: 72, left: 88, paths: coral(55, c.pink, 46), size: 70 },
+];
+---
+
+<div class="ocean" aria-hidden="true">
+  <div class="blot one"></div>
+  <div class="blot two"></div>
+  <div class="blot three"></div>
+  {floaters.map((f) => (
+    <svg
+      class="crayon floater"
+      style={`top:${f.top}%;left:${f.left}%;width:${f.size}px;height:${f.size}px`}
+      viewBox={`${-f.size / 2} ${-f.size * 0.85} ${f.size} ${f.size}`}
+    >
+      <Doodle paths={f.paths} />
+    </svg>
+  ))}
+  {bubbles.map((b) => (
+    <svg
+      class="crayon bubble"
+      style={`left:${b.left}%;width:${b.size}px;height:${b.size}px;animation-duration:${b.duration}s;animation-delay:${b.delay}s`}
+      viewBox={`${-b.size / 2} ${-b.size / 2} ${b.size} ${b.size}`}
+    >
+      <Doodle paths={b.paths} />
+    </svg>
+  ))}
+</div>
+
+<style>
+  .ocean {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    background: linear-gradient(180deg, var(--sea-light) 0%, var(--sea) 45%, var(--sea-deep) 100%);
+  }
+  /* Soft watercolour patches. */
+  .blot {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.55;
+  }
+  .one {
+    width: 55vw;
+    height: 40vw;
+    top: -10vw;
+    left: -12vw;
+    background: #b9e6fa;
+  }
+  .two {
+    width: 45vw;
+    height: 35vw;
+    top: 30vh;
+    right: -15vw;
+    background: #5ab8ec;
+  }
+  .three {
+    width: 40vw;
+    height: 30vw;
+    bottom: -8vw;
+    left: 25vw;
+    background: #9fdcf7;
+  }
+  .floater {
+    position: absolute;
+    overflow: visible;
+    animation: bob 9s ease-in-out infinite alternate;
+  }
+  .bubble {
+    position: absolute;
+    bottom: -60px;
+    overflow: visible;
+    animation: rise linear infinite;
+  }
+  @keyframes rise {
+    from {
+      transform: translate(0, 0);
+    }
+    50% {
+      transform: translate(14px, -55vh);
+    }
+    to {
+      transform: translate(-6px, -115vh);
+    }
+  }
+  @keyframes bob {
+    from {
+      transform: translateY(-6px) rotate(-4deg);
+    }
+    to {
+      transform: translateY(6px) rotate(4deg);
+    }
+  }
+</style>

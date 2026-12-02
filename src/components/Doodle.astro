@@ -1,0 +1,30 @@
+---
+/** Draws a set of doodle paths. Place it inside an <svg>. */
+import type { DoodlePath } from '../lib/doodle';
+
+interface Props {
+  paths: DoodlePath[];
+  x?: number;
+  y?: number;
+  scale?: number;
+  class?: string;
+  style?: string;
+}
+
+const { paths, x = 0, y = 0, scale = 1, class: className, style } = Astro.props;
+---
+
+<g transform={`translate(${x} ${y}) scale(${scale})`}>
+  <g class={className} style={style}>
+    {paths.map((p) => (
+      <path
+        d={p.d}
+        stroke={p.stroke}
+        stroke-width={p.strokeWidth}
+        fill={p.fill ?? 'none'}
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    ))}
+  </g>
+</g>

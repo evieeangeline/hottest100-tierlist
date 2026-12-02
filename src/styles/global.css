@@ -1,0 +1,158 @@
+:root {
+  /* Keep in step with src/lib/palette.ts, which the build-time doodles use. */
+  --sea-light: #a9dff7;
+  --sea: #7fcdf2;
+  --sea-deep: #4fb4ea;
+  --ink: #3b3dd6;
+  --ink-deep: #2a2a9e;
+  --chalk: #fdfcf4;
+  --pink: #f36fa8;
+  --yellow: #e9e94a;
+  --lime: #9be86a;
+  --teal: #3fd3c8;
+  --lilac: #a58cf0;
+  --coral: #f2662b;
+
+  --font-display: 'Rubik Dirt', 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Fredoka', system-ui, sans-serif;
+  --font-hand: 'Gaegu', 'Comic Sans MS', cursive;
+
+  /* Hand-drawn wobbly corners. */
+  --wobble: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  --wobble-alt: 15px 225px 15px 255px / 255px 15px 225px 15px;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--sea-deep);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--ink-deep);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Paper grain over everything, like the art is on watercolour paper. */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.25 0 0 0 0 0.6 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+a {
+  color: var(--ink);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--coral);
+}
+
+:focus-visible {
+  outline: 3px dashed var(--ink);
+  outline-offset: 3px;
+}
+
+.crayon {
+  filter: url(#crayon);
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(1.5rem, 5vw, 3.5rem) 1.25rem 0;
+}
+
+/* A piece of paper with crayon-drawn edges. */
+.card {
+  background: var(--chalk);
+  border: 3px solid var(--ink);
+  border-radius: var(--wobble);
+  box-shadow: 5px 6px 0 var(--ink);
+  padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font: 600 1.05rem var(--font-body);
+  color: var(--chalk);
+  background: var(--ink);
+  border: 3px solid var(--ink-deep);
+  border-radius: var(--wobble-alt);
+  padding: 0.55em 1.3em;
+  box-shadow: 3px 4px 0 var(--ink-deep);
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+.btn:hover {
+  color: var(--chalk);
+  transform: translate(-1px, -2px) rotate(-1deg);
+  box-shadow: 5px 6px 0 var(--ink-deep);
+}
+.btn:active {
+  transform: translate(2px, 3px);
+  box-shadow: 1px 1px 0 var(--ink-deep);
+}
+.btn.ghost {
+  color: var(--ink);
+  background: var(--chalk);
+}
+
+.foot {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  padding: clamp(10rem, 22vw, 15rem) 1rem 1.25rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ink-deep);
+}
+.foot p {
+  margin: 0.2rem auto;
+  max-width: 34rem;
+  background: rgb(253 252 244 / 0.8);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--wobble);
+}
+.foot .made {
+  display: inline-block;
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

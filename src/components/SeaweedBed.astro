@@ -1,0 +1,115 @@
+---
+/**
+ * The sea floor: a band of swaying crayon seaweed along the bottom of the page.
+ * Plants are placed by a seeded RNG, so every build draws the same bed.
+ */
+import Doodle from './Doodle.astro';
+import { coral, fern, fish, grass, kelp, rng, type DoodlePath } from '../lib/doodle';
+import { palette as c } from '../lib/palette';
+
+const W = 1600;
+const H = 380;
+const rand = rng(2027);
+
+type Plant = { x: number; paths: DoodlePath[]; delay: number; duration: number };
+
+function plant(x: number, seed: number, scale: number): Plant {
+  const r = rand();
+  const h = (150 + rand() * 190) * scale;
+  let paths: DoodlePath[];
+  if (r < 0.32) paths = kelp(h, rand() < 0.75 ? c.yellow : c.lime, seed);
+  else if (r < 0.6) paths = fern(h, rand() < 0.7 ? c.pink : c.lilac, seed);
+  else if (r < 0.85) paths = grass(h * 0.55, rand() < 0.7 ? c.chalk : c.teal, seed);
+  else paths = coral(h * 0.6, rand() < 0.5 ? c.lime : c.teal, seed);
+  return { x, paths, delay: -rand() * 6, duration: 5 + rand() * 4 };
+}
+
+function row(gapMin: number, gapMax: number, scale: number, seedBase: number): Plant[] {
+  const plants: Plant[] = [];
+  for (let x = 10 + rand() * 30; x < W; x += gapMin + rand() * (gapMax - gapMin)) {
+    plants.push(plant(x, seedBase + plants.length, scale));
+  }
+  return plants;
+}
+
+const back = row(70, 130, 0.7, 100);
+const front = row(60, 120, 1, 500);
+const school = [
+  [1180, 250],
+  [1215, 232],
+  [1222, 268],
+  [1255, 250],
+].map(([x, y], i) => ({ x, y, paths: fish(26, c.lilac, 900 + i) }));
+---
+
+<div class="bed" aria-hidden="true">
+  <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMax slice" class="crayon">
+    <g class="back">
+      {back.map((p) => (
+        <Doodle
+          paths={p.paths}
+          x={p.x}
+          y={H + 6}
+          class="sway"
+          style={`animation-delay:${p.delay}s;animation-duration:${p.duration}s`}
+        />
+      ))}
+    </g>
+    <g class="fish">
+      {school.map((f) => (
+        <Doodle paths={f.paths} x={f.x} y={f.y} />
+      ))}
+    </g>
+    {front.map((p) => (
+      <Doodle
+        paths={p.paths}
+        x={p.x}
+        y={H + 8}
+        class="sway"
+        style={`animation-delay:${p.delay}s;animation-duration:${p.duration}s`}
+      />
+    ))}
+  </svg>
+</div>
+
+<style>
+  .bed {
+    position: absolute;
+    inset: auto 0 0 0;
+    height: clamp(220px, 34vw, 380px);
+    pointer-events: none;
+    overflow: hidden;
+  }
+  svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .back {
+    opacity: 0.5;
+  }
+  .fish {
+    animation: school 14s ease-in-out infinite alternate;
+  }
+  :global(.sway) {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: sway 7s ease-in-out infinite alternate;
+  }
+  @keyframes sway {
+    from {
+      transform: rotate(-3deg);
+    }
+    to {
+      transform: rotate(3deg);
+    }
+  }
+  @keyframes school {
+    from {
+      transform: translate(-40px, 6px);
+    }
+    to {
+      transform: translate(40px, -6px);
+    }
+  }
+</style>
