@@ -1,6 +1,6 @@
 /** Small shared pieces for the app. */
 import type { Song } from '../../lib/songs';
-import { toggleLater, toggleShortlist } from '../../lib/store';
+import { toggleVerdict, type Verdict } from '../../lib/store';
 
 export function Heart({ filled }: { filled: boolean }) {
   return (
@@ -13,21 +13,6 @@ export function Heart({ filled }: { filled: boolean }) {
         strokeLinejoin="round"
       />
     </svg>
-  );
-}
-
-export function HeartButton({ song, on }: { song: Song; on: boolean }) {
-  return (
-    <button
-      type="button"
-      className={`heart ${on ? 'on' : ''}`}
-      aria-pressed={on}
-      aria-label={on ? `Remove ${song.title} from shortlist` : `Add ${song.title} to shortlist`}
-      title={on ? 'On your shortlist' : 'Add to shortlist'}
-      onClick={() => toggleShortlist(song.id)}
-    >
-      <Heart filled={on} />
-    </button>
   );
 }
 
@@ -45,17 +30,39 @@ export function Bookmark({ filled }: { filled: boolean }) {
   );
 }
 
-export function LaterButton({ song, on }: { song: Song; on: boolean }) {
+/** A meh face: "not quite", without the drama. */
+export function Meh({ filled }: { filled: boolean }) {
+  return (
+    <svg viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" className="meh-icon">
+      <circle cx="12" cy="12" r="8.8" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2.2" />
+      <g stroke={filled ? 'var(--chalk)' : 'currentColor'} strokeWidth="2.2" strokeLinecap="round">
+        <path d="M9 10v.5M15 10v.5" />
+        <path d="M8.8 15.3c1.2-.6 2.4-.8 3.4-.5 1 .2 2 .1 3-.4" fill="none" />
+      </g>
+    </svg>
+  );
+}
+
+export const VERDICTS: Record<Verdict, { key: string; label: string; done: string; list: string; Icon: typeof Heart }> =
+  {
+    shortlist: { key: '1', label: 'shortlist it', done: 'shortlisted', list: 'shortlist', Icon: Heart },
+    later: { key: '2', label: 'listen later', done: 'saved for later', list: 'listen later', Icon: Bookmark },
+    pass: { key: '3', label: 'not quite', done: 'not quite', list: 'not quite', Icon: Meh },
+  };
+
+/** A small icon toggle for one verdict, used on each song in the list. */
+export function VerdictToggle({ song, verdict, on }: { song: Song; verdict: Verdict; on: boolean }) {
+  const { list, Icon } = VERDICTS[verdict];
   return (
     <button
       type="button"
-      className={`later ${on ? 'on' : ''}`}
+      className={`vt vt-${verdict} ${on ? 'on' : ''}`}
       aria-pressed={on}
-      aria-label={on ? `Remove ${song.title} from listen later` : `Save ${song.title} to listen to later`}
-      title={on ? 'On your listen-later list' : 'Listen later'}
-      onClick={() => toggleLater(song.id)}
+      aria-label={on ? `Take ${song.title} off ${list}` : `${list}: ${song.title}`}
+      title={on ? `On ${list}` : list}
+      onClick={() => toggleVerdict(song.id, verdict)}
     >
-      <Bookmark filled={on} />
+      <Icon filled={on} />
     </button>
   );
 }

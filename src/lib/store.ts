@@ -12,7 +12,7 @@ const UNDO_LIMIT = 50;
 export type State = {
   shortlist: number[]; // in the order songs were added
   later: number[]; // songs to come back and listen to properly, in the order added
-  heard: number[]; // songs that have been played for a few seconds
+  passed: number[]; // songs marked "not quite": listened to, not voting for them
   ranked: number[]; // best first
   cur: Insertion | null; // the song being placed by this-or-that
   undo: Ranking[]; // earlier rankings, most recent last
@@ -22,7 +22,7 @@ export type State = {
 const empty = (): State => ({
   shortlist: [],
   later: [],
-  heard: [],
+  passed: [],
   ranked: [],
   cur: null,
   undo: [],
@@ -44,7 +44,7 @@ function load(): State {
       ...base,
       ...ranking,
       later: ids(saved.later),
-      heard: ids(saved.heard),
+      passed: ids(saved.passed),
       seed: typeof saved.seed === 'number' ? saved.seed : base.seed,
     };
   } catch {
@@ -59,8 +59,8 @@ function set(next: State) {
   state = next;
   try {
     // Undo history only lasts for the visit, so it isn't saved.
-    const { shortlist, later, heard, ranked, cur, seed } = next;
-    localStorage.setItem(KEY, JSON.stringify({ shortlist, later, heard, ranked, cur, seed }));
+    const { shortlist, later, passed, ranked, cur, seed } = next;
+    localStorage.setItem(KEY, JSON.stringify({ shortlist, later, passed, ranked, cur, seed }));
   } catch {
     // Storage full or blocked (private mode): keep working for this visit.
   }
@@ -97,32 +97,47 @@ function updateRanking(fn: (r: Ranking) => Ranking, remember = true) {
   set({ ...state, ...after, undo: remember ? [...state.undo, before].slice(-UNDO_LIMIT) : state.undo });
 }
 
-export const isShortlisted = (s: State, id: number) => s.shortlist.includes(id);
+/**
+ * What someone made of a song in Listen. A song has at most one: shortlisting a song
+ * takes it off listen later, and so on.
+ */
+export type Verdict = 'shortlist' | 'later' | 'pass';
 
-export function toggleShortlist(id: number) {
-  updateRanking(
-    (r) => ({
-      ...r,
-      shortlist: r.shortlist.includes(id) ? r.shortlist.filter((x) => x !== id) : [...r.shortlist, id],
-    }),
-    false,
-  );
+export function verdictOf(s: State, id: number): Verdict | null {
+  if (s.shortlist.includes(id)) return 'shortlist';
+  if (s.later.includes(id)) return 'later';
+  if (s.passed.includes(id)) return 'pass';
+  return null;
 }
 
+/** Gives a song a verdict (or clears it with null). A list it's already on keeps its place. */
+export function setVerdict(id: number, v: Verdict | null) {
+  const put = (list: number[], on: boolean) =>
+    on ? (list.includes(id) ? list : [...list, id]) : list.filter((x) => x !== id);
+  const r = settle({ ...ranking(state), shortlist: put(state.shortlist, v === 'shortlist') });
+  set({ ...state, ...r, later: put(state.later, v === 'later'), passed: put(state.passed, v === 'pass') });
+}
+
+/** Sets a verdict, or clears it if the song already has that one. */
+export function toggleVerdict(id: number, v: Verdict) {
+  setVerdict(id, verdictOf(state, id) === v ? null : v);
+}
+
+export const toggleShortlist = (id: number) => toggleVerdict(id, 'shortlist');
+
+/** Adds songs from a shared list to the shortlist (moving them off the other lists). */
 export function addToShortlist(add: number[]) {
-  updateRanking(
-    (r) => ({ ...r, shortlist: [...r.shortlist, ...add.filter((id) => !r.shortlist.includes(id))] }),
-    false,
-  );
-}
-
-/** Adds a song to, or takes it off, the listen-later list. Separate from the shortlist. */
-export function toggleLater(id: number) {
-  set({ ...state, later: state.later.includes(id) ? state.later.filter((x) => x !== id) : [...state.later, id] });
-}
-
-export function markHeard(id: number) {
-  if (!state.heard.includes(id)) set({ ...state, heard: [...state.heard, id] });
+  const adding = new Set(add);
+  const r = settle({
+    ...ranking(state),
+    shortlist: [...state.shortlist, ...add.filter((id) => !state.shortlist.includes(id))],
+  });
+  set({
+    ...state,
+    ...r,
+    later: state.later.filter((id) => !adding.has(id)),
+    passed: state.passed.filter((id) => !adding.has(id)),
+  });
 }
 
 export function pick(candidateWins: boolean) {

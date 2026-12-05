@@ -101,8 +101,8 @@ export default function ThisOrThat() {
         <div className="empty-state card">
           <p className="label">all sorted!</p>
           <p>
-            Your shortlist is in order. See your <a href="#votes">top 10</a>, or heart more songs and they'll join the
-            queue.
+            Your shortlist is in order. See your <a href="#votes">top 10</a>, or shortlist more songs and they'll join
+            the queue.
           </p>
         </div>
       )}

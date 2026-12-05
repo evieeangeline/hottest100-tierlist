@@ -75,7 +75,7 @@ export default function Votes() {
       <div className="empty-state card">
         <p className="label">no votes yet</p>
         <p>
-          Start in <a href="#listen">Listen</a>: heart the songs you love, then sort them in{' '}
+          Start in <a href="#listen">Listen</a>: shortlist the songs you love, then sort them in{' '}
           <a href="#rank">This or that</a>.
         </p>
         {closing && <p className="closing">{closing}</p>}
@@ -159,7 +159,7 @@ export default function Votes() {
           type="button"
           className="linkish"
           onClick={() =>
-            confirm('Clear your shortlist, listen-later list, rankings and listening history?') && resetAll()
+            confirm('Clear your shortlist, listen-later and not-quite lists, and your rankings?') && resetAll()
           }
         >
           Clear everything

@@ -1,13 +1,16 @@
-/** Listen: play through the eligible songs and heart the ones worth voting for. */
+/**
+ * Listen: play through the eligible songs and give each one a verdict:
+ * shortlist it (1), listen later (2) or not quite (3). A verdict moves on to the next song.
+ */
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import SpotifyPlayer from './SpotifyPlayer';
-import { Aus, Bookmark, Heart, HeartButton, LaterButton, typing } from './bits';
+import { Aus, typing, VERDICTS, VerdictToggle } from './bits';
 import { appleUrl, songById, songs, spotifyUrl, type Song } from '../../lib/songs';
 import { rng } from '../../lib/random';
-import { markHeard, toggleLater, toggleShortlist, useStore } from '../../lib/store';
+import { setVerdict, useStore, verdictOf, type Verdict } from '../../lib/store';
 
-type Show = 'all' | 'shortlist' | 'later';
-
+type Show = 'all' | Verdict;
+const ORDER: Verdict[] = ['shortlist', 'later', 'pass'];
 const PAGE = 60;
 
 function shuffled(list: Song[], seed: number): Song[] {
@@ -22,11 +25,17 @@ function shuffled(list: Song[], seed: number): Song[] {
 
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
+const EMPTY: Record<Verdict, string> = {
+  shortlist: "No shortlist yet. Press 1 on songs you'd vote for.",
+  later: "Nothing saved for later. Press 2 on a song that sounds good but you haven't properly heard.",
+  pass: 'Nothing here yet. Press 3 on songs that are not quite for you.',
+};
+
 export default function Discover() {
   const store = useStore();
   const [query, setQuery] = useState('');
   const [ausOnly, setAusOnly] = useState(false);
-  const [hideHeard, setHideHeard] = useState(false);
+  const [hideSorted, setHideSorted] = useState(false);
   const [show, setShow] = useState<Show>('all');
   const [order, setOrder] = useState<'shuffle' | 'az'>('shuffle');
   const [limit, setLimit] = useState(PAGE);
@@ -34,60 +43,76 @@ export default function Discover() {
   const [interacted, setInteracted] = useState(false);
 
   const base = useMemo(() => (order === 'az' ? songs : shuffled(songs, store.seed)), [order, store.seed]);
-  const heard = useMemo(() => new Set(store.heard), [store.heard]);
-  const shortlist = useMemo(() => new Set(store.shortlist), [store.shortlist]);
-  const later = useMemo(() => new Set(store.later), [store.later]);
+  const lists: Record<Verdict, number[]> = { shortlist: store.shortlist, later: store.later, pass: store.passed };
+  const sorted = store.shortlist.length + store.later.length + store.passed.length;
 
   const [currentId, setCurrentId] = useState<number>(() => base[0].id);
   const current = songById.get(currentId)!;
+  const verdict = verdictOf(store, currentId);
 
   const list = useMemo(() => {
     const q = fold(query.trim());
-    // The shortlist and listen-later list play in the order songs were added.
-    const source =
-      show === 'all' ? base : (show === 'shortlist' ? store.shortlist : store.later).map((id) => songById.get(id)!);
+    // Your own lists play in the order songs were added.
+    const own = show === 'shortlist' ? store.shortlist : show === 'later' ? store.later : store.passed;
+    const source = show === 'all' ? base : own.map((id) => songById.get(id)!);
     return source.filter(
       (s) =>
         (!q || fold(`${s.title} ${s.artist}`).includes(q)) &&
         (!ausOnly || s.aus) &&
-        (!hideHeard || !heard.has(s.id) || s.id === currentId),
+        (!hideSorted || s.id === currentId || !verdictOf(store, s.id)),
     );
-  }, [base, show, store.shortlist, store.later, query, ausOnly, hideHeard, heard, currentId]);
+  }, [base, show, store, query, ausOnly, hideSorted, currentId]);
 
-  useEffect(() => setLimit(PAGE), [query, ausOnly, hideHeard, show, order]);
+  useEffect(() => setLimit(PAGE), [query, ausOnly, hideSorted, show, order]);
 
   const play = useCallback((id: number) => {
     setInteracted(true);
     setCurrentId(id);
   }, []);
 
+  /** The song `delta` places from the current one in the list, wrapping around. */
+  const neighbour = useCallback(
+    (delta: number): number | null => {
+      if (!list.length) return null;
+      const i = list.findIndex((s) => s.id === currentId);
+      return i === -1 ? list[0].id : list[(i + delta + list.length) % list.length].id;
+    },
+    [list, currentId],
+  );
+
   const step = useCallback(
     (delta: number) => {
-      if (!list.length) return;
-      if (!current.spotify) markHeard(current.id);
-      const i = list.findIndex((s) => s.id === currentId);
-      const next = i === -1 ? list[0] : list[(i + delta + list.length) % list.length];
-      play(next.id);
+      const id = neighbour(delta);
+      if (id !== null) play(id);
     },
-    [list, current, currentId, play],
+    [neighbour, play],
+  );
+
+  /** Gives the playing song a verdict and moves on. Pressing the same one again takes it back. */
+  const decide = useCallback(
+    (v: Verdict) => {
+      if (verdictOf(store, currentId) === v) return setVerdict(currentId, null);
+      const next = neighbour(1); // worked out before the lists change
+      setVerdict(currentId, v);
+      if (next !== null && next !== currentId) play(next);
+    },
+    [store, currentId, neighbour, play],
   );
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (typing(e) || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === 'ArrowRight') step(1);
+      const v = ORDER.find((x) => VERDICTS[x].key === e.key);
+      if (v) decide(v);
+      else if (e.key === 'ArrowRight') step(1);
       else if (e.key === 'ArrowLeft') step(-1);
-      else if (e.key.toLowerCase() === 's') toggleShortlist(currentId);
-      else if (e.key.toLowerCase() === 'l') toggleLater(currentId);
       else return;
       e.preventDefault();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [step, currentId]);
+  }, [step, decide]);
 
-  const on = shortlist.has(current.id);
-  const saved = later.has(current.id);
   const apple = appleUrl(current);
 
   return (
@@ -102,15 +127,7 @@ export default function Discover() {
         </div>
 
         {current.spotify ? (
-          <SpotifyPlayer
-            trackId={current.spotify}
-            autoplay={interacted}
-            onListened={(id) => {
-              const song = songs.find((x) => x.spotify === id);
-              if (song) markHeard(song.id);
-            }}
-            onEnded={() => autoNext && step(1)}
-          />
+          <SpotifyPlayer trackId={current.spotify} autoplay={interacted} onEnded={() => autoNext && step(1)} />
         ) : (
           <div className="no-spotify">
             <p>This one isn't on Spotify.</p>
@@ -127,28 +144,31 @@ export default function Discover() {
           </div>
         )}
 
-        <div className="controls">
-          <button
-            type="button"
-            className={`btn big-heart ${on ? 'on' : ''}`}
-            aria-pressed={on}
-            onClick={() => toggleShortlist(current.id)}
-          >
-            <Heart filled={on} /> {on ? 'shortlisted' : 'shortlist it'}
-          </button>
-          <button
-            type="button"
-            className={`btn big-later ${saved ? 'on' : ''}`}
-            aria-pressed={saved}
-            title="Sounds good but you haven't really listened yet? Save it for later."
-            onClick={() => toggleLater(current.id)}
-          >
-            <Bookmark filled={saved} /> {saved ? 'saved for later' : 'listen later'}
-          </button>
-          <button type="button" className="btn ghost" onClick={() => step(-1)} aria-label="Previous song">
+        <div className="verdicts">
+          {ORDER.map((v) => {
+            const { key, label, done, Icon } = VERDICTS[v];
+            const on = verdict === v;
+            return (
+              <button
+                key={v}
+                type="button"
+                className={`btn verdict verdict-${v} ${on ? 'on' : ''}`}
+                aria-pressed={on}
+                aria-keyshortcuts={key}
+                onClick={() => decide(v)}
+              >
+                <kbd>{key}</kbd>
+                <Icon filled={on} />
+                <span>{on ? done : label}</span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="nav">
+          <button type="button" className="btn ghost" onClick={() => step(-1)} aria-keyshortcuts="ArrowLeft">
             ← back
           </button>
-          <button type="button" className="btn ghost" onClick={() => step(1)} aria-label="Next song">
+          <button type="button" className="btn ghost" onClick={() => step(1)} aria-keyshortcuts="ArrowRight">
             next →
           </button>
         </div>
@@ -158,7 +178,7 @@ export default function Discover() {
             song when one ends
           </label>
           <p className="keys">
-            <kbd>←</kbd> <kbd>→</kbd> skip · <kbd>S</kbd> shortlist · <kbd>L</kbd> later
+            <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> decide · <kbd>←</kbd> <kbd>→</kbd> back / next
           </p>
         </div>
       </section>
@@ -166,23 +186,28 @@ export default function Discover() {
       <section className="browse" aria-label="All songs">
         <div className="filters">
           <div className="show" role="group" aria-label="Show">
-            {(
-              [
-                ['all', 'all songs', songs.length],
-                ['shortlist', '♥ shortlist', store.shortlist.length],
-                ['later', 'listen later', store.later.length],
-              ] as const
-            ).map(([id, label, n]) => (
-              <button
-                key={id}
-                type="button"
-                className={`show-btn ${show === id ? 'active' : ''}`}
-                aria-pressed={show === id}
-                onClick={() => setShow(id)}
-              >
-                {id === 'later' && <Bookmark filled={show === id} />} {label} <span className="n">{n}</span>
-              </button>
-            ))}
+            <button
+              type="button"
+              className={`show-btn ${show === 'all' ? 'active' : ''}`}
+              aria-pressed={show === 'all'}
+              onClick={() => setShow('all')}
+            >
+              all songs <span className="n">{songs.length}</span>
+            </button>
+            {ORDER.map((v) => {
+              const { list: label, Icon } = VERDICTS[v];
+              return (
+                <button
+                  key={v}
+                  type="button"
+                  className={`show-btn ${show === v ? 'active' : ''}`}
+                  aria-pressed={show === v}
+                  onClick={() => setShow(v)}
+                >
+                  <Icon filled={show === v} /> {label} <span className="n">{lists[v].length}</span>
+                </button>
+              );
+            })}
           </div>
           <input
             type="search"
@@ -197,8 +222,8 @@ export default function Discover() {
               <input type="checkbox" checked={ausOnly} onChange={(e) => setAusOnly(e.target.checked)} /> Aussie only
             </label>
             <label className="chip">
-              <input type="checkbox" checked={hideHeard} onChange={(e) => setHideHeard(e.target.checked)} /> hide ones
-              I've heard
+              <input type="checkbox" checked={hideSorted} onChange={(e) => setHideSorted(e.target.checked)} /> hide ones
+              I've sorted
             </label>
             <select
               className="chip"
@@ -216,41 +241,31 @@ export default function Discover() {
             {show !== 'all' || list.length === songs.length
               ? `${list.length} ${list.length === 1 ? 'song' : 'songs'}`
               : `${list.length} of ${songs.length} songs`}{' '}
-            · {store.heard.length} heard · {store.shortlist.length} shortlisted · {store.later.length} for later
+            · {sorted} sorted, {songs.length - sorted} to go
           </p>
         </div>
 
         {list.length === 0 ? (
           <p className="empty">
-            {show === 'later' && !store.later.length ? (
-              <>
-                Nothing saved for later yet. Tap <Bookmark filled={false} /> on a song that sounds good but you haven't
-                properly heard, and it'll wait here.
-              </>
-            ) : show === 'shortlist' && !store.shortlist.length ? (
-              <>
-                No shortlist yet. Tap <Heart filled={false} /> on songs you'd vote for.
-              </>
-            ) : (
-              'Nothing matches. Try a different search.'
-            )}
+            {show !== 'all' && !lists[show].length ? EMPTY[show] : 'Nothing matches. Try a different search.'}
           </p>
         ) : (
           <ol className="songs">
-            {list.slice(0, limit).map((s) => (
-              <li
-                key={s.id}
-                className={`song ${s.id === currentId ? 'current' : ''} ${heard.has(s.id) ? 'heard' : ''}`}
-              >
-                <button type="button" className="song-main" onClick={() => play(s.id)}>
-                  <span className="song-title">{s.title}</span>
-                  <span className="song-artist">{s.artist}</span>
-                </button>
-                {s.aus && <Aus />}
-                <LaterButton song={s} on={later.has(s.id)} />
-                <HeartButton song={s} on={shortlist.has(s.id)} />
-              </li>
-            ))}
+            {list.slice(0, limit).map((s) => {
+              const v = verdictOf(store, s.id);
+              return (
+                <li key={s.id} className={`song ${s.id === currentId ? 'current' : ''} ${v ? `is-${v}` : ''}`}>
+                  <button type="button" className="song-main" onClick={() => play(s.id)}>
+                    <span className="song-title">{s.title}</span>
+                    <span className="song-artist">{s.artist}</span>
+                  </button>
+                  {s.aus && <Aus />}
+                  {ORDER.map((x) => (
+                    <VerdictToggle key={x} song={s} verdict={x} on={v === x} />
+                  ))}
+                </li>
+              );
+            })}
           </ol>
         )}
         {list.length > limit && (
