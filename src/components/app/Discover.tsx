@@ -4,6 +4,7 @@
  */
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import SpotifyPlayer from './SpotifyPlayer';
+import YouTubePlayer from './YouTubePlayer';
 import { Aus, typing, VERDICTS, VerdictToggle } from './bits';
 import { appleUrl, songById, songs, spotifyUrl, type Song } from '../../lib/songs';
 import { rng } from '../../lib/random';
@@ -128,6 +129,8 @@ export default function Discover() {
 
         {current.spotify ? (
           <SpotifyPlayer trackId={current.spotify} autoplay={interacted} onEnded={() => autoNext && step(1)} />
+        ) : current.youtube ? (
+          <YouTubePlayer videoId={current.youtube} autoplay={interacted} onEnded={() => autoNext && step(1)} />
         ) : (
           <div className="no-spotify">
             <p>This one isn't on Spotify.</p>

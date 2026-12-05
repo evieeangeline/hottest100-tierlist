@@ -21,6 +21,15 @@ function Contender({ song, side, onPick }: { song: Song; side: 'left' | 'right';
           loading="lazy"
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         />
+      ) : song.youtube ? (
+        <iframe
+          className="mini-video"
+          title={`${song.title} on YouTube`}
+          src={`https://www.youtube-nocookie.com/embed/${song.youtube}?rel=0&modestbranding=1&playsinline=1`}
+          loading="lazy"
+          allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+          allowFullScreen
+        />
       ) : (
         <a className="mini-link" href={spotifyUrl(song)} target="_blank" rel="noopener">
           not on Spotify: search for it ↗

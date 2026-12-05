@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Aus, Heart } from './bits';
 import { pending } from '../../lib/rank';
 import { shareUrl } from '../../lib/share';
-import { songById, spotifyUrl, VOTES, votingCloses } from '../../lib/songs';
+import { listenUrl, songById, VOTES, votingCloses } from '../../lib/songs';
 import { move, resetAll, toggleShortlist, useStore } from '../../lib/store';
 
 const OFFICIAL = 'https://hottest100.abc.net.au/';
@@ -22,7 +22,7 @@ function Row({ id, pos, total }: { id: number; pos: number; total: number }) {
     <li className={`vote ${pos <= VOTES ? 'top' : ''}`}>
       <span className="pos">{pos}</span>
       <span className="vote-main">
-        <a className="vote-title" href={spotifyUrl(s)} target="_blank" rel="noopener">
+        <a className="vote-title" href={listenUrl(s)} target="_blank" rel="noopener">
           {s.title}
         </a>
         <span className="vote-artist">

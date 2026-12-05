@@ -28,6 +28,10 @@ npm run import-songs  # refresh src/data/songs.json from the official voting sit
 
 `src/data/songs.json` holds this year's eligible songs: id, title, artist, Australian flag, and Spotify and Apple Music track ids. `npm run import-songs` (`scripts/import-songs.mjs`) refreshes it from the official voting site, whose browse pages embed the full list as `var officialList = {...}`. It's one request, run by hand; visitors' browsers never contact the ABC. Re-run it if songs are added before voting closes, and commit the result. The song ids are the voting site's, so saved lists and share links survive a refresh.
 
+### Like A Versions (YouTube)
+
+triple j's Like A Version covers usually aren't on Spotify, so they play from YouTube instead. `src/data/youtube.json` maps a song's id to its video on triple j's channel (from the channel's "Like A Version 2026" playlist). It's kept separate from `songs.json`, so re-importing the songs doesn't lose it. If a new Like A Version shows up without Spotify, add a line with its song id (from `songs.json`) and the video id (the `v=` part of the YouTube link). Songs with neither Spotify nor YouTube show Apple Music and Spotify search links.
+
 ### Code
 
 - `src/components/app/`: the React app. `App` (tabs, in the URL hash), `Discover` (Listen), `ThisOrThat`, `Votes`, `SharedBanner`, `SpotifyPlayer` (wraps Spotify's [iFrame API](https://developer.spotify.com/documentation/embeds/references/iframe-api) to change tracks and auto-advance).
