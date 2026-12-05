@@ -126,9 +126,6 @@ export default function Discover() {
         )}
 
         <div className="controls">
-          <button type="button" className="btn ghost" onClick={() => step(-1)} aria-label="Previous song">
-            ← back
-          </button>
           <button
             type="button"
             className={`btn big-heart ${on ? 'on' : ''}`}
@@ -145,6 +142,9 @@ export default function Discover() {
             onClick={() => toggleLater(current.id)}
           >
             <Bookmark filled={saved} /> {saved ? 'saved for later' : 'listen later'}
+          </button>
+          <button type="button" className="btn ghost" onClick={() => step(-1)} aria-label="Previous song">
+            ← back
           </button>
           <button type="button" className="btn ghost" onClick={() => step(1)} aria-label="Next song">
             next →

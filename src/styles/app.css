@@ -168,15 +168,22 @@ kbd {
 .no-spotify p {
   margin: 0.2rem;
 }
+/* Shortlist and listen later on the first row, back and next on the second. */
 .controls {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.6rem;
-  justify-content: space-between;
-  flex-wrap: wrap;
 }
 .controls .btn {
-  flex: 1 1 auto;
   justify-content: center;
+  white-space: nowrap;
+}
+@media (max-width: 560px) {
+  .controls .btn {
+    font-size: 0.95rem;
+    padding: 0.55em 0.5em;
+    gap: 0.35em;
+  }
 }
 .big-heart {
   background: var(--pink);
@@ -670,14 +677,6 @@ input[type='checkbox'] {
 .big-later.on {
   background: var(--chalk);
   color: #1fa59b;
-}
-.controls .btn {
-  flex-basis: calc(50% - 0.3rem);
-}
-@media (min-width: 1100px) {
-  .controls .btn {
-    flex-basis: auto;
-  }
 }
 .show {
   display: flex;
