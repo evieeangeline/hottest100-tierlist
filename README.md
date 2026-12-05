@@ -8,6 +8,8 @@ An unofficial tier list for sorting the songs of the year, so you know what to v
 2. **This or that**: two shortlisted songs side by side; pick one. It's a binary insertion sort, so each new song takes about log2(n) picks to place (around 110 picks for a shortlist of 30).
 3. **My votes**: the ranked shortlist, top 10 first, with copy and share-link buttons and a link to vote on the official site.
 
+4. **Stats**: an interactive overview of your lists. Across all lists: how far through the 1,000 you are, and which genres you say yes vs not quite to. For one list at a time (top 10, shortlist, listen later, not quite, everything sorted): song and artist counts, Aussie share and runtime, headline facts, genres against the whole list, release months, song lengths and repeat artists. Bars and columns open the songs behind them, and every chart has a table view.
+
 There are no accounts. Everything is saved in the browser (localStorage), and a share link (`?list=...`, song ids in base 36) moves a list to another device or to a friend.
 
 ## Website
@@ -22,11 +24,16 @@ npm run check         # astro check (types)
 npm run lint
 npm run format
 npm run import-songs  # refresh src/data/songs.json from the official voting site
+npm run import-details # genre, release date, length for each song (Apple's iTunes lookup)
 ```
 
 ### Songs
 
 `src/data/songs.json` holds this year's eligible songs: id, title, artist, Australian flag, and Spotify and Apple Music track ids. `npm run import-songs` (`scripts/import-songs.mjs`) refreshes it from the official voting site, whose browse pages embed the full list as `var officialList = {...}`. It's one request, run by hand; visitors' browsers never contact the ABC. Re-run it if songs are added before voting closes, and commit the result. The song ids are the voting site's, so saved lists and share links survive a refresh.
+
+### Song details (stats)
+
+`src/data/details.json` holds each song's genre, release date, length and explicit flag, from Apple's public iTunes lookup (no key needed), matched by the Apple Music id in `songs.json`. `npm run import-details` refreshes it; run it after `import-songs`. Apple's genres are grouped into families in `src/lib/stats.ts`. Chart colours are checked for colour-blind separation on the paper background; they're listed at the top of `src/components/app/Stats.tsx`.
 
 ### Like A Versions (YouTube)
 

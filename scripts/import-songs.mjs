@@ -44,6 +44,7 @@ const songs = Object.values(raw)
     id: t.id,
     title: t.title.trim(),
     artist: t.artist_name.trim(),
+    artists: (t.artists ?? []).map((a) => a.title.trim()),
     aus: t.aus === 1,
     spotify: t.spotify_track_id || null,
     apple: t.apple_track_id || null,

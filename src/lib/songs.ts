@@ -6,6 +6,8 @@ export type Song = {
   id: number;
   title: string;
   artist: string;
+  /** The individual artists, e.g. both halves of a collab. */
+  artists: string[];
   aus: boolean;
   spotify: string | null;
   apple: string | null;

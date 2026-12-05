@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import Discover from './Discover';
 import SharedBanner from './SharedBanner';
+import Stats from './Stats';
 import ThisOrThat from './ThisOrThat';
 import Votes from './Votes';
 import { picksLeft } from '../../lib/rank';
@@ -13,6 +14,7 @@ const TABS = [
   { id: 'listen', label: 'Listen' },
   { id: 'rank', label: 'This or that' },
   { id: 'votes', label: 'My votes' },
+  { id: 'stats', label: 'Stats' },
 ] as const;
 type Tab = (typeof TABS)[number]['id'];
 
@@ -49,6 +51,7 @@ export default function App() {
     listen: store.shortlist.length ? `${store.shortlist.length} ♥` : null,
     rank: picksLeft(store) ? `${picksLeft(store)} left` : null,
     votes: store.ranked.length ? `${Math.min(store.ranked.length, VOTES)}/${VOTES}` : null,
+    stats: null,
   };
 
   return (
@@ -66,6 +69,7 @@ export default function App() {
         {tab === 'listen' && <Discover />}
         {tab === 'rank' && <ThisOrThat />}
         {tab === 'votes' && <Votes />}
+        {tab === 'stats' && <Stats />}
       </div>
     </div>
   );
