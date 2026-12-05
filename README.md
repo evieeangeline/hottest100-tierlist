@@ -4,7 +4,7 @@ An unofficial tier list for sorting the songs of the year, so you know what to v
 
 ## How it works
 
-1. **Listen**: play through the eligible songs in Spotify's embedded player (full songs for people logged in to Spotify in their browser, 30-second previews otherwise) and heart the ones worth voting for.
+1. **Listen**: play through the eligible songs in Spotify's embedded player (full songs for people logged in to Spotify in their browser, 30-second previews otherwise) and heart the ones worth voting for. Songs that sound good but need a proper listen can go on a separate **listen later** list (the bookmark), which you can play through on its own.
 2. **This or that**: two shortlisted songs side by side; pick one. It's a binary insertion sort, so each new song takes about log2(n) picks to place (around 110 picks for a shortlist of 30).
 3. **My votes**: the ranked shortlist, top 10 first, with copy and share-link buttons and a link to vote on the official site.
 

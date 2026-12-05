@@ -1,10 +1,12 @@
 /** Listen: play through the eligible songs and heart the ones worth voting for. */
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import SpotifyPlayer from './SpotifyPlayer';
-import { Aus, Heart, HeartButton, typing } from './bits';
+import { Aus, Bookmark, Heart, HeartButton, LaterButton, typing } from './bits';
 import { appleUrl, songById, songs, spotifyUrl, type Song } from '../../lib/songs';
 import { rng } from '../../lib/random';
-import { markHeard, toggleShortlist, useStore } from '../../lib/store';
+import { markHeard, toggleLater, toggleShortlist, useStore } from '../../lib/store';
+
+type Show = 'all' | 'shortlist' | 'later';
 
 const PAGE = 60;
 const HEARD_AFTER_MS = 8000;
@@ -26,7 +28,7 @@ export default function Discover() {
   const [query, setQuery] = useState('');
   const [ausOnly, setAusOnly] = useState(false);
   const [hideHeard, setHideHeard] = useState(false);
-  const [onlyShortlist, setOnlyShortlist] = useState(false);
+  const [show, setShow] = useState<Show>('all');
   const [order, setOrder] = useState<'shuffle' | 'az'>('shuffle');
   const [limit, setLimit] = useState(PAGE);
   const [autoNext, setAutoNext] = useState(true);
@@ -35,22 +37,25 @@ export default function Discover() {
   const base = useMemo(() => (order === 'az' ? songs : shuffled(songs, store.seed)), [order, store.seed]);
   const heard = useMemo(() => new Set(store.heard), [store.heard]);
   const shortlist = useMemo(() => new Set(store.shortlist), [store.shortlist]);
+  const later = useMemo(() => new Set(store.later), [store.later]);
 
   const [currentId, setCurrentId] = useState<number>(() => base[0].id);
   const current = songById.get(currentId)!;
 
   const list = useMemo(() => {
     const q = fold(query.trim());
-    return base.filter(
+    // The shortlist and listen-later list play in the order songs were added.
+    const source =
+      show === 'all' ? base : (show === 'shortlist' ? store.shortlist : store.later).map((id) => songById.get(id)!);
+    return source.filter(
       (s) =>
         (!q || fold(`${s.title} ${s.artist}`).includes(q)) &&
         (!ausOnly || s.aus) &&
-        (!hideHeard || !heard.has(s.id) || s.id === currentId) &&
-        (!onlyShortlist || shortlist.has(s.id)),
+        (!hideHeard || !heard.has(s.id) || s.id === currentId),
     );
-  }, [base, query, ausOnly, hideHeard, onlyShortlist, heard, shortlist, currentId]);
+  }, [base, show, store.shortlist, store.later, query, ausOnly, hideHeard, heard, currentId]);
 
-  useEffect(() => setLimit(PAGE), [query, ausOnly, hideHeard, onlyShortlist, order]);
+  useEffect(() => setLimit(PAGE), [query, ausOnly, hideHeard, show, order]);
 
   const play = useCallback((id: number) => {
     setInteracted(true);
@@ -74,6 +79,7 @@ export default function Discover() {
       if (e.key === 'ArrowRight') step(1);
       else if (e.key === 'ArrowLeft') step(-1);
       else if (e.key.toLowerCase() === 's') toggleShortlist(currentId);
+      else if (e.key.toLowerCase() === 'l') toggleLater(currentId);
       else return;
       e.preventDefault();
     };
@@ -82,6 +88,7 @@ export default function Discover() {
   }, [step, currentId]);
 
   const on = shortlist.has(current.id);
+  const saved = later.has(current.id);
   const apple = appleUrl(current);
 
   return (
@@ -130,6 +137,15 @@ export default function Discover() {
           >
             <Heart filled={on} /> {on ? 'shortlisted' : 'shortlist it'}
           </button>
+          <button
+            type="button"
+            className={`btn big-later ${saved ? 'on' : ''}`}
+            aria-pressed={saved}
+            title="Sounds good but you haven't really listened yet? Save it for later."
+            onClick={() => toggleLater(current.id)}
+          >
+            <Bookmark filled={saved} /> {saved ? 'saved for later' : 'listen later'}
+          </button>
           <button type="button" className="btn ghost" onClick={() => step(1)} aria-label="Next song">
             next →
           </button>
@@ -140,13 +156,32 @@ export default function Discover() {
             song when one ends
           </label>
           <p className="keys">
-            <kbd>←</kbd> <kbd>→</kbd> skip · <kbd>S</kbd> shortlist
+            <kbd>←</kbd> <kbd>→</kbd> skip · <kbd>S</kbd> shortlist · <kbd>L</kbd> later
           </p>
         </div>
       </section>
 
       <section className="browse" aria-label="All songs">
         <div className="filters">
+          <div className="show" role="group" aria-label="Show">
+            {(
+              [
+                ['all', 'all songs', songs.length],
+                ['shortlist', '♥ shortlist', store.shortlist.length],
+                ['later', 'listen later', store.later.length],
+              ] as const
+            ).map(([id, label, n]) => (
+              <button
+                key={id}
+                type="button"
+                className={`show-btn ${show === id ? 'active' : ''}`}
+                aria-pressed={show === id}
+                onClick={() => setShow(id)}
+              >
+                {id === 'later' && <Bookmark filled={show === id} />} {label} <span className="n">{n}</span>
+              </button>
+            ))}
+          </div>
           <input
             type="search"
             className="search"
@@ -163,13 +198,11 @@ export default function Discover() {
               <input type="checkbox" checked={hideHeard} onChange={(e) => setHideHeard(e.target.checked)} /> hide ones
               I've heard
             </label>
-            <label className="chip">
-              <input type="checkbox" checked={onlyShortlist} onChange={(e) => setOnlyShortlist(e.target.checked)} /> my
-              shortlist
-            </label>
             <select
               className="chip"
               value={order}
+              disabled={show !== 'all'}
+              title={show !== 'all' ? 'Your lists play in the order you added songs' : undefined}
               onChange={(e) => setOrder(e.target.value as 'shuffle' | 'az')}
               aria-label="Order"
             >
@@ -178,13 +211,28 @@ export default function Discover() {
             </select>
           </div>
           <p className="count">
-            {list.length === songs.length ? `${songs.length} songs` : `${list.length} of ${songs.length} songs`} ·{' '}
-            {store.heard.length} heard · {store.shortlist.length} shortlisted
+            {show !== 'all' || list.length === songs.length
+              ? `${list.length} ${list.length === 1 ? 'song' : 'songs'}`
+              : `${list.length} of ${songs.length} songs`}{' '}
+            · {store.heard.length} heard · {store.shortlist.length} shortlisted · {store.later.length} for later
           </p>
         </div>
 
         {list.length === 0 ? (
-          <p className="empty">Nothing matches. Try a different search.</p>
+          <p className="empty">
+            {show === 'later' && !store.later.length ? (
+              <>
+                Nothing saved for later yet. Tap <Bookmark filled={false} /> on a song that sounds good but you haven't
+                properly heard, and it'll wait here.
+              </>
+            ) : show === 'shortlist' && !store.shortlist.length ? (
+              <>
+                No shortlist yet. Tap <Heart filled={false} /> on songs you'd vote for.
+              </>
+            ) : (
+              'Nothing matches. Try a different search.'
+            )}
+          </p>
         ) : (
           <ol className="songs">
             {list.slice(0, limit).map((s) => (
@@ -197,6 +245,7 @@ export default function Discover() {
                   <span className="song-artist">{s.artist}</span>
                 </button>
                 {s.aus && <Aus />}
+                <LaterButton song={s} on={later.has(s.id)} />
                 <HeartButton song={s} on={shortlist.has(s.id)} />
               </li>
             ))}

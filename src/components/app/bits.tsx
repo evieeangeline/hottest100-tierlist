@@ -1,6 +1,6 @@
 /** Small shared pieces for the app. */
 import type { Song } from '../../lib/songs';
-import { toggleShortlist } from '../../lib/store';
+import { toggleLater, toggleShortlist } from '../../lib/store';
 
 export function Heart({ filled }: { filled: boolean }) {
   return (
@@ -27,6 +27,35 @@ export function HeartButton({ song, on }: { song: Song; on: boolean }) {
       onClick={() => toggleShortlist(song.id)}
     >
       <Heart filled={on} />
+    </button>
+  );
+}
+
+export function Bookmark({ filled }: { filled: boolean }) {
+  return (
+    <svg viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" className="bookmark-icon">
+      <path
+        d="M6.5 3.5h11c.6 0 1 .4 1 1v16l-6.5-4.2-6.5 4.2v-16c0-.6.4-1 1-1z"
+        fill={filled ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+export function LaterButton({ song, on }: { song: Song; on: boolean }) {
+  return (
+    <button
+      type="button"
+      className={`later ${on ? 'on' : ''}`}
+      aria-pressed={on}
+      aria-label={on ? `Remove ${song.title} from listen later` : `Save ${song.title} to listen to later`}
+      title={on ? 'On your listen-later list' : 'Listen later'}
+      onClick={() => toggleLater(song.id)}
+    >
+      <Bookmark filled={on} />
     </button>
   );
 }

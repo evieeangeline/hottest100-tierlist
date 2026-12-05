@@ -158,7 +158,9 @@ export default function Votes() {
         <button
           type="button"
           className="linkish"
-          onClick={() => confirm('Clear your shortlist, rankings and listening history?') && resetAll()}
+          onClick={() =>
+            confirm('Clear your shortlist, listen-later list, rankings and listening history?') && resetAll()
+          }
         >
           Clear everything
         </button>

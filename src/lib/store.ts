@@ -11,6 +11,7 @@ const UNDO_LIMIT = 50;
 
 export type State = {
   shortlist: number[]; // in the order songs were added
+  later: number[]; // songs to come back and listen to properly, in the order added
   heard: number[]; // songs that have been played for a few seconds
   ranked: number[]; // best first
   cur: Insertion | null; // the song being placed by this-or-that
@@ -20,6 +21,7 @@ export type State = {
 
 const empty = (): State => ({
   shortlist: [],
+  later: [],
   heard: [],
   ranked: [],
   cur: null,
@@ -41,6 +43,7 @@ function load(): State {
     return {
       ...base,
       ...ranking,
+      later: ids(saved.later),
       heard: ids(saved.heard),
       seed: typeof saved.seed === 'number' ? saved.seed : base.seed,
     };
@@ -56,8 +59,8 @@ function set(next: State) {
   state = next;
   try {
     // Undo history only lasts for the visit, so it isn't saved.
-    const { shortlist, heard, ranked, cur, seed } = next;
-    localStorage.setItem(KEY, JSON.stringify({ shortlist, heard, ranked, cur, seed }));
+    const { shortlist, later, heard, ranked, cur, seed } = next;
+    localStorage.setItem(KEY, JSON.stringify({ shortlist, later, heard, ranked, cur, seed }));
   } catch {
     // Storage full or blocked (private mode): keep working for this visit.
   }
@@ -111,6 +114,11 @@ export function addToShortlist(add: number[]) {
     (r) => ({ ...r, shortlist: [...r.shortlist, ...add.filter((id) => !r.shortlist.includes(id))] }),
     false,
   );
+}
+
+/** Adds a song to, or takes it off, the listen-later list. Separate from the shortlist. */
+export function toggleLater(id: number) {
+  set({ ...state, later: state.later.includes(id) ? state.later.filter((x) => x !== id) : [...state.later, id] });
 }
 
 export function markHeard(id: number) {
