@@ -7,7 +7,9 @@
  */
 import { useEffect, useRef } from 'react';
 
-type PlaybackUpdate = { data: { isPaused: boolean; isBuffering: boolean; position: number; duration: number } };
+type PlaybackUpdate = {
+  data: { isPaused: boolean; isBuffering: boolean; position: number; duration: number; playingURI?: string };
+};
 type Controller = {
   loadUri(uri: string): void;
   play(): void;
@@ -46,21 +48,42 @@ type Props = {
   /** Start playing when the track changes (only after the person has pressed something). */
   autoplay: boolean;
   height?: number;
-  onProgress?: (positionMs: number) => void;
+  /** Called once per track, after LISTENED_MS of actual playing time (or when it ends). Gets the Spotify track id. */
+  onListened?: (trackId: string) => void;
   onEnded?: () => void;
 };
 
-export default function SpotifyPlayer({ trackId, autoplay, height = 152, onProgress, onEnded }: Props) {
+/** How much of a song counts as having heard it. */
+export const LISTENED_MS = 15_000;
+
+export default function SpotifyPlayer({ trackId, autoplay, height = 152, onListened, onEnded }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const controller = useRef<Controller | null>(null);
   const loaded = useRef<string | null>(null);
   // Latest props, read from inside the API's callbacks.
-  const latest = useRef({ trackId, autoplay, onProgress, onEnded });
-  latest.current = { trackId, autoplay, onProgress, onEnded };
+  const latest = useRef({ trackId, autoplay, onListened, onEnded });
+  latest.current = { trackId, autoplay, onListened, onEnded };
 
   useEffect(() => {
     let cancelled = false;
     let last = { paused: true, position: 0, duration: 0 };
+    // Listening time is counted here with the page's own clock while Spotify says it's playing,
+    // since Spotify doesn't always send position updates while a full track plays.
+    let playing: string | null = null; // track id while playing
+    let since = 0; // when the current stretch of playing started
+    let played = 0; // ms played of `counted`, before the current stretch
+    let counted: string | null = null; // the track `played` belongs to
+    const heard = new Set<string>();
+    const listened = (id: string) => {
+      if (heard.has(id)) return;
+      heard.add(id);
+      latest.current.onListened?.(id);
+    };
+    const total = () => played + (playing && playing === counted ? Date.now() - since : 0);
+    const tick = window.setInterval(() => {
+      if (playing && total() >= LISTENED_MS) listened(playing);
+    }, 1000);
+
     loadApi().then((spotify) => {
       if (cancelled || !host.current) return;
       const el = document.createElement('div');
@@ -71,10 +94,28 @@ export default function SpotifyPlayer({ trackId, autoplay, height = 152, onProgr
         controller.current = c;
         loaded.current = uri;
         c.addListener('playback_update', ({ data }) => {
-          latest.current.onProgress?.(data.position);
+          const id = data.playingURI?.split(':').pop() ?? latest.current.trackId;
+          if (id !== counted) {
+            counted = id;
+            played = 0;
+            playing = null;
+          }
+          const nowPlaying = !data.isPaused && !data.isBuffering;
+          if (nowPlaying && !playing) {
+            playing = id;
+            since = Date.now();
+          } else if (!nowPlaying && playing) {
+            played += Date.now() - since;
+            playing = null;
+          }
+          if (data.position >= LISTENED_MS) listened(id);
+
           const ended = !last.paused && data.isPaused && last.duration > 0 && last.position >= last.duration - 1500;
           last = { paused: data.isPaused, position: data.position, duration: data.duration };
-          if (ended) latest.current.onEnded?.();
+          if (ended) {
+            listened(id);
+            latest.current.onEnded?.();
+          }
         });
         // The track may have changed while the player was loading.
         const want = `spotify:track:${latest.current.trackId}`;
@@ -86,6 +127,7 @@ export default function SpotifyPlayer({ trackId, autoplay, height = 152, onProgr
     });
     return () => {
       cancelled = true;
+      window.clearInterval(tick);
       controller.current?.destroy();
       controller.current = null;
       if (host.current) host.current.innerHTML = '';

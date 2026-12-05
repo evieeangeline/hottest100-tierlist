@@ -9,7 +9,6 @@ import { markHeard, toggleLater, toggleShortlist, useStore } from '../../lib/sto
 type Show = 'all' | 'shortlist' | 'later';
 
 const PAGE = 60;
-const HEARD_AFTER_MS = 8000;
 
 function shuffled(list: Song[], seed: number): Song[] {
   const rand = rng(seed);
@@ -106,7 +105,10 @@ export default function Discover() {
           <SpotifyPlayer
             trackId={current.spotify}
             autoplay={interacted}
-            onProgress={(ms) => ms > HEARD_AFTER_MS && markHeard(current.id)}
+            onListened={(id) => {
+              const song = songs.find((x) => x.spotify === id);
+              if (song) markHeard(song.id);
+            }}
             onEnded={() => autoNext && step(1)}
           />
         ) : (

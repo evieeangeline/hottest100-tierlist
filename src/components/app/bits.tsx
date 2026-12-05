@@ -68,6 +68,16 @@ export function Aus() {
   );
 }
 
-/** True when a key press came from a text field, so shortcuts should be ignored. */
-export const typing = (e: KeyboardEvent) =>
-  e.target instanceof HTMLElement && !!e.target.closest('input, textarea, select, [contenteditable]');
+const NOT_TEXT = new Set(['checkbox', 'radio', 'button', 'submit', 'reset', 'range', 'color', 'file']);
+
+/**
+ * True when a key press is going into something that uses the keys itself (a text box or a dropdown),
+ * so shortcuts should leave it alone. Checkboxes and buttons don't count: after ticking a filter,
+ * the arrow keys should still skip songs.
+ */
+export const typing = (e: KeyboardEvent) => {
+  const t = e.target;
+  if (!(t instanceof HTMLElement)) return false;
+  if (t.isContentEditable || t.closest('textarea, select')) return true;
+  return t instanceof HTMLInputElement && !NOT_TEXT.has(t.type);
+};

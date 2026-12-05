@@ -25,6 +25,20 @@ export default function App() {
   const store = useStore();
   const [tab, setTab] = useState<Tab>(fromHash);
 
+  // Clicking inside a Spotify player moves keyboard focus into its frame, where the page can't
+  // hear the shortcuts. Once the click has landed, hand focus back to the page.
+  useEffect(() => {
+    const onBlur = () =>
+      setTimeout(() => {
+        if (document.activeElement instanceof HTMLIFrameElement) {
+          document.activeElement.blur();
+          window.focus();
+        }
+      }, 0);
+    window.addEventListener('blur', onBlur);
+    return () => window.removeEventListener('blur', onBlur);
+  }, []);
+
   useEffect(() => {
     const onHash = () => setTab(fromHash());
     window.addEventListener('hashchange', onHash);
