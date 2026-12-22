@@ -27,6 +27,11 @@ function Row({ id, pos, total }: { id: number; pos: number; total: number }) {
         </a>
         <span className="vote-artist">
           {s.artist} {s.aus && <Aus />}
+          {s.added && (
+            <span className="tag-added" title="You added this one. Check it's on the official ballot before you vote.">
+              added
+            </span>
+          )}
         </span>
       </span>
       <span className="vote-tools">

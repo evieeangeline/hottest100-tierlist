@@ -4,11 +4,11 @@
  * Song details (genre, release date, length) come from src/data/details.json.
  */
 import details from '../data/details.json';
-import { songs, type Song } from './songs';
+import { addedDetails, songs, type Song } from './songs';
 
 type Detail = { genre: string | null; released: string | null; ms: number | null; explicit: boolean };
 const detailById = details as Record<string, Detail>;
-export const detailOf = (s: Song): Detail | undefined => detailById[s.id];
+export const detailOf = (s: Song): Detail | undefined => detailById[s.id] ?? addedDetails.get(s.id);
 
 export const isLikeAVersion = (s: Song) => /\[triple j Like A Version \d{4}\]/i.test(s.title);
 /** The song name without the "[triple j Like A Version 2026]" tag. */

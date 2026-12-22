@@ -3,12 +3,14 @@
  * shortlist it (1), listen later (2) or not quite (3). A verdict moves on to the next song.
  */
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import AddSong from './AddSong';
+import MissingSong from './MissingSong';
 import SpotifyPlayer from './SpotifyPlayer';
 import YouTubePlayer from './YouTubePlayer';
 import { Aus, typing, VERDICTS, VerdictToggle } from './bits';
-import { appleUrl, songById, songs, spotifyUrl, type Song } from '../../lib/songs';
+import { addedId, appleUrl, songById, songs, spotifyUrl, type Song } from '../../lib/songs';
 import { rng } from '../../lib/random';
-import { setVerdict, useStore, verdictOf, type Verdict } from '../../lib/store';
+import { removeAdded, setVerdict, useStore, verdictOf, type Verdict } from '../../lib/store';
 
 type Show = 'all' | Verdict;
 const ORDER: Verdict[] = ['shortlist', 'later', 'pass'];
@@ -42,13 +44,28 @@ export default function Discover() {
   const [limit, setLimit] = useState(PAGE);
   const [autoNext, setAutoNext] = useState(true);
   const [interacted, setInteracted] = useState(false);
+  const [panel, setPanel] = useState<'add' | 'missing' | null>(null);
 
-  const base = useMemo(() => (order === 'az' ? songs : shuffled(songs, store.seed)), [order, store.seed]);
+  // The official list plus any songs this person added. Shuffled, added songs come first, newest
+  // first, so adding one doesn't reshuffle the rest.
+  const mine = useMemo(
+    () => store.added.map((a) => songById.get(addedId(a.spotify))).filter((s): s is Song => !!s),
+    [store.added],
+  );
+  const all = useMemo(() => [...songs, ...mine], [mine]);
+  const base = useMemo(
+    () =>
+      order === 'az'
+        ? [...all].sort((a, b) => a.artist.localeCompare(b.artist, 'en') || a.title.localeCompare(b.title, 'en'))
+        : [...[...mine].reverse(), ...shuffled(songs, store.seed)],
+    [all, mine, order, store.seed],
+  );
   const lists: Record<Verdict, number[]> = { shortlist: store.shortlist, later: store.later, pass: store.passed };
   const sorted = store.shortlist.length + store.later.length + store.passed.length;
 
   const [currentId, setCurrentId] = useState<number>(() => base[0].id);
-  const current = songById.get(currentId)!;
+  // An added song can be removed while it's playing: fall back to the first song.
+  const current = songById.get(currentId) ?? base[0];
   const verdict = verdictOf(store, currentId);
 
   const list = useMemo(() => {
@@ -115,6 +132,7 @@ export default function Discover() {
   }, [step, decide]);
 
   const apple = appleUrl(current);
+  const openAdd = () => setPanel('add');
 
   return (
     <div className="discover">
@@ -124,6 +142,7 @@ export default function Discover() {
           <h2 className="now-title">{current.title}</h2>
           <p className="now-artist">
             {current.artist} {current.aus && <Aus />}
+            {current.added && <span className="tag-added">added by you</span>}
           </p>
         </div>
 
@@ -145,6 +164,23 @@ export default function Discover() {
               </a>
             </p>
           </div>
+        )}
+
+        {current.added && (
+          <p className="added-tools hint">
+            You added this one, so it's only in your lists. Check it's on the official ballot before you vote for it.{' '}
+            <button
+              type="button"
+              className="linkish"
+              onClick={() => {
+                const next = neighbour(1);
+                removeAdded(current.id);
+                if (next !== null && next !== current.id) setCurrentId(next);
+              }}
+            >
+              Remove it
+            </button>
+          </p>
         )}
 
         <div className="verdicts">
@@ -195,7 +231,7 @@ export default function Discover() {
               aria-pressed={show === 'all'}
               onClick={() => setShow('all')}
             >
-              all songs <span className="n">{songs.length}</span>
+              all songs <span className="n">{all.length}</span>
             </button>
             {ORDER.map((v) => {
               const { list: label, Icon } = VERDICTS[v];
@@ -241,17 +277,21 @@ export default function Discover() {
             </select>
           </div>
           <p className="count">
-            {show !== 'all' || list.length === songs.length
+            {show !== 'all' || list.length === all.length
               ? `${list.length} ${list.length === 1 ? 'song' : 'songs'}`
-              : `${list.length} of ${songs.length} songs`}{' '}
-            · {sorted} sorted, {songs.length - sorted} to go
+              : `${list.length} of ${all.length} songs`}{' '}
+            · {sorted} sorted, {all.length - sorted} to go
           </p>
         </div>
 
         {list.length === 0 ? (
-          <p className="empty">
-            {show !== 'all' && !lists[show].length ? EMPTY[show] : 'Nothing matches. Try a different search.'}
-          </p>
+          <div className="empty">
+            {show !== 'all' && !lists[show].length ? (
+              <p>{EMPTY[show]}</p>
+            ) : (
+              <p>Nothing matches. Try a different search.</p>
+            )}
+          </div>
         ) : (
           <ol className="songs">
             {list.slice(0, limit).map((s) => {
@@ -263,6 +303,7 @@ export default function Discover() {
                     <span className="song-artist">{s.artist}</span>
                   </button>
                   {s.aus && <Aus />}
+                  {s.added && <span className="tag-added">added</span>}
                   {ORDER.map((x) => (
                     <VerdictToggle key={x} song={s} verdict={x} on={v === x} />
                   ))}
@@ -276,6 +317,35 @@ export default function Discover() {
             show more ({list.length - limit} to go)
           </button>
         )}
+        <p className="not-listed">
+          Not on the list?{' '}
+          <button type="button" className="linkish" onClick={openAdd} aria-expanded={panel === 'add'}>
+            {query.trim() ? `Search Spotify for “${query.trim()}”` : 'Search Spotify'}
+          </button>{' '}
+          or{' '}
+          <button
+            type="button"
+            className="linkish"
+            onClick={() => setPanel('missing')}
+            aria-expanded={panel === 'missing'}
+          >
+            let us know it's missing
+          </button>
+          .
+        </p>
+        {panel === 'add' && (
+          <AddSong
+            initial={query.trim()}
+            onClose={() => setPanel(null)}
+            onPlay={(id) => {
+              setShow('all');
+              setQuery('');
+              play(id);
+              setPanel(null);
+            }}
+          />
+        )}
+        {panel === 'missing' && <MissingSong initial={query.trim()} onClose={() => setPanel(null)} />}
       </section>
     </div>
   );

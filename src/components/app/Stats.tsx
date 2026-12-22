@@ -118,6 +118,8 @@ export default function Stats() {
   };
 
   const sortedCount = lists.sorted.length;
+  // Progress counts the songs this person added as well as the official list.
+  const total = songs.length + store.added.length;
 
   /* ---- Across lists ---- */
   const segParts = [
@@ -133,18 +135,14 @@ export default function Stats() {
     {
       key: 'unsorted',
       label: 'not sorted yet',
-      value: songs.length - sortedCount,
+      value: total - sortedCount,
       color: C.unsorted,
       ink: 'dark' as const,
     },
   ].map((p) => ({
     ...p,
     tip: (
-      <TipBody
-        value={plural(p.value, 'song')}
-        label={p.label}
-        lines={[`${pct(p.value / songs.length)} of all ${songs.length}`]}
-      />
+      <TipBody value={plural(p.value, 'song')} label={p.label} lines={[`${pct(p.value / total)} of all ${total}`]} />
     ),
   }));
 
@@ -241,13 +239,13 @@ export default function Stats() {
         {/* ---------- Across all your lists ---------- */}
         <ChartCard
           title="sorting so far"
-          sub={`${sortedCount} of ${songs.length} songs sorted`}
+          sub={`${sortedCount} of ${total} songs sorted`}
           table={{
             head: ['', 'songs', 'share'],
-            rows: segParts.map((p) => [p.label, p.value, pct(p.value / songs.length)]),
+            rows: segParts.map((p) => [p.label, p.value, pct(p.value / total)]),
           }}
         >
-          <SegBar parts={segParts} total={songs.length} />
+          <SegBar parts={segParts} total={total} />
         </ChartCard>
 
         {canCompare ? (
@@ -479,7 +477,7 @@ export default function Stats() {
         )}
         <p className="fine">
           Genres, release dates and lengths come from Apple Music. Genres are grouped into families; tap a genre bar for
-          Apple's own labels.
+          Apple's own labels. Songs you added come from Spotify, which has no genres, so they count as Other.
         </p>
       </div>
     </TooltipLayer>

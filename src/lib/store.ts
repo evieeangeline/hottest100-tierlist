@@ -4,7 +4,7 @@
  */
 import { useSyncExternalStore } from 'react';
 import { choose as rankChoose, move as rankMove, settle, type Insertion, type Ranking } from './rank';
-import { songById } from './songs';
+import { addedId, registerAdded, songById, unregisterAdded, type Added } from './songs';
 
 const KEY = 'h100-tierlist:2026';
 const UNDO_LIMIT = 50;
@@ -17,6 +17,7 @@ export type State = {
   cur: Insertion | null; // the song being placed by this-or-that
   undo: Ranking[]; // earlier rankings, most recent last
   seed: number; // keeps the shuffled order the same between visits
+  added: Added[]; // songs this person added from Spotify search, in the order added
 };
 
 const empty = (): State => ({
@@ -27,7 +28,26 @@ const empty = (): State => ({
   cur: null,
   undo: [],
   seed: Math.floor(Math.random() * 2 ** 31),
+  added: [],
 });
+
+const isAdded = (a: unknown): a is Added =>
+  !!a &&
+  typeof a === 'object' &&
+  typeof (a as Added).spotify === 'string' &&
+  /^[A-Za-z0-9]{22}$/.test((a as Added).spotify) &&
+  typeof (a as Added).title === 'string' &&
+  Array.isArray((a as Added).artists);
+
+/** Saved added songs, registered so the lists below can keep them. */
+function loadAdded(v: unknown): Added[] {
+  if (!Array.isArray(v)) return [];
+  const out = new Map<string, Added>();
+  for (const a of v) if (isAdded(a)) out.set(a.spotify, a);
+  const list = [...out.values()];
+  list.forEach(registerAdded);
+  return list;
+}
 
 const ids = (v: unknown): number[] =>
   Array.isArray(v) ? [...new Set(v.filter((id): id is number => songById.has(id)))] : [];
@@ -38,6 +58,7 @@ function load(): State {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? 'null');
     if (!saved || typeof saved !== 'object') return empty();
     const base = empty();
+    const added = loadAdded(saved.added);
     const cur = saved.cur && songById.has(saved.cur.id) ? (saved.cur as Insertion) : null;
     const ranking = settle({ shortlist: ids(saved.shortlist), ranked: ids(saved.ranked), cur });
     return {
@@ -46,6 +67,7 @@ function load(): State {
       later: ids(saved.later),
       passed: ids(saved.passed),
       seed: typeof saved.seed === 'number' ? saved.seed : base.seed,
+      added,
     };
   } catch {
     return empty();
@@ -59,8 +81,8 @@ function set(next: State) {
   state = next;
   try {
     // Undo history only lasts for the visit, so it isn't saved.
-    const { shortlist, later, passed, ranked, cur, seed } = next;
-    localStorage.setItem(KEY, JSON.stringify({ shortlist, later, passed, ranked, cur, seed }));
+    const { shortlist, later, passed, ranked, cur, seed, added } = next;
+    localStorage.setItem(KEY, JSON.stringify({ shortlist, later, passed, ranked, cur, seed, added }));
   } catch {
     // Storage full or blocked (private mode): keep working for this visit.
   }
@@ -140,6 +162,29 @@ export function addToShortlist(add: number[]) {
   });
 }
 
+/** Adds songs found on Spotify to this person's songs. Ones already added are updated. */
+export function addSongs(add: Added[]) {
+  if (!add.length) return;
+  const bySpotify = new Map(state.added.map((a) => [a.spotify, a]));
+  for (const a of add) bySpotify.set(a.spotify, a);
+  const added = [...bySpotify.values()];
+  added.forEach(registerAdded);
+  set({ ...state, added });
+}
+
+/** Removes an added song, and takes it off every list. */
+export function removeAdded(id: number) {
+  const r = settle({ ...ranking(state), shortlist: state.shortlist.filter((x) => x !== id) });
+  set({
+    ...state,
+    ...r,
+    later: state.later.filter((x) => x !== id),
+    passed: state.passed.filter((x) => x !== id),
+    added: state.added.filter((a) => addedId(a.spotify) !== id),
+  });
+  unregisterAdded(id);
+}
+
 export function pick(candidateWins: boolean) {
   updateRanking((r) => rankChoose(r, candidateWins));
 }
@@ -163,5 +208,6 @@ export function restartRanking() {
 
 /** Clears everything. */
 export function resetAll() {
+  state.added.forEach((a) => unregisterAdded(addedId(a.spotify)));
   set(empty());
 }

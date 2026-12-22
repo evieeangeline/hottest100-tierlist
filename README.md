@@ -10,6 +10,8 @@ An unofficial tier list for sorting the songs of the year, so you know what to v
 
 4. **Stats**: an interactive overview of your lists. Across all lists: how far through the 1,000 you are, and which genres you say yes vs not quite to. For one list at a time (top 10, shortlist, listen later, not quite, everything sorted): song and artist counts, Aussie share and runtime, headline facts, genres against the whole list, release months, song lengths and repeat artists. Bars and columns open the songs behind them, and every chart has a table view.
 
+5. **Add a song**: a song that isn't on the official list can be found with Spotify search and added, if it was first released between 1 December 2025 and 30 November 2026 (covers, remixes and reworks count). It plays in the Spotify player like any other song. Added songs are only in that person's lists, and may not be on the official ballot. **Let us know it's missing** emails the site owner.
+
 There are no accounts. Everything is saved in the browser (localStorage), and a share link (`?list=...`, song ids in base 36) moves a list to another device or to a friend.
 
 ## Website
@@ -38,6 +40,18 @@ npm run import-details # genre, release date, length for each song (Apple's iTun
 ### Like A Versions (YouTube)
 
 triple j's Like A Version covers usually aren't on Spotify, so they play from YouTube instead. `src/data/youtube.json` maps a song's id to its video on triple j's channel (from the channel's "Like A Version 2026" playlist). It's kept separate from `songs.json`, so re-importing the songs doesn't lose it. If a new Like A Version shows up without Spotify, add a line with its song id (from `songs.json`) and the video id (the `v=` part of the YouTube link). Songs with neither Spotify nor YouTube show Apple Music and Spotify search links.
+
+### Added songs
+
+The search runs through the site's own server routes, `src/pages/api/search.ts` and `src/pages/api/tracks.ts` (Vercel Functions), which call Spotify's Web API as a Spotify developer app (Client Credentials, so visitors never sign in). The keys are `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`, in `.env` locally and in the Vercel project's environment variables; they're never sent to the browser. Code: `src/lib/spotify-server.ts` (server) and `src/lib/spotify.ts` (browser).
+
+The app is on Spotify's Personal tier: the owner's account needs Spotify Premium, and all requests share one quota across the developer account, with limits Spotify doesn't publish. So searches only run when someone presses search, Vercel's CDN caches answers (an hour for searches, a day for track lookups), each visitor is limited to 20 requests a minute, and a quota error pauses all calls for an hour instead of retrying. If search stops working, check the Vercel function logs for `Spotify: quota` or `Spotify: forbidden` (Premium lapsed or the app was restricted).
+
+Results show the album's release date, which is how eligibility is checked; a song Spotify only dates to a year that overlaps the window can still be added. Results already on the official list (same Spotify track, or the same title and artist ignoring edition tags like "Single Version") show as on the list. An added song is saved in localStorage with the rest of the person's state, under a number made from its Spotify id. Share links carry added songs as their Spotify id, and the friend's browser looks them up through `/api/tracks`. Spotify has no genres for tracks, so added songs count as Other in the genre charts; the "all 1,000 songs" baselines stay the official list.
+
+### Song missing form
+
+The form posts to [Web3Forms](https://web3forms.com), which emails the address the access key was made with. Set `PUBLIC_WEB3FORMS_KEY` in `.env` for local use (see `.env.example`) and in Vercel's environment variables. Without it the form says it isn't set up yet.
 
 ### Code
 

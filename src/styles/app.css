@@ -739,3 +739,142 @@ input[type='checkbox'] {
   height: 100%;
   border: 0;
 }
+
+/* ---------- Added songs (not on the official list) ---------- */
+.tag-added {
+  display: inline-block;
+  margin-left: 0.35em;
+  font: 600 0.7rem var(--font-body);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-deep);
+  background: var(--lilac);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.05em 0.55em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.btn.small {
+  font-size: 0.9rem;
+  padding: 0.35em 0.9em;
+}
+.btn:disabled:hover {
+  transform: none;
+}
+.hint {
+  margin: 0.3rem 0;
+  font-size: 0.88rem;
+  opacity: 0.8;
+}
+.empty p {
+  margin: 0.3rem 0;
+}
+.form-error {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+  color: var(--coral);
+  font-weight: 600;
+}
+.not-listed {
+  margin: 0.9rem 0 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+.not-listed + .add-song,
+.not-listed + .missing {
+  margin-top: 0.75rem;
+}
+.add-song,
+.missing {
+  display: grid;
+  gap: 0.5rem;
+  box-shadow: 4px 5px 0 var(--lilac);
+  border-color: var(--ink);
+}
+.add-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+.add-head .label {
+  margin: 0;
+}
+.add-search {
+  display: flex;
+  gap: 0.5rem;
+}
+.add-search .search {
+  flex: 1;
+  min-width: 0;
+}
+.found {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 24rem;
+  overflow: auto;
+}
+.found-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.2rem;
+  border-bottom: 2px dashed rgb(59 61 214 / 0.18);
+}
+.found-item img,
+.found-item .art {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--sea-light);
+}
+.found-main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+.found-date {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+.found-item.ineligible .found-main {
+  opacity: 0.55;
+}
+.add-foot {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+}
+.missing label {
+  display: grid;
+  gap: 0.2rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.missing input:not([type='checkbox']),
+.missing textarea {
+  font: 500 1rem var(--font-body);
+  color: var(--ink-deep);
+  background: white;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  padding: 0.45em 0.7em;
+}
+.missing .optional {
+  font-weight: 400;
+  opacity: 0.7;
+}
+.missing-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.botcheck {
+  position: absolute;
+  left: -9999px;
+}
+.added-tools {
+  margin-top: 0.6rem;
+}
